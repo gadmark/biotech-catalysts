@@ -366,6 +366,13 @@ for fn in (finnhub_calendar, finnhub_news, edgar, ctgov, roll_forward, overdue, 
         fn()
     except Exception as ex:  # noqa: BLE001
         log.append(f"{fn.__name__} failed: {ex}")
+        if fn is finnhub_calendar and ("401" in str(ex) or "403" in str(ex)):
+            urgent_items.append(f"- [ ] {TODAY} | ALL | Finnhub API key rejected ({ex}). Make a new key at "
+                                "finnhub.io and update the FINNHUB_API_KEY repo secret.")
+            try:
+                open_issue()
+            except Exception:  # noqa: BLE001
+                pass
 
 if changed:
     EV_PATH.write_text(yaml.safe_dump(events, sort_keys=False, allow_unicode=True, width=1000), encoding="utf-8")

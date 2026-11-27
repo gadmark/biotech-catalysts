@@ -23,7 +23,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 EV_PATH = ROOT / "events.yaml"
 QUEUE = ROOT / "review" / "queue.md"
 STATE = ROOT / "state" / "last_reviewed.json"
-API_KEY = os.environ["ANTHROPIC_API_KEY"]
+API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 MODEL = os.environ.get("MODEL") or "claude-haiku-5-5"
 FULL = os.environ.get("FULL", "").lower() == "true"
 TODAY = dt.date.today()
@@ -68,6 +68,10 @@ Reply with ONLY a JSON object in a ```json fence:
 ]}}"""
 
 
+class FatalAPI(Exception):
+    pass
+
+
 def call_claude(prompt):
     tool = {"type": "web_search_20250305", "name": "web_search", "max_uses": MAX_SEARCHES}
     messages = [{"role": "user", "content": prompt}]
@@ -91,6 +95,9 @@ def call_claude(prompt):
             err = ex.read().decode()
             if ex.code == 400 and "allowed_callers" in err and "allowed_callers" in attempt_tool:
                 continue  # model doesn't take that field; retry without it
+            if ex.code in (401, 403) or "credit balance" in err.lower() or "billing" in err.lower() \
+                    or "spend limit" in err.lower():
+                raise FatalAPI(f"API {ex.code}: {err[:300]}") from None
             if ex.code in (429, 529):
                 time.sleep(60)
                 continue
@@ -214,6 +221,9 @@ due = [t for t in stale if last.get(t, "2000-01-01") <= str(TODAY - dt.timedelta
 todo = TICKERS if FULL else sorted({t for t in TICKERS if pending[t]} | set(due))
 
 # ---- review ----
+fatal = None if API_KEY else "ANTHROPIC_API_KEY secret is missing"
+if fatal:
+    todo = []
 for t in todo:
     mine = [e for e in events if e["ticker"] == t]
     upcoming = [e for e in mine if str(e.get("date") or e.get("due_by")) >= str(TODAY - dt.timedelta(days=60))[:7]]
@@ -223,6 +233,10 @@ for t in todo:
               "\n\nVerify these events against current company guidance and process the queue items.")
     try:
         text = call_claude(prompt)
+    except FatalAPI as ex:
+        fatal = str(ex)
+        break
+    try:
         m = re.search(r"```json\s*(\{.*?\})\s*```", text, re.S) or re.search(r"(\{.*\})", text, re.S)
         changes = json.loads(m.group(1)).get("changes", []) if m else None
         if changes is None:
@@ -254,6 +268,10 @@ STATE.parent.mkdir(exist_ok=True)
 STATE.write_text(json.dumps(last, indent=1, sort_keys=True))
 
 # ---- report ----
+if fatal:
+    summary.insert(0, f"STOPPED EARLY: Claude API problem: {fatal}. Likely causes: API key revoked or deleted, "
+                      "credit balance empty, or monthly spend limit hit. Fix it in the Claude Platform console, "
+                      "update the ANTHROPIC_API_KEY repo secret if you made a new key, then re-run Actions > Weekly review.")
 report = (f"Model: {MODEL}. Reviewed {len(todo)} tickers: {', '.join(todo) or 'none'}.\n\n"
           f"**Changes ({len(applied)})**\n" + ("\n".join(f"- {a}" for a in applied) or "- none") +
           (f"\n\n**Rejected by guardrails ({len(rejected)})**\n" + "\n".join(f"- {r}" for r in rejected) if rejected else "") +
@@ -267,7 +285,8 @@ if os.environ.get("GITHUB_STEP_SUMMARY"):
 try:
     for i in open_issues("Weekly review"):  # keep only the latest summary open
         gh("PATCH", f"issues/{i['number']}", {"state": "closed", "state_reason": "completed"})
-    gh("POST", "issues", {"title": f"Weekly review {TODAY}: {len(applied)} change(s)",
+    title = f"API problem: weekly review stopped {TODAY}" if fatal else f"Weekly review {TODAY}: {len(applied)} change(s)"
+    gh("POST", "issues", {"title": title,
                           "body": report + "\n\ncc @gadmark"})
     for i in alerts:
         gh("POST", f"issues/{i['number']}/comments", {"body": f"Processed in weekly review {TODAY}."})
