@@ -6,6 +6,7 @@ SEC EDGAR submissions, ClinicalTrials.gov v2 (for events with an `nct` field).
 Every source is wrapped so one failure never blocks the rest.
 """
 import datetime as dt
+import html
 import json
 import os
 import pathlib
@@ -99,6 +100,8 @@ def finnhub_calendar():
         if t not in TICKERS or not r.get("date"):
             continue
         fd = dt.date.fromisoformat(r["date"])
+        if fd > TODAY + dt.timedelta(days=45):
+            continue  # far-out Finnhub small-cap dates are placeholders; keep pattern estimate
         e = nearest(t, fd, window=35)
         if e and e["status"] == "estimated" and str(e["date"]) != r["date"]:
             old = e["date"]
@@ -114,6 +117,20 @@ TIME_RE = re.compile(r"\b(\d{1,2}):(\d{2})\s*([ap])\.?m\.?\s*(?:ET|EST|EDT|Easte
 EARN_RE = re.compile(r"(to|will)\s+(report|announce|host|hold).{0,80}(results|financial|earnings|conference call|webcast)", re.I)
 CAT_RE = re.compile(r"topline|top-line|PDUFA|approv|FDA|BLA|NDA|MAA|CHMP|Phase\s*[123]|interim|readout|data|"
                     r"clinical hold|complete response|breakthrough|fast track|priority review|offering|financing", re.I)
+
+
+NAMES = {"WVE": "Wave Life", "BIIB": "Biogen", "STOK": "Stoke", "VRTX": "Vertex", "DNLI": "Denali",
+         "MDGL": "Madrigal", "ANNX": "Annexon", "ACIU": "AC Immune", "AMLX": "Amylyx", "DYN": "Dyne",
+         "MAZE": "Maze", "PRQR": "ProQR", "PRTA": "Prothena", "MTVA": "MetaVia", "GPCR": "Structure Therapeutics",
+         "ALEC": "Alector", "IBIO": "iBio", "PEPG": "PepGen", "IVA": "Inventiva", "VTVT": "vTv",
+         "JSPR": "Jasper", "PYC": "PYC", "KRSA": "Korsana", "KLRA": "Kailera", "SABS": "SAB Bio"}
+NOISE_RE = re.compile(r"reiterat|maintains|assumes|initiates coverage|price target|upgrade|downgrade|"
+                      r"stocks? (is|are|looks?|moving|to watch|slides|tumbles|soars|gains|rises)|"
+                      r"business report|market (size|report)|has the market", re.I)
+
+
+def about(t, headline):
+    return NAMES[t].lower() in headline.lower() or re.search(rf"\b{t}\b", headline)
 
 
 def finnhub_news():
@@ -135,7 +152,10 @@ def finnhub_news():
             if key in seen:
                 continue
             seen.add(key)
-            text = f"{it.get('headline', '')} {it.get('summary', '')}"
+            headline = it.get("headline", "")
+            if not about(t, headline) or NOISE_RE.search(headline):
+                continue
+            text = f"{headline} {it.get('summary', '')}"
             url = it.get("url", "")
             if EARN_RE.search(text):
                 m = DATE_RE.search(text)
@@ -169,7 +189,43 @@ def finnhub_news():
     log.append(f"Finnhub news: {confirmed} earnings dates confirmed, {flagged} items queued")
 
 
-# ---------- 3. SEC EDGAR new filings ----------
+# ---------- 3. SEC EDGAR new filings (+ milestone guidance extraction) ----------
+GUIDE_RE = re.compile(
+    r"(expect|anticipat|plan|on track|intend|remain|guid|target)\w*[^.;]{0,220}?"
+    r"\b(Q[1-4]|[12]H|first quarter|second quarter|third quarter|fourth quarter|first half|second half|"
+    r"mid-|year-end|end of|early|late|by the end)[^.;]{0,40}?20\d\d", re.I)
+
+
+def fetch_text(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        raw = r.read().decode("utf-8", "ignore")
+    raw = re.sub(r"(?is)<(script|style).*?</\1>", " ", raw)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", raw)))
+
+
+def guidance_sentences(base, doc, form, limit=15):
+    docs = [doc]
+    if form in ("8-K", "6-K"):  # the press release usually sits in exhibit 99
+        idx = get_json(f"{base}/index.json")
+        docs += [i["name"] for i in idx["directory"]["item"]
+                 if re.search(r"ex-?99|ex99|dex99", i["name"], re.I) and i["name"].endswith((".htm", ".html"))]
+        time.sleep(0.2)
+    out = []
+    for d in docs:
+        text = fetch_text(f"{base}/{d}")
+        time.sleep(0.2)
+        for s in re.split(r"(?<=[.;])\s+", text):
+            if len(s) < 400 and GUIDE_RE.search(s) and "forward-looking" not in s.lower():
+                s = s.strip()
+                if s not in out:
+                    out.append(s)
+            if len(out) >= limit:
+                return out
+    return out
+
+
+# ---------- 3b. EDGAR filing scan ----------
 def edgar():
     ciks = load_state("ciks.json", {})
     if any(t not in ciks for t in TICKERS if t != "PYC"):
@@ -196,9 +252,16 @@ def edgar():
                 break
             newest = max(newest, fdate)
             if form in FILING_FORMS:
-                link = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc.replace('-', '')}/{doc}"
-                queue(t, f"{form} filed {fdate}{' (items ' + items + ')' if items else ''}: {link}")
+                base = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc.replace('-', '')}"
+                queue(t, f"{form} filed {fdate}{' (items ' + items + ')' if items else ''}: {base}/{doc}",
+                      check_urgent=False)
                 n += 1
+                if form in ("8-K", "6-K", "10-Q", "10-K", "20-F"):
+                    try:
+                        for s in guidance_sentences(base, doc, form):
+                            queue(t, f"Guidance in {form} {fdate}: \"{s}\"", check_urgent=False)
+                    except Exception as ex:  # noqa: BLE001
+                        log.append(f"EDGAR guidance {t}: {ex}")
         last[t] = newest
     save_state("edgar_last.json", last)
     missing = [t for t in TICKERS if t not in ciks]
