@@ -13,6 +13,8 @@ This repo builds subscribable ICS feeds from `events.yaml`. Mark Gad (equity res
    - When a catalyst happens, keep the event and add the outcome to `notes` (one line).
    - When guidance slips, move `due_by`/`date` and note the old timing in `notes`, e.g. "Moved from Q3 to Q4 2027 per 10-Q (2027-08-05)".
    - Add `nct` IDs for pivotal readouts when you can find them.
+   - Add new guidance whenever it appears, including windows in 2028 and beyond. The daily job only projects earnings forward; catalysts past the current horizon come from this pass.
+   - Also read any open GitHub issues titled "Catalyst alert"; apply what they flag and close them.
    - Set `source` to a URL and `updated` to today.
 4. Mark processed queue items `[x]` and delete items older than 30 days that are checked.
 5. Run `python scripts/build_ics.py` and confirm it succeeds.

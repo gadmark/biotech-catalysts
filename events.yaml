@@ -1,10 +1,11 @@
 - id: vrtx-povetacicept-igan-pdufa
   ticker: VRTX
   type: catalyst
-  title: Povetacicept (IgAN) PDUFA date
-  date: '2026-11-30'
+  title: Povetacicept (IgAN) PDUFA date, extended (no later than)
+  date: '2027-02-28'
   status: confirmed
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  notes: Moved from 2026-11-30. FDA classified response to a late-cycle information request as a major amendment; extension of up to 3 months, Vertex notified 2026-11-24.
+  source: https://www.biospace.com/press-releases/vertex-announces-extension-of-pdufa-target-action-date-by-up-to-three-months-as-fda-completes-review-of-the-biologics-license-application-for-povetacicept-in-iga-nephropathy
   updated: '2026-11-27'
 - id: aciu-aci-7104-antibody-characterization-data-h2
   ticker: ACIU

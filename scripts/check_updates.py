@@ -49,8 +49,16 @@ def save_state(name, obj):
     (STATE / name).write_text(json.dumps(obj, indent=1, sort_keys=True))
 
 
-def queue(ticker, text):
-    queue_items.append(f"- [ ] {TODAY} | {ticker} | {text}")
+URGENT_RE = re.compile(r"PDUFA|complete response|\bCRL\b|approv|extend|extension|topline|top-line|"
+                       r"clinical hold|delay|discontinu|terminat|refuse to file", re.I)
+urgent_items = []
+
+
+def queue(ticker, text, check_urgent=True):
+    line = f"- [ ] {TODAY} | {ticker} | {text}"
+    queue_items.append(line)
+    if check_urgent and URGENT_RE.search(text):
+        urgent_items.append(line)
 
 
 def earnings_for(ticker):
@@ -222,7 +230,75 @@ def ctgov():
     log.append(f"ClinicalTrials.gov: {n} completion-date changes queued")
 
 
-for fn in (finnhub_calendar, finnhub_news, edgar, ctgov):
+# ---------- 5. Roll earnings forward so the feed always covers ~13 months ----------
+MONS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+
+
+def bump(s):
+    s = re.sub(r"20\d\d", lambda m: str(int(m.group(0)) + 1), s)
+    s = re.sub(r"(?i)(fy)(\d\d)\b", lambda m: f"{m.group(1)}{int(m.group(2)) + 1:02d}", s)
+    s = re.sub(r"(?<=-)(" + "|".join(MONS) + r")(\d\d)\b", lambda m: f"{m.group(1)}{int(m.group(2)) + 1:02d}", s)
+    return s
+
+
+def roll_forward():
+    global changed
+    horizon = TODAY + dt.timedelta(days=400)
+    ids = {e["id"] for e in events}
+    n = 0
+    for e in list(events):
+        if e["type"] != "earnings":
+            continue
+        nd = dt.date.fromisoformat(str(e["date"])) + dt.timedelta(days=364)  # same weekday next year
+        nid = bump(e["id"])
+        if nd < TODAY or nd > horizon or nid == e["id"] or nid in ids or nearest(e["ticker"], nd, 20):
+            continue
+        events.append(dict(id=nid, ticker=e["ticker"], type="earnings", title=bump(e["title"]), date=str(nd),
+                           status="estimated", source=f"Projected +52 weeks from {e['id']} ({e['date']})",
+                           updated=str(TODAY)))
+        ids.add(nid)
+        n += 1
+        changed = True
+    log.append(f"Roll-forward: {n} future earnings dates projected")
+
+
+# ---------- 6. Catalysts whose date or window has passed with no outcome ----------
+def overdue():
+    flagged = set(load_state("overdue_flagged.json", []))
+    n = 0
+    for e in events:
+        if e["type"] != "catalyst" or e["id"] in flagged:
+            continue
+        if e.get("date"):
+            end = dt.date.fromisoformat(str(e["date"]))
+        else:
+            y, m = map(int, str(e["due_by"]).split("-"))
+            end = dt.date(y + (m == 12), m % 12 + 1, 1) - dt.timedelta(days=1)
+        if end < TODAY:
+            queue(e["ticker"], f"Date/window passed for `{e['id']}` ({e['title']}). Record outcome or move it.",
+                  check_urgent=False)
+            flagged.add(e["id"])
+            n += 1
+    save_state("overdue_flagged.json", sorted(flagged))
+    log.append(f"Overdue catalysts: {n} queued")
+
+
+def open_issue():
+    tok, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    if not (tok and repo and urgent_items):
+        return
+    body = ("Possible date-moving news found by the daily check. The calendar has NOT been changed for these; "
+            "edit `events.yaml` or wait for the weekly pass.\n\n" + "\n".join(urgent_items) + "\n\ncc @gadmark")
+    req = urllib.request.Request(
+        f"https://api.github.com/repos/{repo}/issues",
+        data=json.dumps({"title": f"Catalyst alert {TODAY}: {len(urgent_items)} item(s)", "body": body}).encode(),
+        headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json", "User-Agent": UA},
+        method="POST")
+    urllib.request.urlopen(req, timeout=30)
+    log.append(f"Opened alert issue with {len(urgent_items)} item(s)")
+
+
+for fn in (finnhub_calendar, finnhub_news, edgar, ctgov, roll_forward, overdue, open_issue):
     try:
         fn()
     except Exception as ex:  # noqa: BLE001
