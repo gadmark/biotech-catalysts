@@ -1,0 +1,44 @@
+name: Update calendar
+
+on:
+  schedule:
+    - cron: "17 10 * * *"   # daily, ~5-6am ET
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["events.yaml", "scripts/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-calendar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Check public sources
+        if: github.event_name != 'push'
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+        run: python scripts/check_updates.py
+      - name: Build feeds
+        run: python scripts/build_ics.py
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Daily update $(date -u +%F)"
+            git push
+          fi

@@ -1,1 +1,37 @@
-# biotech-catalysts
+# Biotech Catalysts
+
+Subscribable calendar of earnings and clinical/regulatory catalysts for 25 biotech tickers.
+
+## Subscribe
+
+| Feed | URL |
+|---|---|
+| Everything | `https://gadmark.github.io/biotech-catalysts/all.ics` |
+| Earnings only | `https://gadmark.github.io/biotech-catalysts/earnings.ics` |
+| Clinical & regulatory only | `https://gadmark.github.io/biotech-catalysts/catalysts.ics` |
+
+Browse as a list: https://gadmark.github.io/biotech-catalysts/
+
+## How it updates
+
+- **Daily (GitHub Action, `.github/workflows/update.yml`)**: `scripts/check_updates.py` checks Finnhub's earnings calendar and company news, SEC EDGAR filings, and ClinicalTrials.gov. It moves estimated earnings dates, confirms earnings dates from press releases, and queues everything else in `review/queue.md`. Then `scripts/build_ics.py` rebuilds `docs/`.
+- **Weekly (Claude)**: works through `review/queue.md` and updates catalyst guidance in `events.yaml`. Rules are in `CLAUDE.md`.
+- **By hand**: edit `events.yaml` on GitHub. Saving the file rebuilds the feeds automatically.
+
+## Event fields (`events.yaml`)
+
+| Field | Meaning |
+|---|---|
+| `id` | Stable unique ID. Never change it; calendars use it to update events in place. |
+| `ticker` | Ticker, or `ALL` for conferences |
+| `type` | `earnings`, `catalyst`, or `conference` |
+| `title` | Event description |
+| `date` | Exact date `YYYY-MM-DD` (use this or `due_by`) |
+| `due_by` | Guided window end `YYYY-MM`; shown on the last day of that month |
+| `end` | Optional last day for multi-day events |
+| `time` | Optional `HH:MM` ET, makes it a timed event |
+| `status` | `confirmed`, `estimated`, or `guided` |
+| `nct` | Optional ClinicalTrials.gov ID; enables completion-date tracking |
+| `notes`, `source`, `updated` | Context, where it came from, last change date |
+
+Not investment advice. Catalyst timing comes from company guidance and often slips.

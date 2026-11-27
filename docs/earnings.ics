@@ -1,0 +1,1413 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadmark//biotech-catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biotech Earnings
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pyc-qar-dec26-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:PYC: Quarterly activity report (Dec qtr) (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PYC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vrtx-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:VRTX: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,VRTX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:biib-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:BIIB: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,BIIB
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ibio-fq2-fy27-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:IBIO: Fiscal Q2 FY27 (Dec qtr) earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,IBIO
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mdgl-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:MDGL: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,MDGL
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prta-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:PRTA: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PRTA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dnli-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:DNLI: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,DNLI
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dyn-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:DYN: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,DYN
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:alec-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:ALEC: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,ALEC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:wve-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:WVE: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,WVE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:amlx-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:AMLX: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,AMLX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:annx-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:ANNX: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:stok-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:STOK: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:gpcr-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:GPCR: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,GPCR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:sabs-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:SABS: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,SABS
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:klra-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:KLRA: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,KLRA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:aciu-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:ACIU: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,ACIU
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:krsa-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:KRSA: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,KRSA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:maze-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:MAZE: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,MAZE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pepg-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:PEPG: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PEPG
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prqr-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:PRQR: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PRQR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vtvt-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:VTVT: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,VTVT
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jspr-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:JSPR: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,JSPR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pyc-h1-fy27-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:PYC: Half-year results (Dec half) (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PYC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mtva-q4-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:MTVA: Q4/FY 2026 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,MTVA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:iva-fy-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:IVA: FY 2026 results (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,IVA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pyc-qar-mar27-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:PYC: Quarterly activity report (Mar qtr) (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PYC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:biib-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:BIIB: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,BIIB
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vrtx-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:VRTX: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,VRTX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mdgl-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:MDGL: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,MDGL
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dnli-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:DNLI: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,DNLI
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dyn-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:DYN: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,DYN
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:klra-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:KLRA: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,KLRA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:alec-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:ALEC: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,ALEC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:amlx-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:AMLX: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,AMLX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:krsa-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:KRSA: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,KRSA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prta-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:PRTA: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PRTA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:stok-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:STOK: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:wve-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:WVE: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,WVE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:annx-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:ANNX: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:gpcr-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:GPCR: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,GPCR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:maze-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:MAZE: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,MAZE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pepg-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:PEPG: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PEPG
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:sabs-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:SABS: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,SABS
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:aciu-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:ACIU: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,ACIU
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ibio-fq3-fy27-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:IBIO: Fiscal Q3 FY27 (Mar qtr) earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,IBIO
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mtva-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:MTVA: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,MTVA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prqr-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:PRQR: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PRQR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vtvt-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:VTVT: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,VTVT
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jspr-q1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:JSPR: Q1 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,JSPR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:biib-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:BIIB: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,BIIB
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pyc-qar-jun27-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:PYC: Quarterly activity report (Jun qtr) (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PYC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vrtx-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:VRTX: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,VRTX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mdgl-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:MDGL: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,MDGL
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:stok-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:STOK: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dnli-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:DNLI: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,DNLI
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:klra-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:KLRA: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,KLRA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:alec-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:ALEC: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,ALEC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:amlx-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:AMLX: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,AMLX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dyn-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:DYN: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,DYN
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:gpcr-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:GPCR: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,GPCR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:krsa-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:KRSA: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,KRSA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mtva-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:MTVA: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,MTVA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pepg-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:PEPG: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PEPG
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prta-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:PRTA: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PRTA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vtvt-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:VTVT: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,VTVT
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:wve-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:WVE: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,WVE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:maze-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:MAZE: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,MAZE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:annx-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:ANNX: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:sabs-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:SABS: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,SABS
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:aciu-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:ACIU: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,ACIU
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prqr-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:PRQR: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PRQR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jspr-q2-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:JSPR: Q2 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,JSPR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ibio-fy27-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:IBIO: FY27 (Jun year-end) results (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,IBIO
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:iva-h1-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:IVA: H1 2027 results (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,IVA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:biib-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:BIIB: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,BIIB
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pyc-qar-sep27-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:PYC: Quarterly activity report (Sep qtr) (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PYC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:stok-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:STOK: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vrtx-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:VRTX: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,VRTX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mdgl-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:MDGL: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,MDGL
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dnli-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:DNLI: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,DNLI
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:klra-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:KLRA: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,KLRA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:alec-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:ALEC: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,ALEC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:amlx-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:AMLX: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,AMLX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dyn-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:DYN: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,DYN
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:krsa-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:KRSA: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,KRSA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prta-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:PRTA: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PRTA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:sabs-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:SABS: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,SABS
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vtvt-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:VTVT: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,VTVT
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:wve-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:WVE: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,WVE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:annx-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:ANNX: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:gpcr-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:GPCR: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,GPCR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:maze-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:MAZE: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,MAZE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mtva-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:MTVA: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,MTVA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pepg-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:PEPG: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PEPG
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:aciu-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:ACIU: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,ACIU
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ibio-fq1-fy28-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:IBIO: Fiscal Q1 FY28 (Sep qtr) earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,IBIO
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prqr-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:PRQR: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,PRQR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jspr-q3-2027-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:JSPR: Q3 2027 earnings (est.)
+DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
+ Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
+ ed from prior-year pattern\nLast updated: 2026-11-27
+CATEGORIES:earnings,JSPR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

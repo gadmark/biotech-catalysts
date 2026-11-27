@@ -1,0 +1,1194 @@
+- id: vrtx-povetacicept-igan-pdufa
+  ticker: VRTX
+  type: catalyst
+  title: Povetacicept (IgAN) PDUFA date
+  date: '2026-11-30'
+  status: confirmed
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: aciu-aci-7104-antibody-characterization-data-h2
+  ticker: ACIU
+  type: catalyst
+  title: ACI-7104 antibody characterization data (H2 2026)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: amlx-avexitide-pbh-nda-submission-by-year
+  ticker: AMLX
+  type: catalyst
+  title: Avexitide (PBH) NDA submission (by year-end)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: annx-archer-ii-vonaprument-ga-month-15
+  ticker: ANNX
+  type: catalyst
+  title: ARCHER II (vonaprument, GA) Month-15 topline, DMC assessment (Q4)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: annx-tanruprubart-gbs-us-bla-submission-q4
+  ticker: ANNX
+  type: catalyst
+  title: Tanruprubart (GBS) US BLA submission (Q4)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: biib-litifilimab-ph3-sle-readout-guided-year
+  ticker: BIIB
+  type: catalyst
+  title: Litifilimab Ph3 SLE readout (guided year-end 2026)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: gpcr-aleniglipron-body-comp-t2dm-and-switch
+  ticker: GPCR
+  type: catalyst
+  title: Aleniglipron body-comp, T2DM and SWITCH trial data (Q4)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: iva-nativ3-ph3-topline-lanifibranor-in-mash
+  ticker: IVA
+  type: catalyst
+  title: NATiV3 Ph3 topline, lanifibranor in MASH (Q4)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: jspr-vensobafusp-alfa-kp-104-ph2-renal
+  ticker: JSPR
+  type: catalyst
+  title: Vensobafusp alfa (KP-104) Ph2 renal basket interim data (Q4); new KP-104 indication announced by year-end
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: klra-kai-4729-tri-agonist-ph1-bridging
+  ticker: KLRA
+  type: catalyst
+  title: KAI-4729 (tri-agonist) Ph1 bridging trial start (by year-end)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: pepg-freedom2-10-mg-kg-dm1-data
+  ticker: PEPG
+  type: catalyst
+  title: FREEDOM2 10 mg/kg DM1 data (guided Nov; may land early Dec if slipped)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: prqr-ax-0810-9-mg-kg-12
+  ticker: PRQR
+  type: catalyst
+  title: AX-0810 9 mg/kg + 12-wk data; AX-0811 first healthy-volunteer data (by YE)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: pyc-pkd-ph1a-single-ascending-dose-data
+  ticker: PYC
+  type: catalyst
+  title: PKD Ph1a single-ascending-dose data presented (H2 2026)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: sabs-prise-hatg-investigator-led-ph3-first
+  ticker: SABS
+  type: catalyst
+  title: PRISE-hATG investigator-led Ph3 first patient dosed (Q4)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: wve-post-incretin-maintenance-trial-start-600
+  ticker: WVE
+  type: catalyst
+  title: Post-incretin maintenance trial start; 600 mg WVE-007/WVE-006 data (timing loose)
+  due_by: 2026-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: jpm-healthcare-2027
+  ticker: ALL
+  type: conference
+  title: J.P. Morgan Healthcare Conference
+  date: '2027-01-11'
+  end: '2027-01-14'
+  status: confirmed
+  notes: DNLI and VRTX presenting. Expect 2027 guidance updates.
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: dyn-z-rostudirsen-exon-51-dmd-pdufa
+  ticker: DYN
+  type: catalyst
+  title: z-rostudirsen (exon 51 DMD) PDUFA date, Priority Review, accelerated approval
+  date: '2027-01-21'
+  status: confirmed
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: pyc-qar-dec26-earnings
+  ticker: PYC
+  type: earnings
+  title: Quarterly activity report (Dec qtr)
+  date: '2027-01-28'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: vrtx-q4-2026-earnings
+  ticker: VRTX
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-02-01'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: biib-q4-2026-earnings
+  ticker: BIIB
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-02-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: ibio-fq2-fy27-earnings
+  ticker: IBIO
+  type: earnings
+  title: Fiscal Q2 FY27 (Dec qtr) earnings
+  date: '2027-02-12'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: mdgl-q4-2026-earnings
+  ticker: MDGL
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-02-18'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: prta-q4-2026-earnings
+  ticker: PRTA
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-02-18'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: dnli-q4-2026-earnings
+  ticker: DNLI
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-02-24'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: dyn-q4-2026-earnings
+  ticker: DYN
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-02-24'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: alec-q4-2026-earnings
+  ticker: ALEC
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-02-25'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: wve-q4-2026-earnings
+  ticker: WVE
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-02-25'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: amlx-q4-2026-earnings
+  ticker: AMLX
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-02'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: annx-q4-2026-earnings
+  ticker: ANNX
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: stok-q4-2026-earnings
+  ticker: STOK
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: gpcr-q4-2026-earnings
+  ticker: GPCR
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-09'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: sabs-q4-2026-earnings
+  ticker: SABS
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-09'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: klra-q4-2026-earnings
+  ticker: KLRA
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-10'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: aciu-q4-2026-earnings
+  ticker: ACIU
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: krsa-q4-2026-earnings
+  ticker: KRSA
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: maze-q4-2026-earnings
+  ticker: MAZE
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: pepg-q4-2026-earnings
+  ticker: PEPG
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: prqr-q4-2026-earnings
+  ticker: PRQR
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: vtvt-q4-2026-earnings
+  ticker: VTVT
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: jspr-q4-2026-earnings
+  ticker: JSPR
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-15'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: pyc-h1-fy27-earnings
+  ticker: PYC
+  type: earnings
+  title: Half-year results (Dec half)
+  date: '2027-03-16'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: mtva-q4-2026-earnings
+  ticker: MTVA
+  type: earnings
+  title: Q4/FY 2026 earnings
+  date: '2027-03-25'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: iva-fy-2026-earnings
+  ticker: IVA
+  type: earnings
+  title: FY 2026 results
+  date: '2027-03-30'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: aciu-fda-discussion-on-aci-7104-path
+  ticker: ACIU
+  type: catalyst
+  title: FDA discussion on ACI-7104 path (early 2027); ACI-19764 Ph1b hsCRP (H1)
+  due_by: 2027-03
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: annx-archer-ii-sub-study-results-if
+  ticker: ANNX
+  type: catalyst
+  title: ARCHER II sub-study results if Month-15 endpoint is met (Q1)
+  due_by: 2027-03
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: dyn-z-basivarsen-dm1-achieve-registrational-cohort
+  ticker: DYN
+  type: catalyst
+  title: z-basivarsen (DM1) ACHIEVE registrational cohort topline (Q1); z-rostudirsen US launch if approved
+  due_by: 2027-03
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: jspr-briquilimab-scid-pre-bla-meeting-outcome
+  ticker: JSPR
+  type: catalyst
+  title: Briquilimab SCID pre-BLA meeting outcome and next steps (Q1); KP-701 first-in-human (early 2027)
+  due_by: 2027-03
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: maze-ph2-horizon-data-all-mze829-cohorts
+  ticker: MAZE
+  type: catalyst
+  title: Ph2 HORIZON data, all MZE829 cohorts (early 2027)
+  due_by: 2027-03
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: prqr-ax-0422-hurler-cta-filing-early
+  ticker: PRQR
+  type: catalyst
+  title: AX-0422 (Hurler) CTA filing (early 2027)
+  due_by: 2027-03
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: stok-rolling-nda-submission-for-zorevunersen-begins
+  ticker: STOK
+  type: catalyst
+  title: Rolling NDA submission for zorevunersen begins (Q1)
+  due_by: 2027-03
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: pyc-qar-mar27-earnings
+  ticker: PYC
+  type: earnings
+  title: Quarterly activity report (Mar qtr)
+  date: '2027-04-28'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: biib-q1-2027-earnings
+  ticker: BIIB
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-04-29'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: alec-al137-first-in-human-dosing-australia
+  ticker: ALEC
+  type: catalyst
+  title: AL137 first-in-human dosing, Australia (no later than April)
+  due_by: 2027-04
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: vrtx-q1-2027-earnings
+  ticker: VRTX
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-03'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: mdgl-q1-2027-earnings
+  ticker: MDGL
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: dnli-q1-2027-earnings
+  ticker: DNLI
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: dyn-q1-2027-earnings
+  ticker: DYN
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: klra-q1-2027-earnings
+  ticker: KLRA
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: alec-q1-2027-earnings
+  ticker: ALEC
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-06'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: amlx-q1-2027-earnings
+  ticker: AMLX
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-06'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: krsa-q1-2027-earnings
+  ticker: KRSA
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-06'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: prta-q1-2027-earnings
+  ticker: PRTA
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-06'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: stok-q1-2027-earnings
+  ticker: STOK
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-06'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: wve-q1-2027-earnings
+  ticker: WVE
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-06'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: annx-q1-2027-earnings
+  ticker: ANNX
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-07'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: gpcr-q1-2027-earnings
+  ticker: GPCR
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-07'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: maze-q1-2027-earnings
+  ticker: MAZE
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: pepg-q1-2027-earnings
+  ticker: PEPG
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: sabs-q1-2027-earnings
+  ticker: SABS
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-12'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: aciu-q1-2027-earnings
+  ticker: ACIU
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-13'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: ibio-fq3-fy27-earnings
+  ticker: IBIO
+  type: earnings
+  title: Fiscal Q3 FY27 (Mar qtr) earnings
+  date: '2027-05-13'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: mtva-q1-2027-earnings
+  ticker: MTVA
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-13'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: prqr-q1-2027-earnings
+  ticker: PRQR
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-13'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: vtvt-q1-2027-earnings
+  ticker: VTVT
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-13'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: jspr-q1-2027-earnings
+  ticker: JSPR
+  type: earnings
+  title: Q1 2027 earnings
+  date: '2027-05-17'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: alec-us-ind-filing-for-al137-ph1b
+  ticker: ALEC
+  type: catalyst
+  title: US IND filing for AL137 Ph1b (Q2)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: iva-nda-submission-if-nativ3-positive-h1
+  ticker: IVA
+  type: catalyst
+  title: NDA submission if NATiV3 positive (H1)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: jspr-kp-104-pnh-end-of-phase
+  ticker: JSPR
+  type: catalyst
+  title: KP-104 PNH end-of-Phase 2 meeting and next steps (H1)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: klra-ribupatide-injection-ph2b-high-dose-obesity
+  ticker: KLRA
+  type: catalyst
+  title: Ribupatide injection Ph2b high-dose obesity data and safiglipron Ph2 obesity data (both mid-2027); oral ribupatide Ph3 start (1H27)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: krsa-krsa-028-ph1-healthy-volunteer-data
+  ticker: KRSA
+  type: catalyst
+  title: KRSA-028 Ph1 healthy-volunteer data (mid-2027)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: maze-mze829-pivotal-trial-start-and-mze782
+  ticker: MAZE
+  type: catalyst
+  title: MZE829 pivotal trial start and MZE782 CKD Ph2 start (H1)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: mdgl-maestro-csph-ph3-trial-initiation-h1
+  ticker: MDGL
+  type: catalyst
+  title: MAESTRO-CSPH Ph3 trial initiation (H1)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: pepg-freedom2-12-5-mg-kg-cohort
+  ticker: PEPG
+  type: catalyst
+  title: FREEDOM2 12.5 mg/kg cohort data (H1); then end-of-Ph2 meeting
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: prqr-ax-0422-first-data-ax-2402
+  ticker: PRQR
+  type: catalyst
+  title: AX-0422 first data; AX-2402 (Rett) FIH; AX-2911 China IIT; biliary atresia IIT data (all H1)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: prta-bms-986446-anti-tau-ph2-primary
+  ticker: PRTA
+  type: catalyst
+  title: BMS-986446 (anti-tau) Ph2 primary completion (1H 2027)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: pyc-pms-program-pyc-002-ind-submission
+  ticker: PYC
+  type: catalyst
+  title: PMS program (PYC-002) IND submission (1H 2027)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: stok-stk-002-adoa-osprey-ph1-safety
+  ticker: STOK
+  type: catalyst
+  title: STK-002 (ADOA) OSPREY Ph1 safety/efficacy data (H1)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: vrtx-chronic-pain-data-mid-2027
+  ticker: VRTX
+  type: catalyst
+  title: Chronic pain data (mid-2027)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: vtvt-catt1-ph3-topline-cadisegliatin-in-type
+  ticker: VTVT
+  type: catalyst
+  title: CATT1 Ph3 topline, cadisegliatin in type 1 diabetes (mid-2027; 166 pts, primary endpoint level 2/3 hypoglycemia)
+  due_by: 2027-06
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: biib-q2-2027-earnings
+  ticker: BIIB
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-07-29'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: pyc-qar-jun27-earnings
+  ticker: PYC
+  type: earnings
+  title: Quarterly activity report (Jun qtr)
+  date: '2027-07-29'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: vrtx-q2-2027-earnings
+  ticker: VRTX
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-02'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: mdgl-q2-2027-earnings
+  ticker: MDGL
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-03'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: stok-q2-2027-earnings
+  ticker: STOK
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-03'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: dnli-q2-2027-earnings
+  ticker: DNLI
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: klra-q2-2027-earnings
+  ticker: KLRA
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: alec-q2-2027-earnings
+  ticker: ALEC
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: amlx-q2-2027-earnings
+  ticker: AMLX
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: dyn-q2-2027-earnings
+  ticker: DYN
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: gpcr-q2-2027-earnings
+  ticker: GPCR
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: krsa-q2-2027-earnings
+  ticker: KRSA
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: mtva-q2-2027-earnings
+  ticker: MTVA
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: pepg-q2-2027-earnings
+  ticker: PEPG
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: prta-q2-2027-earnings
+  ticker: PRTA
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: vtvt-q2-2027-earnings
+  ticker: VTVT
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: wve-q2-2027-earnings
+  ticker: WVE
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-05'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: maze-q2-2027-earnings
+  ticker: MAZE
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-10'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: annx-q2-2027-earnings
+  ticker: ANNX
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: sabs-q2-2027-earnings
+  ticker: SABS
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: aciu-q2-2027-earnings
+  ticker: ACIU
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-12'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: prqr-q2-2027-earnings
+  ticker: PRQR
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-12'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: jspr-q2-2027-earnings
+  ticker: JSPR
+  type: earnings
+  title: Q2 2027 earnings
+  date: '2027-08-16'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: biib-felzartamab-amr-ph3-readout-guided-18
+  ticker: BIIB
+  type: catalyst
+  title: Felzartamab AMR Ph3 readout (guided ~18 mo from Feb 2026; verify)
+  due_by: 2027-08
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: ibio-fy27-earnings
+  ticker: IBIO
+  type: earnings
+  title: FY27 (Jun year-end) results
+  date: '2027-09-24'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: iva-h1-2027-earnings
+  ticker: IVA
+  type: earnings
+  title: H1 2027 results
+  date: '2027-09-27'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: annx-archer-ii-completion-incl-month-24
+  ticker: ANNX
+  type: catalyst
+  title: ARCHER II completion incl. Month-24 analyses (Q3)
+  due_by: 2027-09
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: dyn-z-basivarsen-bla-submission-for-accelerated
+  ticker: DYN
+  type: catalyst
+  title: z-basivarsen BLA submission for accelerated approval (Q3)
+  due_by: 2027-09
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: stok-emperor-ph3-topline-zorevunersen-in-dravet
+  ticker: STOK
+  type: catalyst
+  title: EMPEROR Ph3 topline, zorevunersen in Dravet (Q3)
+  due_by: 2027-09
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: biib-q3-2027-earnings
+  ticker: BIIB
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-10-27'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: pyc-qar-sep27-earnings
+  ticker: PYC
+  type: earnings
+  title: Quarterly activity report (Sep qtr)
+  date: '2027-10-28'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: stok-q3-2027-earnings
+  ticker: STOK
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-10-28'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: vrtx-q3-2027-earnings
+  ticker: VRTX
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-01'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: mdgl-q3-2027-earnings
+  ticker: MDGL
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-02'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: dnli-q3-2027-earnings
+  ticker: DNLI
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-03'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: klra-q3-2027-earnings
+  ticker: KLRA
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-03'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: alec-q3-2027-earnings
+  ticker: ALEC
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: amlx-q3-2027-earnings
+  ticker: AMLX
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: dyn-q3-2027-earnings
+  ticker: DYN
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: krsa-q3-2027-earnings
+  ticker: KRSA
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: prta-q3-2027-earnings
+  ticker: PRTA
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: sabs-q3-2027-earnings
+  ticker: SABS
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: vtvt-q3-2027-earnings
+  ticker: VTVT
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: wve-q3-2027-earnings
+  ticker: WVE
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-04'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: annx-q3-2027-earnings
+  ticker: ANNX
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-08'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: gpcr-q3-2027-earnings
+  ticker: GPCR
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-08'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: maze-q3-2027-earnings
+  ticker: MAZE
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-08'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: mtva-q3-2027-earnings
+  ticker: MTVA
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-08'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: pepg-q3-2027-earnings
+  ticker: PEPG
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-08'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: aciu-q3-2027-earnings
+  ticker: ACIU
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: ibio-fq1-fy28-earnings
+  ticker: IBIO
+  type: earnings
+  title: Fiscal Q1 FY28 (Sep qtr) earnings
+  date: '2027-11-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: prqr-q3-2027-earnings
+  ticker: PRQR
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-11'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: jspr-q3-2027-earnings
+  ticker: JSPR
+  type: earnings
+  title: Q3 2027 earnings
+  date: '2027-11-15'
+  status: estimated
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  updated: '2026-11-27'
+- id: dnli-zafinofusp-alfa-mps-iiia-bla-plus
+  ticker: DNLI
+  type: catalyst
+  title: Zafinofusp alfa (MPS IIIA) BLA, plus data from 5 TransportVehicle programs (2027)
+  due_by: 2027-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: krsa-krsa-028-interim-alzheimer-s-proof
+  ticker: KRSA
+  type: catalyst
+  title: KRSA-028 interim Alzheimer’s proof-of-concept (amyloid clearance) data (end of 2027 or Q1 2028)
+  due_by: 2027-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: mdgl-maestro-nash-outcomes-data-f4c-late
+  ticker: MDGL
+  type: catalyst
+  title: MAESTRO-NASH OUTCOMES data, F4c (late 2027)
+  due_by: 2027-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: mtva-ph2-metald-ald-study-start-2h
+  ticker: MTVA
+  type: catalyst
+  title: Ph2 MetALD/ALD study start (2H 2027, planned)
+  due_by: 2027-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: pyc-pkd-ph1b-multiple-ascending-dose-data
+  ticker: PYC
+  type: catalyst
+  title: PKD Ph1b multiple-ascending-dose data (2027); ADOA MAD data updates through 2026–27
+  due_by: 2027-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: sabs-safeguard-registrational-ph2b-topline-sab-142
+  ticker: SABS
+  type: catalyst
+  title: SAFEGUARD registrational Ph2b topline, SAB-142 in Stage 3 T1D (2H 2027)
+  due_by: 2027-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: stok-rolling-nda-completion-2h-2027
+  ticker: STOK
+  type: catalyst
+  title: Rolling NDA completion (2H 2027)
+  due_by: 2027-12
+  status: guided
+  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'

@@ -1,0 +1,767 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadmark//biotech-catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Biotech Clinical & Regulatory
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:vrtx-povetacicept-igan-pdufa@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:VRTX: Povetacicept (IgAN) PDUFA date
+DESCRIPTION:Status: company-confirmed date\nSource: Seeded from T. Suwatthe
+ e catalyst calendar (compiled 2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,VRTX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:aciu-aci-7104-antibody-characterization-data-h2@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ACIU: ACI-7104 antibody characterization data (H2 2026) [due by Dec
+  2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,ACIU
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:amlx-avexitide-pbh-nda-submission-by-year@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:AMLX: Avexitide (PBH) NDA submission (by year-end) [due by Dec 2026
+ ]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,AMLX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:annx-archer-ii-vonaprument-ga-month-15@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ANNX: ARCHER II (vonaprument\, GA) Month-15 topline\, DMC assessmen
+ t (Q4) [due by Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:annx-tanruprubart-gbs-us-bla-submission-q4@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ANNX: Tanruprubart (GBS) US BLA submission (Q4) [due by Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:biib-litifilimab-ph3-sle-readout-guided-year@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:BIIB: Litifilimab Ph3 SLE readout (guided year-end 2026) [due by De
+ c 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,BIIB
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:gpcr-aleniglipron-body-comp-t2dm-and-switch@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:GPCR: Aleniglipron body-comp\, T2DM and SWITCH trial data (Q4) [due
+  by Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,GPCR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:iva-nativ3-ph3-topline-lanifibranor-in-mash@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:IVA: NATiV3 Ph3 topline\, lanifibranor in MASH (Q4) [due by Dec 202
+ 6]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,IVA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jspr-vensobafusp-alfa-kp-104-ph2-renal@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:JSPR: Vensobafusp alfa (KP-104) Ph2 renal basket interim data (Q4)\
+ ; new KP-104 indication announced by year-end [due by Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,JSPR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:klra-kai-4729-tri-agonist-ph1-bridging@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:KLRA: KAI-4729 (tri-agonist) Ph1 bridging trial start (by year-end)
+  [due by Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,KLRA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pepg-freedom2-10-mg-kg-dm1-data@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:PEPG: FREEDOM2 10 mg/kg DM1 data (guided Nov\; may land early Dec i
+ f slipped) [due by Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,PEPG
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prqr-ax-0810-9-mg-kg-12@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:PRQR: AX-0810 9 mg/kg + 12-wk data\; AX-0811 first healthy-voluntee
+ r data (by YE) [due by Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,PRQR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pyc-pkd-ph1a-single-ascending-dose-data@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:PYC: PKD Ph1a single-ascending-dose data presented (H2 2026) [due b
+ y Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,PYC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:sabs-prise-hatg-investigator-led-ph3-first@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:SABS: PRISE-hATG investigator-led Ph3 first patient dosed (Q4) [due
+  by Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,SABS
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:wve-post-incretin-maintenance-trial-start-600@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:WVE: Post-incretin maintenance trial start\; 600 mg WVE-007/WVE-006
+  data (timing loose) [due by Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,WVE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-healthcare-2027@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:J.P. Morgan Healthcare Conference
+DESCRIPTION:Status: company-confirmed date\nDNLI and VRTX presenting. Expec
+ t 2027 guidance updates.\nSource: Seeded from T. Suwatthee catalyst calend
+ ar (compiled 2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:conference
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dyn-z-rostudirsen-exon-51-dmd-pdufa@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:DYN: z-rostudirsen (exon 51 DMD) PDUFA date\, Priority Review\, acc
+ elerated approval
+DESCRIPTION:Status: company-confirmed date\nSource: Seeded from T. Suwatthe
+ e catalyst calendar (compiled 2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,DYN
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:aciu-fda-discussion-on-aci-7104-path@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:ACIU: FDA discussion on ACI-7104 path (early 2027)\; ACI-19764 Ph1b
+  hsCRP (H1) [due by Mar 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,ACIU
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:annx-archer-ii-sub-study-results-if@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:ANNX: ARCHER II sub-study results if Month-15 endpoint is met (Q1) 
+ [due by Mar 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dyn-z-basivarsen-dm1-achieve-registrational-cohort@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:DYN: z-basivarsen (DM1) ACHIEVE registrational cohort topline (Q1)\
+ ; z-rostudirsen US launch if approved [due by Mar 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,DYN
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jspr-briquilimab-scid-pre-bla-meeting-outcome@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:JSPR: Briquilimab SCID pre-BLA meeting outcome and next steps (Q1)\
+ ; KP-701 first-in-human (early 2027) [due by Mar 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,JSPR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:maze-ph2-horizon-data-all-mze829-cohorts@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:MAZE: Ph2 HORIZON data\, all MZE829 cohorts (early 2027) [due by Ma
+ r 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,MAZE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prqr-ax-0422-hurler-cta-filing-early@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:PRQR: AX-0422 (Hurler) CTA filing (early 2027) [due by Mar 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,PRQR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:stok-rolling-nda-submission-for-zorevunersen-begins@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:STOK: Rolling NDA submission for zorevunersen begins (Q1) [due by M
+ ar 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:alec-al137-first-in-human-dosing-australia@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:ALEC: AL137 first-in-human dosing\, Australia (no later than April)
+  [due by Apr 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,ALEC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:alec-us-ind-filing-for-al137-ph1b@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:ALEC: US IND filing for AL137 Ph1b (Q2) [due by Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,ALEC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:iva-nda-submission-if-nativ3-positive-h1@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:IVA: NDA submission if NATiV3 positive (H1) [due by Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,IVA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jspr-kp-104-pnh-end-of-phase@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:JSPR: KP-104 PNH end-of-Phase 2 meeting and next steps (H1) [due by
+  Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,JSPR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:klra-ribupatide-injection-ph2b-high-dose-obesity@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:KLRA: Ribupatide injection Ph2b high-dose obesity data and safiglip
+ ron Ph2 obesity data (both mid-2027)\; oral ribupatide Ph3 start (1H27) [d
+ ue by Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,KLRA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:krsa-krsa-028-ph1-healthy-volunteer-data@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:KRSA: KRSA-028 Ph1 healthy-volunteer data (mid-2027) [due by Jun 20
+ 27]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,KRSA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:maze-mze829-pivotal-trial-start-and-mze782@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:MAZE: MZE829 pivotal trial start and MZE782 CKD Ph2 start (H1) [due
+  by Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,MAZE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mdgl-maestro-csph-ph3-trial-initiation-h1@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:MDGL: MAESTRO-CSPH Ph3 trial initiation (H1) [due by Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,MDGL
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pepg-freedom2-12-5-mg-kg-cohort@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:PEPG: FREEDOM2 12.5 mg/kg cohort data (H1)\; then end-of-Ph2 meetin
+ g [due by Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,PEPG
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prqr-ax-0422-first-data-ax-2402@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:PRQR: AX-0422 first data\; AX-2402 (Rett) FIH\; AX-2911 China IIT\;
+  biliary atresia IIT data (all H1) [due by Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,PRQR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prta-bms-986446-anti-tau-ph2-primary@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:PRTA: BMS-986446 (anti-tau) Ph2 primary completion (1H 2027) [due b
+ y Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,PRTA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pyc-pms-program-pyc-002-ind-submission@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:PYC: PMS program (PYC-002) IND submission (1H 2027) [due by Jun 202
+ 7]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,PYC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:stok-stk-002-adoa-osprey-ph1-safety@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:STOK: STK-002 (ADOA) OSPREY Ph1 safety/efficacy data (H1) [due by J
+ un 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vrtx-chronic-pain-data-mid-2027@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:VRTX: Chronic pain data (mid-2027) [due by Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,VRTX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vtvt-catt1-ph3-topline-cadisegliatin-in-type@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:VTVT: CATT1 Ph3 topline\, cadisegliatin in type 1 diabetes (mid-202
+ 7\; 166 pts\, primary endpoint level 2/3 hypoglycemia) [due by Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,VTVT
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:biib-felzartamab-amr-ph3-readout-guided-18@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:BIIB: Felzartamab AMR Ph3 readout (guided ~18 mo from Feb 2026\; ve
+ rify) [due by Aug 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,BIIB
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:annx-archer-ii-completion-incl-month-24@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:ANNX: ARCHER II completion incl. Month-24 analyses (Q3) [due by Sep
+  2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dyn-z-basivarsen-bla-submission-for-accelerated@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:DYN: z-basivarsen BLA submission for accelerated approval (Q3) [due
+  by Sep 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,DYN
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:stok-emperor-ph3-topline-zorevunersen-in-dravet@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:STOK: EMPEROR Ph3 topline\, zorevunersen in Dravet (Q3) [due by Sep
+  2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dnli-zafinofusp-alfa-mps-iiia-bla-plus@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:DNLI: Zafinofusp alfa (MPS IIIA) BLA\, plus data from 5 TransportVe
+ hicle programs (2027) [due by Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,DNLI
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:krsa-krsa-028-interim-alzheimer-s-proof@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:KRSA: KRSA-028 interim Alzheimer’s proof-of-concept (amyloid clea
+ rance) data (end of 2027 or Q1 2028) [due by Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,KRSA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mdgl-maestro-nash-outcomes-data-f4c-late@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:MDGL: MAESTRO-NASH OUTCOMES data\, F4c (late 2027) [due by Dec 2027
+ ]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,MDGL
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mtva-ph2-metald-ald-study-start-2h@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:MTVA: Ph2 MetALD/ALD study start (2H 2027\, planned) [due by Dec 20
+ 27]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,MTVA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pyc-pkd-ph1b-multiple-ascending-dose-data@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:PYC: PKD Ph1b multiple-ascending-dose data (2027)\; ADOA MAD data u
+ pdates through 2026–27 [due by Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,PYC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:sabs-safeguard-registrational-ph2b-topline-sab-142@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:SABS: SAFEGUARD registrational Ph2b topline\, SAB-142 in Stage 3 T1
+ D (2H 2027) [due by Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,SABS
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:stok-rolling-nda-completion-2h-2027@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:STOK: Rolling NDA completion (2H 2027) [due by Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
+  2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR
