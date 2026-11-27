@@ -229,9 +229,9 @@
   ticker: ANNX
   type: earnings
   title: Q4/FY 2026 earnings
-  date: '2027-03-04'
+  date: '2027-03-29'
   status: estimated
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  source: Finnhub earnings calendar (estimate), moved from 2027-03-04
   updated: '2026-11-27'
 - id: stok-q4-2026-earnings
   ticker: STOK
@@ -277,9 +277,9 @@
   ticker: KRSA
   type: earnings
   title: Q4/FY 2026 earnings
-  date: '2027-03-11'
+  date: '2027-03-29'
   status: estimated
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  source: Finnhub earnings calendar (estimate), moved from 2027-03-11
   updated: '2026-11-27'
 - id: maze-q4-2026-earnings
   ticker: MAZE
@@ -317,9 +317,9 @@
   ticker: JSPR
   type: earnings
   title: Q4/FY 2026 earnings
-  date: '2027-03-15'
+  date: '2027-03-29'
   status: estimated
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  source: Finnhub earnings calendar (estimate), moved from 2027-03-15
   updated: '2026-11-27'
 - id: pyc-h1-fy27-earnings
   ticker: PYC
@@ -509,9 +509,9 @@
   ticker: WVE
   type: earnings
   title: Q1 2027 earnings
-  date: '2027-05-06'
+  date: '2027-04-26'
   status: estimated
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  source: Finnhub earnings calendar (estimate), moved from 2027-05-06
   updated: '2026-11-27'
 - id: annx-q1-2027-earnings
   ticker: ANNX
