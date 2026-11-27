@@ -25,6 +25,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:krsa-krsa-028-first-preclinical-poster-at@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:KRSA: KRSA-028 first preclinical poster at CTAD (Nov 2026)
+DESCRIPTION:Status: company-confirmed date\nPoster P338 was scheduled for W
+ ed 2026-11-18 (CTAD Poster Session 2) per 2026-11-05 release\; presentatio
+ n not yet confirmed by a company source. Moved from Dec 2026 window\; drop
+  due_by.\nSource: https://investors.korsana.com/news-releases/news-release
+ -details/korsana-biosciences-reports-third-quarter-2026-financial-results\
+ nLast updated: 2026-11-27
+CATEGORIES:catalyst,KRSA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:stok-zorevunersen-long-term-data-at-aes@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -65,8 +82,10 @@ DTEND;VALUE=DATE:20270101
 SUMMARY:AMLX: Avexitide (PBH) NDA submission (by year-end) [due by Dec 2026
  ]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
+ ay of window\nReaffirmed on track for NDA submission by end of 2026 in Q3 
+ 2026 results (2026-11-05)\, after positive LUCIDITY topline (2026-08-18)\n
+ Source: https://www.sec.gov/Archives/edgar/data/1658551/000119312526448525
+ /amlx-ex99_1.htm\nLast updated: 2026-11-27
 CATEGORIES:catalyst,AMLX
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -116,6 +135,24 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:gpcr-accg-2671-follow-on-accg-3535@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:GPCR: ACCG-2671 follow-on: ACCG-3535 Phase 1 initiation (Q4 2026) [
+ due by Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSecond oral amylin DACRA candidate\; Phase 1 start guided to
+  Q4 2026 per Q3 2026 release (2026-11-09). Previously guided to 2H 2026 in
+  the FY2025 release (2026-02).\nSource: https://ir.structuretx.com/news-re
+ leases/news-release-details/structure-therapeutics-reports-third-quarter-2
+ 026-financial\nLast updated: 2026-11-27
+CATEGORIES:catalyst,GPCR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:gpcr-aleniglipron-body-comp-t2dm-and-switch@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -127,6 +164,23 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
   2026-11-10)\nLast updated: 2026-11-27
 CATEGORIES:catalyst,GPCR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ibio-ibio-610-ind-equivalent-filing-by@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:IBIO: IBIO-610 IND-equivalent filing\, by year-end 2026 [due by Dec
+  2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nGuided in Q1 FY27 release (2026-11-10)\; filing not yet repo
+ rted as of 2026-11-27\nSource: https://ir.ibioinc.com/news-events/press-re
+ leases/detail/268/ibio-reports-q1-fiscal-year-2027-financial-results-and-p
+ rovides-corporate-update\nLast updated: 2026-11-27
+CATEGORIES:catalyst,IBIO
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -178,20 +232,21 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-UID:krsa-krsa-028-first-preclinical-poster-at@gadmark.github.io
+UID:mtva-vanoglipel-resmetirom-fda-end-of-phase@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:KRSA: KRSA-028 first preclinical poster at CTAD (Dec 2026) [due by 
- Dec 2026]
+SUMMARY:MTVA: Vanoglipel + resmetirom FDA End-of-Phase 2 meeting (by YE 202
+ 6) [due by Dec 2026]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nCompany said in its Q3 2026 release that the first preclinic
- al poster would be presented at CTAD later in November or December 2026\; 
- exact date not yet given\nSource: https://investors.korsana.com/news-relea
- ses/news-release-details/korsana-biosciences-reports-third-quarter-2026-fi
- nancial-results\nLast updated: 2026-11-27
-CATEGORIES:catalyst,KRSA
+ ay of window\nCompany is working to schedule the meeting before end of 202
+ 6 to discuss the development path. Slipped from 1H 2026 (Q3 2025 release\,
+  2025-11-06) to 2H 2026 (Q2 2026 release\, 2026-08-06)\; Q3 2026 release (
+ 2026-11-13) says before end of 2026.\nSource: https://ir.metaviatx.com/new
+ s-releases/news-release-details/metavia-reports-third-quarter-2026-financi
+ al-results-and\nLast updated: 2026-11-27
+CATEGORIES:catalyst,MTVA
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -201,11 +256,13 @@ DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:PEPG: FREEDOM2 10 mg/kg DM1 data (guided Nov\; may land early Dec i
- f slipped) [due by Dec 2026]
+SUMMARY:PEPG: FREEDOM2 10 mg/kg DM1 data (2H 2026) [due by Dec 2026]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
+ ay of window\nPositive topline reported 2026-11-10: 46.5% mean splicing co
+ rrection at week 13 (n=6)\, with functional gains and no SAEs or DLTs.\nSo
+ urce: https://investors.pepgen.com/news-releases/news-release-details/pepg
+ en-announces-positive-phase-2-freedom2-dm1-10-mgkg-results\nLast updated: 
+ 2026-11-27
 CATEGORIES:catalyst,PEPG
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -260,6 +317,24 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:sabs-safeguard-ph2b-sab-142-stage-3@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:SABS: SAFEGUARD Ph2b SAB-142 Stage 3 T1D enrollment completion (Q4 
+ 2026) [due by Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nReaffirmed in Q3 2026 results (2026-11-05): adult and adoles
+ cent cohorts fully enrolled\; overall enrollment completion still targeted
+  for Q4 2026.\nSource: https://www.manilatimes.net/2026/11/05/tmt-newswire
+ /globenewswire/sab-bio-reports-q3-2026-financial-results-and-provides-busi
+ ness-highlights/2462869\nLast updated: 2026-11-27
+CATEGORIES:catalyst,SABS
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:stok-stk-002-osprey-ph1-third-cohort@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -277,16 +352,38 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:vrtx-vx-670-dm1-phase-2-interim@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:VRTX: VX-670 DM1 Phase 2 interim data (by YE 2026) [due by Dec 2026
+ ]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany expects interim results from the GALILEO Phase 1/2 s
+ tudy by year-end 2026 (Q3 2026 release\, 2026-11-02).\nSource: https://inv
+ estors.vrtx.com/static-files/96eaf409-9dfc-4ccd-9964-63e3f07cb5a5\nLast up
+ dated: 2026-11-27
+CATEGORIES:catalyst,VRTX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:wve-post-incretin-maintenance-trial-start-600@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:WVE: Post-incretin maintenance trial start\; 600 mg WVE-007/WVE-006
-  data (timing loose) [due by Dec 2026]
+SUMMARY:WVE: WVE-007 post-incretin maintenance trial start and 600 mg data\
+ ; Q4 2026 [due by Dec 2026]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
+ ay of window\nQ4 2026 start last guided 2026-10-27 (WVE-007 600 mg SAD dat
+ a and WVE-006 600 mg monthly data also guided to Q4 2026). On 2026-11-13 t
+ he company said it plans to fold the maintenance study into the ongoing ti
+ rzepatide combination trial (started 2026-09-23)\; no separate start date 
+ was restated in the release excerpts reviewed.\nSource: https://ir.wavelif
+ esciences.com/news-releases/news-release-details/wave-life-sciences-report
+ s-third-quarter-2026-financial-results\nLast updated: 2026-11-27
 CATEGORIES:catalyst,WVE
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -316,6 +413,23 @@ SUMMARY:DYN: z-rostudirsen (exon 51 DMD) PDUFA date\, Priority Review\, acc
 DESCRIPTION:Status: company-confirmed date\nSource: Seeded from T. Suwatthe
  e catalyst calendar (compiled 2026-11-10)\nLast updated: 2026-11-27
 CATEGORIES:catalyst,DYN
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pepg-pgn-edodm1-dm1-freedom-ole-interim@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:PEPG: PGN-EDODM1 DM1 FREEDOM-OLE interim data (Jan 2027) [due by Ja
+ n 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany expects interim 10 mg/kg OLE safety and 5 mg/kg OLE 
+ clinical data in January 2027.\nSource: https://investors.pepgen.com/news-
+ releases/news-release-details/pepgen-reports-third-quarter-2026-financial-
+ results-and-recent\nLast updated: 2026-11-27
+CATEGORIES:catalyst,PEPG
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -420,6 +534,41 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:ibio-ibio-600-phase-1-mad-portion@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:IBIO: IBIO-600 Phase 1 MAD portion start\, Q1 2027 window [due by M
+ ar 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nGuided in Q1 FY27 release (2026-11-10)\; start not yet repor
+ ted as of 2026-11-27\nSource: https://ir.ibioinc.com/news-events/press-rel
+ eases/detail/268/ibio-reports-q1-fiscal-year-2027-financial-results-and-pr
+ ovides-corporate-update\nLast updated: 2026-11-27
+CATEGORIES:catalyst,IBIO
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ibio-ibio-600-phase-1-sad-interim@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:IBIO: IBIO-600 Phase 1 SAD interim data\, Q1 2027 window [due by Ma
+ r 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nSAD dosing completed per Q1 FY27 release (2026-11-10)\; inte
+ rim data guided for calendar Q1 2027\nSource: https://www.globenewswire.co
+ m/news-release/2026/11/10/3400258/0/en/ibio-reports-q1-fiscal-year-2027-fi
+ nancial-results-and-provides-corporate-update.html\nLast updated: 2026-11-
+ 27
+CATEGORIES:catalyst,IBIO
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:jspr-briquilimab-scid-pre-bla-meeting-outcome@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -445,6 +594,23 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nCompany expects to file a CTA and/or IND for Phase 1 in Q1 2
  027.\nSource: https://www.sec.gov/Archives/edgar/data/1788028/000121390026
  109479/ea0308420-s3_jasper.htm\nLast updated: 2026-11-27
+CATEGORIES:catalyst,JSPR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jspr-vensobafusp-alfa-kp-104-fsgs-cohort@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:JSPR: Vensobafusp alfa (KP-104) FSGS cohort first patient dosed (Q1
+  2027) [due by Mar 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nExpansion cohort in FSGS opened per Q3 2026 release (2026-11
+ -16)\; first patient dosing expected in Q1 2027.\nSource: https://www.sec.
+ gov/Archives/edgar/data/0001788028/000121390026120141/ea031213401ex99-1.ht
+ m\nLast updated: 2026-11-27
 CATEGORIES:catalyst,JSPR
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -527,6 +693,24 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
   2026-11-10)\nLast updated: 2026-11-27
 CATEGORIES:catalyst,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vrtx-inaxaplin-amplitude-interim-analysis-amkd-early@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:VRTX: Inaxaplin AMPLITUDE interim analysis AMKD (early 2027) [due b
+ y Mar 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nFull enrollment of the AMPLITUDE pivotal trial completed\; i
+ nterim analysis on track for early 2027\, with a possible U.S. accelerated
+  approval path (Q3 2026 presentation\, 2026-11-02).\nSource: https://inves
+ tors.vrtx.com/static-files/96eaf409-9dfc-4ccd-9964-63e3f07cb5a5\nLast upda
+ ted: 2026-11-27
+CATEGORIES:catalyst,VRTX
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -616,6 +800,23 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:ibio-ibio-610-first-in-human-trial@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:IBIO: IBIO-610 first-in-human trial start\, 1H 2027 window [due by 
+ Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nGuided in Q1 FY27 release (2026-11-10)\; start not yet repor
+ ted as of 2026-11-27\nSource: https://www.globenewswire.com/news-release/2
+ 026/11/10/3400258/0/en/ibio-reports-q1-fiscal-year-2027-financial-results-
+ and-provides-corporate-update.html\nLast updated: 2026-11-27
+CATEGORIES:catalyst,IBIO
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:iva-nda-submission-if-nativ3-positive-h1@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -670,9 +871,10 @@ SUMMARY:KRSA: KRSA-028 Ph1 healthy-volunteer data (mid-2027) [due by Jun 20
  27]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nReaffirmed as mid-2027 in company releases dated 2026-09-08 
- and 2026-11-05\; no change\nSource: https://investors.korsana.com/news-rel
- eases/news-release-details/korsana-biosciences-reports-third-quarter-2026-
- financial-results\nLast updated: 2026-11-27
+ and 2026-11-05\; still guided\, no change as of 2026-11-27\nSource: https:
+ //investors.korsana.com/news-releases/news-release-details/korsana-bioscie
+ nces-reports-third-quarter-2026-financial-results\nLast updated: 2026-11-2
+ 7
 CATEGORIES:catalyst,KRSA
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -703,8 +905,10 @@ DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:MDGL: MAESTRO-CSPH Ph3 trial initiation (H1) [due by Jun 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
+ ay of window\nH1 2027 initiation reaffirmed on 2026-11-03 (Q3 2026 results
+ )\, conditional on FDA discussions.\nSource: https://ir.madrigalpharma.com
+ /news-releases/news-release-details/madrigal-pharmaceuticals-reports-third
+ -quarter-2026-financial\nLast updated: 2026-11-27
 CATEGORIES:catalyst,MDGL
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -732,11 +936,13 @@ DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
-SUMMARY:PEPG: FREEDOM2 12.5 mg/kg cohort data (H1)\; then end-of-Ph2 meetin
- g [due by Jun 2027]
+SUMMARY:PEPG: FREEDOM2 12.5 mg/kg cohort data (1H 2027) [due by Jun 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
+ ay of window\nGuidance reiterated as 1H 2027 in Q3 2026 release (2026-11-1
+ 0). End-of-Phase 2 meeting split out to its own event\; it is guided separ
+ ately to 2H 2027.\nSource: https://investors.pepgen.com/news-releases/news
+ -release-details/pepgen-reports-third-quarter-2026-financial-results-and-r
+ ecent\nLast updated: 2026-11-27
 CATEGORIES:catalyst,PEPG
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -807,10 +1013,28 @@ DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
-SUMMARY:VRTX: Chronic pain data (mid-2027) [due by Jun 2027]
+SUMMARY:VRTX: Suzetrigine DPN Phase 3 data (mid-2027) [due by Jun 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
+ ay of window\nSource: https://investors.vrtx.com/news-releases/news-releas
+ e-details/vertex-reports-third-quarter-2026-financial-results\nLast update
+ d: 2026-11-27
+CATEGORIES:catalyst,VRTX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vrtx-povetacicept-gmg-phase-2-data-1h@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:VRTX: Povetacicept gMG Phase 2 data (1H 2027) [due by Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nEnrollment in the placebo-controlled Phase 2 dose-ranging st
+ udy completed\; company guided to share results in the first half of 2027 
+ (Q3 2026 release\, 2026-11-02).\nSource: https://www.sec.gov/Archives/edga
+ r/data/875320/000087532026000287/ex-991_q32026.htm\nLast updated: 2026-11-
+ 27
 CATEGORIES:catalyst,VRTX
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -861,6 +1085,24 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
   2026-11-10)\nLast updated: 2026-11-27
 CATEGORIES:catalyst,BIIB
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jspr-kp-701-development-candidate-selection-discovery@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:JSPR: KP-701 development candidate selection\, discovery complement
+  programs (mid-2027) [due by Aug 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nDiscovery-stage long-acting complement-targeted biologics\; 
+ development candidate selection expected in mid-2027 per latest S-3. due_b
+ y set to the last month of the mid-2027 window (Jun to Aug).\nSource: http
+ s://www.sec.gov/Archives/edgar/data/1788028/000121390026109479/ea0308420-s
+ 3_jasper.htm\nLast updated: 2026-11-27
+CATEGORIES:catalyst,JSPR
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -926,6 +1168,39 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:amlx-avexitide-pbh-commercial-launch-if-approved@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:AMLX: Avexitide (PBH) commercial launch\, if approved (2027) [due b
+ y Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany anticipates a potential 2027 launch if approved\; no
+  PDUFA date set until NDA is submitted and accepted\nSource: https://www.s
+ ec.gov/Archives/edgar/data/1658551/000119312526448525/amlx-ex99_1.htm\nLas
+ t updated: 2026-11-27
+CATEGORIES:catalyst,AMLX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dnli-dnl593-ptv-pgrn-data-2027@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:DNLI: DNL593 (PTV:PGRN) data\, 2027 [due by Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nMoved from end-2026 to 2027 per Q3 2026 release (2026-11-03)
+ \, which lists it among five TransportVehicle programs expected to generat
+ e data in 2027.\nSource: https://www.sec.gov/Archives/edgar/data/000171489
+ 9/000171489926000107/ex991pressreleaseq32026.htm\nLast updated: 2026-11-27
+CATEGORIES:catalyst,DNLI
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:dnli-dnl921-atv-abeta-alzheimer-s-safety@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -940,6 +1215,22 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  26-11-03).\nSource: https://investors.denalitherapeutics.com/news-releases
  /news-release-details/denali-therapeutics-reports-second-quarter-2026-fina
  ncial\nLast updated: 2026-11-27
+CATEGORIES:catalyst,DNLI
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dnli-dnl952-etv-gaa-pompe-data-2027@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:DNLI: DNL952 (ETV:GAA) Pompe data\, 2027 [due by Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nExpected to generate data in 2027 per Q3 2026 release (2026-
+ 11-03)\, listed among five TransportVehicle programs.\nSource: https://www
+ .sec.gov/Archives/edgar/data/0001714899/000171489926000107/ex991pressrelea
+ seq32026.htm\nLast updated: 2026-11-27
 CATEGORIES:catalyst,DNLI
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1008,8 +1299,10 @@ DTEND;VALUE=DATE:20280101
 SUMMARY:MDGL: MAESTRO-NASH OUTCOMES data\, F4c (late 2027) [due by Dec 2027
  ]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
+ ay of window\nLate 2027 data timing reaffirmed on 2026-11-03 (Q3 2026 resu
+ lts)\; events still accruing\, so readout could move later.\nSource: https
+ ://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharm
+ aceuticals-reports-third-quarter-2026-financial\nLast updated: 2026-11-27
 CATEGORIES:catalyst,MDGL
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1020,12 +1313,33 @@ DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
-SUMMARY:MTVA: Ph2 MetALD/ALD study start (2H 2027\, planned) [due by Dec 20
- 27]
+SUMMARY:MTVA: DA-1726 Ph2 MetALD/ALD study start (2H 2027\, planned) [due b
+ y Dec 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
+ ay of window\nQ3 2026 results (2026-11-13) reiterated a 48-week\, non-biop
+ sy Phase 2 in up to 150 subjects\, targeted to begin 2H 2027\; timing unch
+ anged.\nSource: https://ir.metaviatx.com/news-releases/news-release-detail
+ s/metavia-reports-third-quarter-2026-financial-results-and\nLast updated: 
+ 2026-11-27
 CATEGORIES:catalyst,MTVA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pepg-pgn-edodm1-dm1-end-of-phase@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:PEPG: PGN-EDODM1 DM1 end-of-Phase 2 meeting (2H 2027) [due by Dec 2
+ 027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany expects FREEDOM2 and FREEDOM-OLE data to support an 
+ EOP2 meeting in 2H 2027\, pending removal of the FDA partial clinical hold
+ .\nSource: https://investors.pepgen.com/news-releases/news-release-details
+ /pepgen-reports-third-quarter-2026-financial-results-and-recent\nLast upda
+ ted: 2026-11-27
+CATEGORIES:catalyst,PEPG
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -1070,6 +1384,24 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
   2026-11-10)\nLast updated: 2026-11-27
 CATEGORIES:catalyst,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:wve-wve-007-phase-2a-six-month@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:WVE: WVE-007 Phase 2a six-month monotherapy data\, obesity\; 2027 [
+ due by Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany expects six-month data from the Phase 2a monotherapy
+  trial in higher-BMI participants in 2027 (stated 2026-11-13).\nSource: ht
+ tps://ir.wavelifesciences.com/news-releases/news-release-details/wave-life
+ -sciences-highlights-wve-007-inhbe-sirna-progress\nLast updated: 2026-11-2
+ 7
+CATEGORIES:catalyst,WVE
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -1138,6 +1470,23 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  /www.sec.gov/Archives/edgar/data/0001818794/000181879426000013/dyn-ex99_1.
  htm\nLast updated: 2026-11-27
 CATEGORIES:catalyst,DYN
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:klra-ribupatide-injection-global-ph3-kainetic-obesity@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20280630
+DTEND;VALUE=DATE:20280701
+SUMMARY:KLRA: Ribupatide injection global Ph3 KaiNETIC obesity data (mid-20
+ 28) [due by Jun 2028]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany guides global Phase 3 obesity data for mid-2028 per 
+ Q3 2026 release (2026-11-04)\; trial fully enrolled.\nSource: https://www.
+ sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1
+ .htm\nLast updated: 2026-11-27
+CATEGORIES:catalyst,KLRA
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
