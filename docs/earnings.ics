@@ -81,6 +81,21 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:iva-fy-2026-earnings@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:IVA: FY 2026 results
+DESCRIPTION:Status: company-confirmed date\nMoved from estimated 2027-03-30
+  after company announced the date in its Q3 2026 release (2026-11-23)\nSou
+ rce: https://www.sec.gov/Archives/edgar/data/0001756594/000117184326007656
+ /exh_991.htm\nLast updated: 2026-11-27
+CATEGORIES:earnings,IVA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:mdgl-q4-2026-earnings@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -371,20 +386,6 @@ DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource:
  Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
  ed from prior-year pattern\nLast updated: 2026-11-27
 CATEGORIES:earnings,MTVA
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-UID:iva-fy-2026-earnings@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
-DTSTART;VALUE=DATE:20270330
-DTEND;VALUE=DATE:20270331
-SUMMARY:IVA: FY 2026 results (est.)
-DESCRIPTION:Status: ESTIMATED date (not yet announced by company)\nSource: 
- Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)\; project
- ed from prior-year pattern\nLast updated: 2026-11-27
-CATEGORIES:earnings,IVA
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT

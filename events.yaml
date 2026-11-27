@@ -69,8 +69,9 @@
   title: Vensobafusp alfa (KP-104) Ph2 renal basket interim data (Q4); new KP-104 indication announced by year-end
   due_by: 2026-12
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://www.sec.gov/Archives/edgar/data/1788028/000121390026120141/ea031213401ex99-1.htm
   updated: '2026-11-27'
+  notes: 'Q3 2026 release (2026-11-16): IgAN Stage 1 interim data still guided for Q4 2026; FSGS expansion cohort opening announced in the same release.'
 - id: klra-kai-4729-tri-agonist-ph1-bridging
   ticker: KLRA
   type: catalyst
@@ -90,11 +91,12 @@
 - id: prqr-ax-0810-9-mg-kg-12
   ticker: PRQR
   type: catalyst
-  title: AX-0810 9 mg/kg + 12-wk data; AX-0811 first healthy-volunteer data (by YE)
+  title: AX-0810 9 mg/kg + 12-wk data; AX-0811 preclinical data (Dec 2026)
   due_by: 2026-12
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://www.globenewswire.com/news-release/2026/11/12/3401427/33039/en/proqr-announces-third-quarter-2026-operating-and-financial-results.html
   updated: '2026-11-27'
+  notes: AX-0811 healthy-volunteer data moved from YE 2026 to early Jan 2027 per Q3 2026 release (2026-11-12); AX-0810 9 mg/kg and 12-wk data and AX-0811 preclinical data still guided to Dec 2026
 - id: pyc-pkd-ph1a-single-ascending-dose-data
   ticker: PYC
   type: catalyst
@@ -341,18 +343,20 @@
   ticker: IVA
   type: earnings
   title: FY 2026 results
-  date: '2027-03-30'
-  status: estimated
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10); projected from prior-year pattern
+  date: '2027-02-18'
+  status: confirmed
+  source: https://www.sec.gov/Archives/edgar/data/0001756594/000117184326007656/exh_991.htm
   updated: '2026-11-27'
+  notes: Moved from estimated 2027-03-30 after company announced the date in its Q3 2026 release (2026-11-23)
 - id: aciu-fda-discussion-on-aci-7104-path
   ticker: ACIU
   type: catalyst
-  title: FDA discussion on ACI-7104 path (early 2027); ACI-19764 Ph1b hsCRP (H1)
+  title: ACI-7104 FDA development path discussion (early 2027)
   due_by: 2027-03
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://ir.acimmune.com/news-releases/news-release-details/ac-immune-third-quarter-2026-financial-and-corporate-update
   updated: '2026-11-27'
+  notes: ACI-19764 hsCRP readout split into its own event per Q3 2026 update (2026-11-04)
 - id: annx-archer-ii-sub-study-results-if
   ticker: ANNX
   type: catalyst
@@ -364,18 +368,18 @@
 - id: dyn-z-basivarsen-dm1-achieve-registrational-cohort
   ticker: DYN
   type: catalyst
-  title: z-basivarsen (DM1) ACHIEVE registrational cohort topline (Q1); z-rostudirsen US launch if approved
+  title: z-basivarsen (DM1) ACHIEVE registrational cohort topline, Q1 2027
   due_by: 2027-03
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://www.globenewswire.com/news-release/2026/11/05/3396308/0/en/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights.html
   updated: '2026-11-27'
 - id: jspr-briquilimab-scid-pre-bla-meeting-outcome
   ticker: JSPR
   type: catalyst
-  title: Briquilimab SCID pre-BLA meeting outcome and next steps (Q1); KP-701 first-in-human (early 2027)
+  title: Briquilimab SCID pre-BLA meeting outcome and next steps (Q1)
   due_by: 2027-03
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://www.sec.gov/Archives/edgar/data/1788028/000121390026109479/ea0308420-s3_jasper.htm
   updated: '2026-11-27'
 - id: maze-ph2-horizon-data-all-mze829-cohorts
   ticker: MAZE
@@ -383,8 +387,9 @@
   title: Ph2 HORIZON data, all MZE829 cohorts (early 2027)
   due_by: 2027-03
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://www.globenewswire.com/news-release/2026/11/9/3398948/0/en/maze-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html
   updated: '2026-11-27'
+  notes: Enrollment completed (Q3 release 2026-11-09, more than 50 patients). Final data guided to early 2027; window narrowed from late 2026 or early 2027 (Q2 release 2026-08-11).
 - id: prqr-ax-0422-hurler-cta-filing-early
   ticker: PRQR
   type: catalyst
@@ -423,8 +428,9 @@
   title: AL137 first-in-human dosing, Australia (no later than April)
   due_by: 2027-04
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://investors.alector.com/news-releases/news-release-details/alector-reports-third-quarter-2026-financial-results-and
   updated: '2026-11-27'
+  notes: HREC registration submitted in Australia October 2026; Q3 2026 results release (2026-11-05) still targets first-in-human SC dosing no later than April 2027
 - id: vrtx-q1-2027-earnings
   ticker: VRTX
   type: earnings
@@ -607,8 +613,9 @@
   title: US IND filing for AL137 Ph1b (Q2)
   due_by: 2027-06
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://investors.alector.com/news-releases/news-release-details/alector-reports-third-quarter-2026-financial-results-and
   updated: '2026-11-27'
+  notes: Moved from Q1 to Q2 2027 per Q3 2026 results release (2026-11-05); Phase 1b in AD patients to follow
 - id: iva-nda-submission-if-nativ3-positive-h1
   ticker: IVA
   type: catalyst
@@ -639,16 +646,18 @@
   title: KRSA-028 Ph1 healthy-volunteer data (mid-2027)
   due_by: 2027-06
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://investors.korsana.com/news-releases/news-release-details/korsana-biosciences-reports-third-quarter-2026-financial-results
   updated: '2026-11-27'
+  notes: Reaffirmed as mid-2027 in company releases dated 2026-09-08 and 2026-11-05; no change
 - id: maze-mze829-pivotal-trial-start-and-mze782
   ticker: MAZE
   type: catalyst
   title: MZE829 pivotal trial start and MZE782 CKD Ph2 start (H1)
   due_by: 2027-06
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://www.globenewswire.com/news-release/2026/11/9/3398948/0/en/maze-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html
   updated: '2026-11-27'
+  notes: 'Reaffirmed in Q3 release (2026-11-09): MZE829 pivotal start planned H1 2027 subject to regulatory feedback; MZE782 CKD Phase 2 start planned H1 2027.'
 - id: mdgl-maestro-csph-ph3-trial-initiation-h1
   ticker: MDGL
   type: catalyst
@@ -711,8 +720,9 @@
   title: CATT1 Ph3 topline, cadisegliatin in type 1 diabetes (mid-2027; 166 pts, primary endpoint level 2/3 hypoglycemia)
   due_by: 2027-06
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://www.globenewswire.com/news-release/2026/11/5/3397006/0/en/vtv-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html
   updated: '2026-11-27'
+  notes: Phase 3 enrollment completed Oct 2026 with 166 randomized; mid-2027 topline guidance reaffirmed in Q3 2026 results (2026-11-05). No date change.
 - id: biib-q2-2027-earnings
   ticker: BIIB
   type: earnings
@@ -1143,16 +1153,18 @@
   title: Zafinofusp alfa (MPS IIIA) BLA, plus data from 5 TransportVehicle programs (2027)
   due_by: 2027-12
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://www.sec.gov/Archives/edgar/data/0001714899/000171489926000107/ex991pressreleaseq32026.htm
   updated: '2026-11-27'
+  notes: 'Q3 2026 release (2026-11-03): BLA on track for 2027 and TransportVehicle data expected in 2027. DNL593 (PTV:PGRN) data was previously guided to end-2026 per Q1 2026 release (2026-05-07) and now sits in 2027. Sanfilippo Phase 1/2 data timing (Feb 2027) appears only in secondary transcript coverage and is not yet confirmed by a company release.'
 - id: krsa-krsa-028-interim-alzheimer-s-proof
   ticker: KRSA
   type: catalyst
   title: KRSA-028 interim Alzheimer’s proof-of-concept (amyloid clearance) data (end of 2027 or Q1 2028)
-  due_by: 2027-12
+  due_by: 2028-03
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  source: https://investors.korsana.com/news-releases/news-release-details/korsana-biosciences-reports-third-quarter-2026-financial-results
   updated: '2026-11-27'
+  notes: Window now year-end 2027 or Q1 2028 per company releases (2026-09-08, reaffirmed 2026-11-05); previously due by end of 2027
 - id: mdgl-maestro-nash-outcomes-data-f4c-late
   ticker: MDGL
   type: catalyst
@@ -1192,4 +1204,247 @@
   due_by: 2027-12
   status: guided
   source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
+  updated: '2026-11-27'
+- id: aciu-aci-19764-ph1b-hscrp-results-h1
+  ticker: ACIU
+  type: catalyst
+  title: ACI-19764 Ph1b hsCRP results (H1 2027)
+  due_by: 2027-06
+  status: guided
+  notes: Moved from year-end 2026 (Phase 1b initial results, 2026-08-20) to early 2027 / H1 2027 per Q3 2026 update (2026-11-04)
+  source: https://ir.acimmune.com/news-releases/news-release-details/ac-immune-third-quarter-2026-financial-and-corporate-update
+  updated: '2026-11-27'
+- id: aciu-aci-7104-vacsyn-part-1-week
+  ticker: ACIU
+  type: catalyst
+  title: ACI-7104 VacSYn Part 1 week-100 data (H2 2026)
+  date: '2026-09-23'
+  status: confirmed
+  notes: 'Reported 2026-09-23: positive safety and immunogenicity through week 100 in Phase 2 VacSYn Part 1; antibodies detected in CSF'
+  source: https://ir.acimmune.com/news
+  updated: '2026-11-27'
+- id: alec-al164-first-in-human-study-tauopathies
+  ticker: ALEC
+  type: catalyst
+  title: AL164 first-in-human study, tauopathies (Q2 2028)
+  due_by: 2028-06
+  status: guided
+  notes: Added from Q3 2026 results release (2026-11-05), which targets first-in-human study in Q2 2028
+  source: https://investors.alector.com/news-releases/news-release-details/alector-reports-third-quarter-2026-financial-results-and
+  updated: '2026-11-27'
+- id: alec-al062-first-in-human-study-q2
+  ticker: ALEC
+  type: catalyst
+  title: AL062 first-in-human study (Q2 2028)
+  due_by: 2028-06
+  status: guided
+  notes: Added from Q3 2026 results release (2026-11-05), which targets first-in-human study in Q2 2028
+  source: https://investors.alector.com/news-releases/news-release-details/alector-reports-third-quarter-2026-financial-results-and
+  updated: '2026-11-27'
+- id: amlx-avexitide-pbh-phase-3-lucidity-topline
+  ticker: AMLX
+  type: catalyst
+  title: Avexitide (PBH) Phase 3 LUCIDITY topline data
+  date: '2026-08-18'
+  status: confirmed
+  notes: 'Outcome 2026-08-18: positive topline, LUCIDITY met its FDA-agreed primary endpoint; the company stated the NDA plan at the same time.'
+  source: https://investors.amylyx.com/news-releases/news-release-details/amylyx-pharmaceuticals-announces-positive-topline-results-0
+  updated: '2026-11-27'
+- id: amlx-avexitide-pbh-lucidity-late-breaker-at
+  ticker: AMLX
+  type: catalyst
+  title: Avexitide (PBH) LUCIDITY late-breaker at ObesityWeek
+  date: '2026-11-15'
+  status: confirmed
+  notes: Scheduled as a late-breaking oral presentation at ObesityWeek 2026 per the 2026-11-05 Q3 release; presentation outcome not yet verified against a company source.
+  source: https://www.amylyx.com/news/amylyx-pharmaceuticals-reports-third-quarter-2026-financial-results
+  updated: '2026-11-27'
+- id: dnli-dnl628-otv-mapt-alzheimer-s-biomarker
+  ticker: DNLI
+  type: catalyst
+  title: DNL628 (OTV:MAPT) Alzheimer's biomarker data, 1H 2027
+  due_by: 2027-06
+  status: guided
+  notes: Initial clinical biomarker data from ongoing Phase 1b study expected in 1H 2027 per Q2 2026 release (2026-08-06). Phase 1b CTA approved Jan 2026.
+  source: https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-reports-second-quarter-2026-financial
+  updated: '2026-11-27'
+- id: dnli-dnl921-atv-abeta-alzheimer-s-safety
+  ticker: DNLI
+  type: catalyst
+  title: DNL921 (ATV:Abeta) Alzheimer's safety and PoC data, 2027
+  due_by: 2027-12
+  status: guided
+  notes: Safety and clinical proof-of-concept data from ongoing Phase 1/1b study in healthy volunteers and Alzheimer's participants expected in 2027 per Q2 2026 release (2026-08-06); reiterated in Q3 2026 release (2026-11-03).
+  source: https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-reports-second-quarter-2026-financial
+  updated: '2026-11-27'
+- id: dyn-z-rostudirsen-exon-51-dmd-us
+  ticker: DYN
+  type: catalyst
+  title: z-rostudirsen (exon 51 DMD) US launch, Q1 2027 window
+  due_by: 2027-03
+  status: guided
+  notes: Guided Q1 2027 if approved on the anticipated timeline; PDUFA is 2027-01-21. Reaffirmed in Q3 2026 release (2026-11-05).
+  source: https://www.sec.gov/Archives/edgar/data/0001818794/000181879426000013/dyn-ex99_1.htm
+  updated: '2026-11-27'
+- id: dyn-z-basivarsen-dm1-us-launch-h1
+  ticker: DYN
+  type: catalyst
+  title: z-basivarsen (DM1) US launch, H1 2028 window
+  due_by: 2028-06
+  status: guided
+  notes: Guided H1 2028, assuming Priority Review and approval on the anticipated timeline. Per Q3 2026 release (2026-11-05).
+  source: https://www.sec.gov/Archives/edgar/data/0001818794/000181879426000013/dyn-ex99_1.htm
+  updated: '2026-11-27'
+- id: gpcr-accg-2671-obesity-mad-topline-data
+  ticker: GPCR
+  type: catalyst
+  title: ACCG-2671 obesity MAD topline data (1H 2027)
+  due_by: 2027-06
+  status: guided
+  notes: Initial 12-week MAD dosing began per Q3 2026 release (2026-11-09); topline guided to 1H 2027. Phase 1 SAD data reported 2026-11-09.
+  source: https://www.sec.gov/Archives/edgar/data/1888886/000110465926124494/tm2629207d1_ex99-1.htm
+  updated: '2026-11-27'
+- id: gpcr-aleniglipron-obesity-phase-3-accomplish-topline
+  ticker: GPCR
+  type: catalyst
+  title: Aleniglipron obesity Phase 3 ACCOMPLISH topline (2H 2028)
+  due_by: 2028-12
+  status: guided
+  notes: ACCOMPLISH-1 and -2 enrolling as of Q3 2026 release (2026-11-09); topline guided to 2H 2028.
+  source: https://www.sec.gov/Archives/edgar/data/1888886/000110465926124494/tm2629207d1_ex99-1.htm
+  updated: '2026-11-27'
+- id: gpcr-oral-amylin-plus-glp-1-combination
+  ticker: GPCR
+  type: catalyst
+  title: Oral amylin plus GLP-1 combination trial start (2027)
+  due_by: 2027-12
+  status: guided
+  notes: Company expects to initiate a clinical trial of combined oral small molecule amylin and GLP-1 receptor agonists in 2027, per Q3 2026 release (2026-11-09).
+  source: https://www.globenewswire.com/news-release/2026/11/09/3398932/0/en/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html
+  updated: '2026-11-27'
+- id: iva-lanifibranor-us-launch-in-mash-2028
+  ticker: IVA
+  type: catalyst
+  title: Lanifibranor US launch in MASH (2028)
+  due_by: 2028-12
+  status: guided
+  notes: Company targets 2028 launch subject to FDA approval, per 2026-09-02 release. Timelines described as targets, not commitments.
+  source: https://www.sec.gov/Archives/edgar/data/0001756594/000117184326005860/exh_991.htm
+  updated: '2026-11-27'
+- id: jspr-vensobafusp-alfa-kp-104-ph2-renal-2
+  ticker: JSPR
+  type: catalyst
+  title: Vensobafusp alfa (KP-104) Ph2 renal basket updated Stage 1 data (Q1 2027)
+  due_by: 2027-03
+  status: guided
+  notes: Pulled forward from Q2 2027 (merger investor deck) per Q3 2026 release (2026-11-16).
+  source: https://www.sec.gov/Archives/edgar/data/1788028/000121390026120141/ea031213401ex99-1.htm
+  updated: '2026-11-27'
+- id: jspr-kp-701-phase-1-cta-ind
+  ticker: JSPR
+  type: catalyst
+  title: KP-701 Phase 1 CTA/IND filing (Q1 2027)
+  due_by: 2027-03
+  status: guided
+  notes: Company expects to file a CTA and/or IND for Phase 1 in Q1 2027.
+  source: https://www.sec.gov/Archives/edgar/data/1788028/000121390026109479/ea0308420-s3_jasper.htm
+  updated: '2026-11-27'
+- id: jspr-kp-701-first-in-human-data
+  ticker: JSPR
+  type: catalyst
+  title: KP-701 first-in-human data (Q3 2027)
+  due_by: 2027-09
+  status: guided
+  notes: Replaces early 2027 first-in-human timing previously in the briquilimab entry; company plans to report first-in-human data in Q3 2027.
+  source: https://www.sec.gov/Archives/edgar/data/1788028/000121390026109479/ea0308420-s3_jasper.htm
+  updated: '2026-11-27'
+- id: krsa-krsa-028-first-preclinical-poster-at
+  ticker: KRSA
+  type: catalyst
+  title: KRSA-028 first preclinical poster at CTAD (Dec 2026)
+  due_by: 2026-12
+  status: guided
+  notes: Company said in its Q3 2026 release that the first preclinical poster would be presented at CTAD later in November or December 2026; exact date not yet given
+  source: https://investors.korsana.com/news-releases/news-release-details/korsana-biosciences-reports-third-quarter-2026-financial-results
+  updated: '2026-11-27'
+- id: maze-mze782-pku-ph2-cipher-topline-data
+  ticker: MAZE
+  type: catalyst
+  title: MZE782 PKU Ph2 CIPheR topline data (2027)
+  due_by: 2027-12
+  status: guided
+  notes: Enrollment ongoing per Q3 2026 release (2026-11-09); topline guided to 2027 with no narrower window.
+  source: https://www.globenewswire.com/news-release/2026/11/9/3398948/0/en/maze-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html
+  updated: '2026-11-27'
+- id: mtva-da-1726-ph1-last-patient-visit
+  ticker: MTVA
+  type: catalyst
+  title: DA-1726 Ph1 last patient visit (Part 3A)
+  date: '2026-11-17'
+  status: confirmed
+  notes: 'Completed 2026-11-17: final Part 3A visit done after treatment was extended from 16 to 24 weeks; full Part 3A/3B data guided for Q1 2027.'
+  source: https://www.prnewswire.com/news-releases/metavia-announces-completion-of-last-patient-visit-in-extended-24-week-phase-1-part-3a-study-of-da-1726-302941712.html
+  updated: '2026-11-27'
+- id: mtva-da-1726-ph1-part-3a-3b
+  ticker: MTVA
+  type: catalyst
+  title: DA-1726 Ph1 Part 3A/3B full data (Q1 2027)
+  due_by: 2027-03
+  status: guided
+  notes: Company guides full Part 3A and 3B data in Q1 2027; the 3B interim data (68.1% liver fat reduction) was already reported in November 2026.
+  source: https://www.prnewswire.com/news-releases/metavia-announces-completion-of-last-patient-visit-in-extended-24-week-phase-1-part-3a-study-of-da-1726-302941712.html
+  updated: '2026-11-27'
+- id: mtva-vanoglipel-resmetirom-ph2a-mash-start-1h
+  ticker: MTVA
+  type: catalyst
+  title: Vanoglipel + resmetirom Ph2a MASH start (1H 2027)
+  due_by: 2027-06
+  status: guided
+  notes: Randomized 12-week Phase 2a non-biopsy proof-of-concept study targeted to start in the first half of 2027 per Q3 2026 results.
+  source: https://ir.metaviatx.com/news-releases/news-release-details/metavia-reports-third-quarter-2026-financial-results-and
+  updated: '2026-11-27'
+- id: prqr-ax-0811-first-healthy-volunteer-target
+  ticker: PRQR
+  type: catalyst
+  title: AX-0811 first healthy-volunteer target engagement data (early 2027)
+  due_by: 2027-01
+  status: guided
+  notes: Moved from YE 2026 to early Jan 2027 per Q3 2026 release (2026-11-12); Cohorts 1 and 2 fully enrolled
+  source: https://www.globenewswire.com/news-release/2026/11/12/3401427/33039/en/proqr-announces-third-quarter-2026-operating-and-financial-results.html
+  updated: '2026-11-27'
+- id: stok-zorevunersen-long-term-data-at-aes
+  ticker: STOK
+  type: catalyst
+  title: Zorevunersen long-term data at AES 2026 (poster Dec 7)
+  date: '2026-12-07'
+  status: confirmed
+  notes: Company-announced 2026-11-23. AES Annual Meeting Dec 4-8, Denver. Poster 3.295 (Dec 7, 12:00-1:45 PM MST) with 4-year OLE data; industry symposium Dec 6.
+  source: https://investor.stoketherapeutics.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-announce-presentations-long-term
+  updated: '2026-11-27'
+- id: stok-pre-nda-fda-meeting-zorevunersen-h2
+  ticker: STOK
+  type: catalyst
+  title: Pre-NDA FDA meeting, zorevunersen (H2 2026)
+  date: '2026-10-05'
+  status: confirmed
+  notes: Completed 2026-10-05 per company release. FDA feedback covered NDA timing, data package and Vineland-3 MMRM analysis; NDA submission still guided to H2 2027.
+  source: https://www.businesswire.com/news/home/20261005238322/en/Stoke-Therapeutics-Announces-Completion-of-Successful-Meeting-with-the-FDA-to-Align-on-Planned-U.S.-NDA-for-Zorevunersen-an-Investigational-Medicine-for-the-Treatment-of-Dravet-Syndrome
+  updated: '2026-11-27'
+- id: stok-stk-002-osprey-ph1-third-cohort
+  ticker: STOK
+  type: catalyst
+  title: STK-002 OSPREY Ph1 third cohort dosing complete (YE 2026)
+  due_by: 2026-12
+  status: guided
+  notes: 'Per Q3 2026 10-Q (filed late Oct 2026): dosing of the third cohort recently initiated and expected to complete by end of 2026.'
+  source: https://www.sec.gov/Archives/edgar/data/0001623526/000119312526445326/stok-20260930.htm
+  updated: '2026-11-27'
+- id: vrtx-vx-993-dpn-phase-2-data
+  ticker: VRTX
+  type: catalyst
+  title: VX-993 DPN Phase 2 data (mid-2027)
+  due_by: 2027-06
+  status: guided
+  notes: Company guided on track to complete enrollment by end of 2026 and share results mid-2027 (Q3 2026 release, 2026-11-02).
+  source: https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm
   updated: '2026-11-27'
