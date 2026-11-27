@@ -25,6 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:pepg-freedom2-10-mg-kg-dm1-data@gadmark.github.io
+DTSTAMP:20261127T000000Z
+LAST-MODIFIED:20261127T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:PEPG: FREEDOM2 10 mg/kg DM1 data (2H 2026)
+DESCRIPTION:Status: company-confirmed date\nPositive topline reported 2026-
+ 11-10: 46.5% mean splicing correction at week 13 (n=6)\, with functional g
+ ains and no SAEs or DLTs.\nSource: https://investors.pepgen.com/news-relea
+ ses/news-release-details/pepgen-announces-positive-phase-2-freedom2-dm1-10
+ -mgkg-results\nLast updated: 2026-11-27
+CATEGORIES:catalyst,PEPG
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:krsa-krsa-028-first-preclinical-poster-at@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -247,23 +263,6 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  s-releases/news-release-details/metavia-reports-third-quarter-2026-financi
  al-results-and\nLast updated: 2026-11-27
 CATEGORIES:catalyst,MTVA
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-UID:pepg-freedom2-10-mg-kg-dm1-data@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:PEPG: FREEDOM2 10 mg/kg DM1 data (2H 2026) [due by Dec 2026]
-DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nPositive topline reported 2026-11-10: 46.5% mean splicing co
- rrection at week 13 (n=6)\, with functional gains and no SAEs or DLTs.\nSo
- urce: https://investors.pepgen.com/news-releases/news-release-details/pepg
- en-announces-positive-phase-2-freedom2-dm1-10-mgkg-results\nLast updated: 
- 2026-11-27
-CATEGORIES:catalyst,PEPG
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT

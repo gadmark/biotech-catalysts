@@ -52,7 +52,8 @@ Rules:
   mid-2027, 2H 2027, year-end) use "due_by": "YYYY-MM" = last month of window, status "guided",
   and keep the window wording in the title.
 - Never downgrade confirmed to estimated. Never change a confirmed date without a company source.
-- When a catalyst has happened, keep it; set "notes" to a one-line outcome with date.
+- When a catalyst has happened, keep it: set "date" to the day it happened, "status" to "confirmed",
+  and "notes" to a one-line outcome. (This moves it off the end of its old window.)
 - When guidance slipped, move date/due_by and put old timing in notes, e.g.
   "Moved from Q3 to Q4 2027 per 10-Q (2027-08-05)".
 - Every change needs a "source" URL from the company, SEC, FDA, or a newswire.
@@ -70,6 +71,28 @@ Reply with ONLY a JSON object in a ```json fence:
     "date": "YYYY-MM-DD" or "due_by": "YYYY-MM", "status": "...", "notes": "..."}},
     "reason": "<one line>", "source": "<url>"}}
 ]}}"""
+
+
+def fix_json(bad_text, err):
+    """Cheap no-tools call that repairs malformed JSON (e.g. unescaped quotes)."""
+    body = {"model": MODEL, "max_tokens": 4096,
+            "messages": [{"role": "user", "content":
+                          f"This JSON failed to parse ({err}). Return it corrected, same content, inside a "
+                          f"```json fence and nothing else. Escape any double quotes inside strings.\n\n{bad_text}"}]}
+    req = urllib.request.Request(
+        "https://api.anthropic.com/v1/messages", data=json.dumps(body).encode(),
+        headers={"x-api-key": API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+        method="POST")
+    with urllib.request.urlopen(req, timeout=120) as r:
+        resp = json.loads(r.read())
+    return "".join(b.get("text", "") for b in resp["content"] if b.get("type") == "text")
+
+
+def parse_changes(text):
+    m = re.search(r"```json\s*(\{.*?\})\s*```", text, re.S) or re.search(r"(\{.*\})", text, re.S)
+    if not m:
+        raise ValueError("no JSON in reply")
+    return json.loads(m.group(1)).get("changes", [])
 
 
 class FatalAPI(Exception):
@@ -249,10 +272,10 @@ for t in todo:
             fatal = str(ex)
             break
     try:
-        m = re.search(r"```json\s*(\{.*?\})\s*```", text, re.S) or re.search(r"(\{.*\})", text, re.S)
-        changes = json.loads(m.group(1)).get("changes", []) if m else None
-        if changes is None:
-            raise ValueError("no JSON in reply")
+        try:
+            changes = parse_changes(text)
+        except json.JSONDecodeError as jerr:
+            changes = parse_changes(fix_json(text, jerr))
     except Exception as ex:  # noqa: BLE001
         summary.append(f"{t}: review failed ({ex}); queue items left open")
         continue
