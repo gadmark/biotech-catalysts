@@ -15,6 +15,7 @@ import pathlib
 import re
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 import yaml
@@ -56,6 +57,9 @@ Rules:
   "Moved from Q3 to Q4 2027 per 10-Q (2027-08-05)".
 - Every change needs a "source" URL from the company, SEC, FDA, or a newswire.
 - Titles short: drug, indication, event, window. No em dashes anywhere.
+- Only add UPCOMING events (date today or later, or a window not yet ended). Record outcomes of past
+  events only as notes on events already in the calendar.
+- Every source must be the specific page (press release, filing), never a homepage or news index.
 - If nothing needs changing, return an empty changes list. Do not invent milestones.
 
 Reply with ONLY a JSON object in a ```json fence:
@@ -129,8 +133,8 @@ def valid_fields(f):
 def apply(t, ch):
     src = str(ch.get("source") or "")
     reason = clean(ch.get("reason") or "")
-    if not src.startswith("http"):
-        return f"no source URL ({reason})"
+    if not src.startswith("http") or len(urllib.parse.urlparse(src).path.strip("/")) < 12:
+        return f"source URL missing or too generic: {src or 'none'}"
     if ch.get("op") == "update":
         e = next((x for x in events if x["id"] == ch.get("id") and x["ticker"] == t), None)
         if not e:
@@ -164,6 +168,8 @@ def apply(t, ch):
         bad = valid_fields(ev)
         if bad or not (ev.get("date") or ev.get("due_by")):
             return bad or "new event needs date or due_by"
+        if str(ev.get("date") or "9999") < str(TODAY) or str(ev.get("due_by") or "9999") < str(TODAY)[:7]:
+            return "new event is already in the past (calendar tracks upcoming events only)"
         if ev.get("due_by"):
             ev.pop("date", None)
             ev["status"] = "guided"
@@ -236,6 +242,12 @@ for t in todo:
     except FatalAPI as ex:
         fatal = str(ex)
         break
+    if "{" not in text:  # model answered in prose; ask once more for JSON only
+        try:
+            text = call_claude(prompt + "\n\nIMPORTANT: reply with ONLY the ```json fenced object, nothing else.")
+        except FatalAPI as ex:
+            fatal = str(ex)
+            break
     try:
         m = re.search(r"```json\s*(\{.*?\})\s*```", text, re.S) or re.search(r"(\{.*\})", text, re.S)
         changes = json.loads(m.group(1)).get("changes", []) if m else None

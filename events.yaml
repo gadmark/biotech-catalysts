@@ -1214,15 +1214,6 @@
   notes: Moved from year-end 2026 (Phase 1b initial results, 2026-08-20) to early 2027 / H1 2027 per Q3 2026 update (2026-11-04)
   source: https://ir.acimmune.com/news-releases/news-release-details/ac-immune-third-quarter-2026-financial-and-corporate-update
   updated: '2026-11-27'
-- id: aciu-aci-7104-vacsyn-part-1-week
-  ticker: ACIU
-  type: catalyst
-  title: ACI-7104 VacSYn Part 1 week-100 data (H2 2026)
-  date: '2026-09-23'
-  status: confirmed
-  notes: 'Reported 2026-09-23: positive safety and immunogenicity through week 100 in Phase 2 VacSYn Part 1; antibodies detected in CSF'
-  source: https://ir.acimmune.com/news
-  updated: '2026-11-27'
 - id: alec-al164-first-in-human-study-tauopathies
   ticker: ALEC
   type: catalyst
@@ -1240,24 +1231,6 @@
   status: guided
   notes: Added from Q3 2026 results release (2026-11-05), which targets first-in-human study in Q2 2028
   source: https://investors.alector.com/news-releases/news-release-details/alector-reports-third-quarter-2026-financial-results-and
-  updated: '2026-11-27'
-- id: amlx-avexitide-pbh-phase-3-lucidity-topline
-  ticker: AMLX
-  type: catalyst
-  title: Avexitide (PBH) Phase 3 LUCIDITY topline data
-  date: '2026-08-18'
-  status: confirmed
-  notes: 'Outcome 2026-08-18: positive topline, LUCIDITY met its FDA-agreed primary endpoint; the company stated the NDA plan at the same time.'
-  source: https://investors.amylyx.com/news-releases/news-release-details/amylyx-pharmaceuticals-announces-positive-topline-results-0
-  updated: '2026-11-27'
-- id: amlx-avexitide-pbh-lucidity-late-breaker-at
-  ticker: AMLX
-  type: catalyst
-  title: Avexitide (PBH) LUCIDITY late-breaker at ObesityWeek
-  date: '2026-11-15'
-  status: confirmed
-  notes: Scheduled as a late-breaking oral presentation at ObesityWeek 2026 per the 2026-11-05 Q3 release; presentation outcome not yet verified against a company source.
-  source: https://www.amylyx.com/news/amylyx-pharmaceuticals-reports-third-quarter-2026-financial-results
   updated: '2026-11-27'
 - id: dnli-dnl628-otv-mapt-alzheimer-s-biomarker
   ticker: DNLI
@@ -1376,15 +1349,6 @@
   notes: Enrollment ongoing per Q3 2026 release (2026-11-09); topline guided to 2027 with no narrower window.
   source: https://www.globenewswire.com/news-release/2026/11/9/3398948/0/en/maze-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights.html
   updated: '2026-11-27'
-- id: mtva-da-1726-ph1-last-patient-visit
-  ticker: MTVA
-  type: catalyst
-  title: DA-1726 Ph1 last patient visit (Part 3A)
-  date: '2026-11-17'
-  status: confirmed
-  notes: 'Completed 2026-11-17: final Part 3A visit done after treatment was extended from 16 to 24 weeks; full Part 3A/3B data guided for Q1 2027.'
-  source: https://www.prnewswire.com/news-releases/metavia-announces-completion-of-last-patient-visit-in-extended-24-week-phase-1-part-3a-study-of-da-1726-302941712.html
-  updated: '2026-11-27'
 - id: mtva-da-1726-ph1-part-3a-3b
   ticker: MTVA
   type: catalyst
@@ -1420,15 +1384,6 @@
   status: confirmed
   notes: Company-announced 2026-11-23. AES Annual Meeting Dec 4-8, Denver. Poster 3.295 (Dec 7, 12:00-1:45 PM MST) with 4-year OLE data; industry symposium Dec 6.
   source: https://investor.stoketherapeutics.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-announce-presentations-long-term
-  updated: '2026-11-27'
-- id: stok-pre-nda-fda-meeting-zorevunersen-h2
-  ticker: STOK
-  type: catalyst
-  title: Pre-NDA FDA meeting, zorevunersen (H2 2026)
-  date: '2026-10-05'
-  status: confirmed
-  notes: Completed 2026-10-05 per company release. FDA feedback covered NDA timing, data package and Vineland-3 MMRM analysis; NDA submission still guided to H2 2027.
-  source: https://www.businesswire.com/news/home/20261005238322/en/Stoke-Therapeutics-Announces-Completion-of-Successful-Meeting-with-the-FDA-to-Align-on-Planned-U.S.-NDA-for-Zorevunersen-an-Investigational-Medicine-for-the-Treatment-of-Dravet-Syndrome
   updated: '2026-11-27'
 - id: stok-stk-002-osprey-ph1-third-cohort
   ticker: STOK
