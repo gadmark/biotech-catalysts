@@ -32,3 +32,14 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [x] 2026-11-27 | JSPR | News: HC Wainwright & Co. Assumes Jasper Therapeutics at Buy, Announces Price Target of $27 (Benzinga) https://finnhub.io/api/news?id=d30351aeb3cc3da4f8ae9a17fdb839eca16d921f50b50cdd447d44b21c71e5a7
 - [x] 2026-11-27 | KRSA | News: Korsana Biosciences (KRSA) Stock Is Up 11.9% Today Without Company News (Yahoo) https://finnhub.io/api/news?id=d502c475c11ee3a5141f7d85d81d5dfcbe5b072b74e3e2d97314134ef8c9d2e6
 - [x] 2026-11-27 | PRQR | 6-K filed 2026-11-25: https://www.sec.gov/Archives/edgar/data/1612940/000110465926132049/tm2630182d1_6k.htm
+- [ ] 2026-11-28 | VRTX | News: What Does Vertex Pharmaceuticals (VRTX) PDUFA Extension Mean For Povetacicept In IgA Nephropathy? (Yahoo) https://finnhub.io/api/news?id=b31a8e78e0ba5e41a70c3e6a08d1e15ea01f51895c061fd830ed384a36e399cf
+- [ ] 2026-11-28 | VRTX | News: Vera Therapeutics Is the Real Winner in Vertex’s FDA Delay. Its Rival Drug Already Sells (Yahoo) https://finnhub.io/api/news?id=f3c47afc9c1040d65727ab7e0d8c0de770d6545b075daf7ffdeddbcf2954630e
+- [ ] 2026-11-28 | VRTX | News: Vertex Stocks Fall 7.06% as FDA Pushes Kidney Drug Decision to 2027 (Yahoo) https://finnhub.io/api/news?id=84f4ec7cfa64b4ec9cc040ab889c1f54bddca41ef2d9ce963339c9af57c80e42
+- [ ] 2026-11-28 | VRTX | News: Vertex shares drop after FDA delays kidney drug decision (Yahoo) https://finnhub.io/api/news?id=86ff809a87d757c9fbdc6638f2f64f3fabf766e176216c675445622475eff7b0
+- [ ] 2026-11-28 | VRTX | News: Vertex Stock Drops After FDA Delays Rival Drug. Why Vera Therapeutics Is Soaring (Yahoo) https://finnhub.io/api/news?id=f309f1b9600fb73d57dcb04d368a5accc786cc2bc9f296c777730588e64eaf13
+- [ ] 2026-11-28 | VRTX | News: Vertex Pharmaceuticals Plunges On FDA Delay. It Could Have Been Worse. (Yahoo) https://finnhub.io/api/news?id=9a4ce7d8dd6520b8eeb6aa06247524ca106e107661bf17ef111f2c7590895046
+- [ ] 2026-11-28 | VRTX | News: Vertex Stock Dips After FDA Delays PDUFA to 2027 (Benzinga) https://finnhub.io/api/news?id=fd982cc3da2445fe9d01f2fae68ac42b6990388d9346d80c9f7f9265524fac35
+- [ ] 2026-11-28 | VRTX | News: Vertex Faces FDA Delay for Povetacicept, Analyst Sees Likely Approval (Benzinga) https://finnhub.io/api/news?id=dc85f8af2cdd6490b82305dd64ec2851011057b17631a95d4d267e13ff600ce2
+- [ ] 2026-11-28 | PEPG | News: PepGen (PEPG) Stock Fair Value Rises After Split Analyst Views On DM1 Data (Yahoo) https://finnhub.io/api/news?id=d0610f91f5ed7ad4f66c28df4bf0d4d248e53773ca793823d69c8ca76997226e
+- [ ] 2026-11-28 | PEPG | Date/window passed for `pepg-freedom2-10-mg-kg-dm1-data` (FREEDOM2 10 mg/kg DM1 data (2H 2026)). Record outcome or move it.
+- [ ] 2026-11-28 | KRSA | Date/window passed for `krsa-krsa-028-first-preclinical-poster-at` (KRSA-028 first preclinical poster at CTAD (Nov 2026)). Record outcome or move it.
