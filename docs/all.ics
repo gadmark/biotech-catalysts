@@ -42,18 +42,35 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:krsa-krsa-028-first-preclinical-poster-at@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:KRSA: KRSA-028 first preclinical poster at CTAD (Nov 2026)
 DESCRIPTION:Status: company-confirmed date\nPoster P338 was scheduled for W
- ed 2026-11-18 (CTAD Poster Session 2) per 2026-11-05 release\; presentatio
- n not yet confirmed by a company source. Moved from Dec 2026 window\; drop
-  due_by.\nSource: https://investors.korsana.com/news-releases/news-release
- -details/korsana-biosciences-reports-third-quarter-2026-financial-results\
- nLast updated: 2026-11-27
+ ed 2026-11-18 (CTAD Poster Session 2) per 2026-11-05 release. Third-party 
+ reports (BioWorld\, 2026-11-20) say the preclinical data were presented\; 
+ no company confirmation found yet\, so outcome is unverified by a company 
+ source.\nSource: https://investors.korsana.com/news-releases/news-release-
+ details/korsana-biosciences-reports-third-quarter-2026-financial-results\n
+ Last updated: 2026-11-30
 CATEGORIES:catalyst,KRSA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:biib-zorevunersen-long-term-dravet-data-at@gadmark.github.io
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:BIIB: Zorevunersen long-term Dravet data at AES 2026
+DESCRIPTION:Status: company-confirmed date\nStoke and Biogen joint presenta
+ tions at AES Annual Meeting\, Denver\, Dec 4-8\, 2026\; symposium Dec 6\, 
+ posters Dec 7\nSource: https://investors.biogen.com/news-releases/news-rel
+ ease-details/stoke-therapeutics-and-biogen-announce-presentations-long-ter
+ m\nLast updated: 2026-11-30
+CATEGORIES:catalyst,BIIB
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -137,15 +154,17 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:biib-litifilimab-ph3-sle-readout-guided-year@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:BIIB: Litifilimab Ph3 SLE readout (guided year-end 2026) [due by De
- c 2026]
+SUMMARY:BIIB: Litifilimab Ph3 SLE TOPAZ-1/2 readout (guided 1H Dec 2026) [d
+ ue by Dec 2026]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
+ ay of window\nMoved from year-end 2026 to first half of December 2026 per 
+ Q3 2026 results (2026-10-28)\nSource: https://www.sec.gov/Archives/edgar/d
+ ata/0000875045/000087504526000094/exhibit991-q32026pressrele.htm\nLast upd
+ ated: 2026-11-30
 CATEGORIES:catalyst,BIIB
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -347,6 +366,24 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  : https://www.sec.gov/Archives/edgar/data/0001623526/000119312526445326/st
  ok-20260930.htm\nLast updated: 2026-11-27
 CATEGORIES:catalyst,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vrtx-suzetrigine-dpn-phase-3-enrollment-complete@gadmark.github.io
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:VRTX: Suzetrigine DPN Phase 3 enrollment complete (YE 2026) [due by
+  Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany on track to complete enrollment in both Phase 3 DPN 
+ studies by year-end 2026\, with data guided for mid-2027 (Q3 2026 release\
+ , 2026-11-02).\nSource: https://investors.vrtx.com/news-releases/news-rele
+ ase-details/vertex-reports-third-quarter-2026-financial-results\nLast upda
+ ted: 2026-11-30
+CATEGORIES:catalyst,VRTX
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -1465,6 +1502,40 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:biib-felzartamab-amr-ph3-readout-guided-18@gadmark.github.io
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:BIIB: Felzartamab AMR Ph3 readout (guided 1H 2027) [due by Jun 2027
+ ]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nMoved from ~Aug 2027 (18 months from Feb 2026 estimate) to 1
+ H 2027 per Q3 2026 results (2026-10-28)\nSource: https://www.sec.gov/Archi
+ ves/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.ht
+ m\nLast updated: 2026-11-30
+CATEGORIES:catalyst,BIIB
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:biib-litifilimab-ph3-cle-readout-guided-1h@gadmark.github.io
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:BIIB: Litifilimab Ph3 CLE readout (guided 1H 2027) [due by Jun 2027
+ ]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nAdditional Phase 3 CLE readout listed in Q3 2026 results (20
+ 26-10-28)\; CLE Breakthrough Therapy designation granted Jan 2026\nSource:
+  https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exh
+ ibit991-q32026pressrele.htm\nLast updated: 2026-11-30
+CATEGORIES:catalyst,BIIB
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:dnli-dnl628-otv-mapt-alzheimer-s-biomarker@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -2096,21 +2167,6 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-UID:biib-felzartamab-amr-ph3-readout-guided-18@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
-SUMMARY:BIIB: Felzartamab AMR Ph3 readout (guided ~18 mo from Feb 2026\; ve
- rify) [due by Aug 2027]
-DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
-CATEGORIES:catalyst,BIIB
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 UID:jspr-kp-701-development-candidate-selection-discovery@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -2168,6 +2224,23 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
   2026-11-10)\nLast updated: 2026-11-27
 CATEGORIES:catalyst,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:biib-zorevunersen-ph3-dravet-emperor-readout-guided@gadmark.github.io
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:BIIB: Zorevunersen Ph3 Dravet EMPEROR readout (guided Q3 2027) [due
+  by Sep 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nQ3 2027 readout guided in Q3 2026 results (2026-10-28)\; U.S
+ . NDA planned 2H 2027\nSource: https://www.sec.gov/Archives/edgar/data/000
+ 0875045/000087504526000094/exhibit991-q32026pressrele.htm\nLast updated: 2
+ 026-11-30
+CATEGORIES:catalyst,BIIB
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT

@@ -43,11 +43,12 @@
 - id: biib-litifilimab-ph3-sle-readout-guided-year
   ticker: BIIB
   type: catalyst
-  title: Litifilimab Ph3 SLE readout (guided year-end 2026)
+  title: Litifilimab Ph3 SLE TOPAZ-1/2 readout (guided 1H Dec 2026)
   due_by: 2026-12
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
-  updated: '2026-11-27'
+  source: https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm
+  updated: '2026-11-30'
+  notes: Moved from year-end 2026 to first half of December 2026 per Q3 2026 results (2026-10-28)
 - id: gpcr-aleniglipron-body-comp-t2dm-and-switch
   ticker: GPCR
   type: catalyst
@@ -915,11 +916,12 @@
 - id: biib-felzartamab-amr-ph3-readout-guided-18
   ticker: BIIB
   type: catalyst
-  title: Felzartamab AMR Ph3 readout (guided ~18 mo from Feb 2026; verify)
-  due_by: 2027-08
+  title: Felzartamab AMR Ph3 readout (guided 1H 2027)
+  due_by: 2027-06
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
-  updated: '2026-11-27'
+  source: https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm
+  updated: '2026-11-30'
+  notes: Moved from ~Aug 2027 (18 months from Feb 2026 estimate) to 1H 2027 per Q3 2026 results (2026-10-28)
 - id: ibio-fy27-earnings
   ticker: IBIO
   type: earnings
@@ -1343,9 +1345,9 @@
   type: catalyst
   title: KRSA-028 first preclinical poster at CTAD (Nov 2026)
   status: confirmed
-  notes: Poster P338 was scheduled for Wed 2026-11-18 (CTAD Poster Session 2) per 2026-11-05 release; presentation not yet confirmed by a company source. Moved from Dec 2026 window; drop due_by.
+  notes: Poster P338 was scheduled for Wed 2026-11-18 (CTAD Poster Session 2) per 2026-11-05 release. Third-party reports (BioWorld, 2026-11-20) say the preclinical data were presented; no company confirmation found yet, so outcome is unverified by a company source.
   source: https://investors.korsana.com/news-releases/news-release-details/korsana-biosciences-reports-third-quarter-2026-financial-results
-  updated: '2026-11-27'
+  updated: '2026-11-30'
   date: '2026-11-18'
 - id: maze-mze782-pku-ph2-cipher-topline-data
   ticker: MAZE
@@ -1581,3 +1583,39 @@
   notes: Company expects six-month data from the Phase 2a monotherapy trial in higher-BMI participants in 2027 (stated 2026-11-13).
   source: https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-highlights-wve-007-inhbe-sirna-progress
   updated: '2026-11-27'
+- id: biib-litifilimab-ph3-cle-readout-guided-1h
+  ticker: BIIB
+  type: catalyst
+  title: Litifilimab Ph3 CLE readout (guided 1H 2027)
+  due_by: 2027-06
+  status: guided
+  notes: Additional Phase 3 CLE readout listed in Q3 2026 results (2026-10-28); CLE Breakthrough Therapy designation granted Jan 2026
+  source: https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm
+  updated: '2026-11-30'
+- id: biib-zorevunersen-ph3-dravet-emperor-readout-guided
+  ticker: BIIB
+  type: catalyst
+  title: Zorevunersen Ph3 Dravet EMPEROR readout (guided Q3 2027)
+  due_by: 2027-09
+  status: guided
+  notes: Q3 2027 readout guided in Q3 2026 results (2026-10-28); U.S. NDA planned 2H 2027
+  source: https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm
+  updated: '2026-11-30'
+- id: biib-zorevunersen-long-term-dravet-data-at
+  ticker: BIIB
+  type: catalyst
+  title: Zorevunersen long-term Dravet data at AES 2026
+  date: '2026-12-06'
+  status: confirmed
+  notes: Stoke and Biogen joint presentations at AES Annual Meeting, Denver, Dec 4-8, 2026; symposium Dec 6, posters Dec 7
+  source: https://investors.biogen.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-announce-presentations-long-term
+  updated: '2026-11-30'
+- id: vrtx-suzetrigine-dpn-phase-3-enrollment-complete
+  ticker: VRTX
+  type: catalyst
+  title: Suzetrigine DPN Phase 3 enrollment complete (YE 2026)
+  due_by: 2026-12
+  status: guided
+  notes: Company on track to complete enrollment in both Phase 3 DPN studies by year-end 2026, with data guided for mid-2027 (Q3 2026 release, 2026-11-02).
+  source: https://investors.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results
+  updated: '2026-11-30'
