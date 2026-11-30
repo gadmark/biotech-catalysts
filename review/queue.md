@@ -43,3 +43,8 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [x] 2026-11-28 | PEPG | News: PepGen (PEPG) Stock Fair Value Rises After Split Analyst Views On DM1 Data (Yahoo) https://finnhub.io/api/news?id=d0610f91f5ed7ad4f66c28df4bf0d4d248e53773ca793823d69c8ca76997226e
 - [x] 2026-11-28 | PEPG | Date/window passed for `pepg-freedom2-10-mg-kg-dm1-data` (FREEDOM2 10 mg/kg DM1 data (2H 2026)). Record outcome or move it.
 - [x] 2026-11-28 | KRSA | Date/window passed for `krsa-krsa-028-first-preclinical-poster-at` (KRSA-028 first preclinical poster at CTAD (Nov 2026)). Record outcome or move it.
+- [ ] 2026-11-30 | BIIB | News: Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches (Yahoo) https://finnhub.io/api/news?id=67336fab27bb856bc158f7a8df7898e3e6fc04689e4dbb875ddac82e51d2e044
+- [ ] 2026-11-30 | VRTX | News: VRTX Stock Continues To Slide On FDA Review Delay For Kidney Drug: Canaccord Terms It ‘Incrementally Negative’ (Yahoo) https://finnhub.io/api/news?id=f85117407fedfd34b22cebc84f6f0f98595cf5c5d05947d2a7cd9fc83a888e99
+- [ ] 2026-11-30 | VRTX | News: Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal (Yahoo) https://finnhub.io/api/news?id=d53f752b7e2a6273de67c85f4c4eb6bb3b04a0dcf92d56747ed5ab279f0ab233
+- [ ] 2026-11-30 | VRTX | News: FDA Decision Watch: Savara’s Wait Continues, Vertex Faces Regulatory Delay, Five Drugmakers Secured Approvals Last Week (Yahoo) https://finnhub.io/api/news?id=0089c5123990fab7e26d35c154ed4cd251ca7f6f0d62f9ee510b95019d7cce15
+- [ ] 2026-11-30 | VRTX | News: Vertex's Next Big Drug Approval Just Got Pushed Back — Should Investors Worry? (Yahoo) https://finnhub.io/api/news?id=851c4cc5909d1c86dfb8f1b5d3e98303f24214b072c571ea07766ff8372a6cb7
