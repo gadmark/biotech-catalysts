@@ -48,3 +48,8 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [ ] 2026-11-30 | VRTX | News: Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal (Yahoo) https://finnhub.io/api/news?id=d53f752b7e2a6273de67c85f4c4eb6bb3b04a0dcf92d56747ed5ab279f0ab233
 - [ ] 2026-11-30 | VRTX | News: FDA Decision Watch: Savara’s Wait Continues, Vertex Faces Regulatory Delay, Five Drugmakers Secured Approvals Last Week (Yahoo) https://finnhub.io/api/news?id=0089c5123990fab7e26d35c154ed4cd251ca7f6f0d62f9ee510b95019d7cce15
 - [ ] 2026-11-30 | VRTX | News: Vertex's Next Big Drug Approval Just Got Pushed Back — Should Investors Worry? (Yahoo) https://finnhub.io/api/news?id=851c4cc5909d1c86dfb8f1b5d3e98303f24214b072c571ea07766ff8372a6cb7
+- [ ] 2026-12-02 | VRTX | News: Vertex Pharmaceuticals (VRTX) Fell On An FDA Delay, Is It Still 12% Below Fair Value? (Yahoo) https://finnhub.io/api/news?id=eb470cfbc4070f74a48714b4c37e519dbc128914cf0d4a32375596d0f08756c2
+- [ ] 2026-12-02 | SABS | News: SAB Biotherapeutics Doses First Patient In Phase 3 PRISE-hATG Clinical Trial (Benzinga) https://finnhub.io/api/news?id=2cc0907b4cb8d10ff2adfb10c31822a1788eb5da2844e065863cbc2c56475017
+- [ ] 2026-12-02 | IBIO | 8-K filed 2026-12-01 (items 3.02,9.01): https://www.sec.gov/Archives/edgar/data/1420720/000142072026000041/ibio-20261201x8k.htm
+- [ ] 2026-12-02 | JSPR | 8-K filed 2026-12-01 (items 8.01): https://www.sec.gov/Archives/edgar/data/1788028/000121390026125536/ea0314177-8k_jasper.htm
+- [ ] 2026-12-02 | SABS | 8-K filed 2026-12-01 (items 7.01,9.01): https://www.sec.gov/Archives/edgar/data/1833214/000119312526483076/sabs-20261201.htm
