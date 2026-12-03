@@ -53,3 +53,7 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [ ] 2026-12-02 | IBIO | 8-K filed 2026-12-01 (items 3.02,9.01): https://www.sec.gov/Archives/edgar/data/1420720/000142072026000041/ibio-20261201x8k.htm
 - [ ] 2026-12-02 | JSPR | 8-K filed 2026-12-01 (items 8.01): https://www.sec.gov/Archives/edgar/data/1788028/000121390026125536/ea0314177-8k_jasper.htm
 - [ ] 2026-12-02 | SABS | 8-K filed 2026-12-01 (items 7.01,9.01): https://www.sec.gov/Archives/edgar/data/1833214/000119312526483076/sabs-20261201.htm
+- [ ] 2026-12-03 | BIIB | News: Biogen Announces Topline Phase 3 Results from the Litifilimab Program in Both Cutaneous Lupus Erythematosus and Systemic Lupus Erythematosus (Yahoo) https://finnhub.io/api/news?id=84894cbca7666928c3c1eabc8d718f478fd3acb5066b3c0c4ae484af547f5cdf
+- [ ] 2026-12-03 | VRTX | News: Vertex Pharmaceuticals Stocks Climb 3.02% as CEO Calls FDA Questions Addressable (Yahoo) https://finnhub.io/api/news?id=3071cd1026bb09ed7cc499e1b8f59fb4c39ad1d6360dc6ba95af0d9b9427644d
+- [ ] 2026-12-03 | VRTX | News: Vertex Pharmaceuticals (VRTX) Stock May Be A Bargain After FDA Review Delay (Yahoo) https://finnhub.io/api/news?id=03de12623bd876d112f9273888c0940559f77a2d688f50f3ebd468aaa22a29ef
+- [ ] 2026-12-03 | AMLX | News: Did Supply Deal Just Shift Amylyx Pharmaceuticals (AMLX) Investment Narrative? (Yahoo) https://finnhub.io/api/news?id=c469a143ef99accc7f22c931383379a64d785fb927c9e544f7d9b71ed0ddc35d
