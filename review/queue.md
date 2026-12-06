@@ -76,3 +76,4 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [ ] 2026-12-05 | KRSA | News: Korsana Biosciences Says Redomestication From Massachusetts To Cayman Islands Effective December 4, Ordinary Shares Expected To Trade December 8 Under Same Nasdaq Symbol (Benzinga) https://finnhub.io/api/news?id=d61453f5508718e0fda19a51a087bbccbe4faea3695ca56f4b6d007be212b256
 - [ ] 2026-12-05 | KRSA | 8-K filed 2026-12-04 (items 1.01,3.03,5.03,9.01): https://www.sec.gov/Archives/edgar/data/1755237/000119312526488341/krsa-20261203.htm
 - [ ] 2026-12-05 | PRQR | 424B5 filed 2026-12-04: https://www.sec.gov/Archives/edgar/data/1612940/000110465926134851/tm2630418-3_424b5.htm
+- [ ] 2026-12-06 | BIIB | News: Biogen (BIIB) Stock Sees Modest Fair Value Lift After Litifilimab Driven Analyst Revisions (Yahoo) https://finnhub.io/api/news?id=307bcc876947798a173257e0bad1d6f6b813dcac786d15a81d0fb6bd8ae30d58
