@@ -77,3 +77,9 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [x] 2026-12-05 | KRSA | 8-K filed 2026-12-04 (items 1.01,3.03,5.03,9.01): https://www.sec.gov/Archives/edgar/data/1755237/000119312526488341/krsa-20261203.htm
 - [x] 2026-12-05 | PRQR | 424B5 filed 2026-12-04: https://www.sec.gov/Archives/edgar/data/1612940/000110465926134851/tm2630418-3_424b5.htm
 - [x] 2026-12-06 | BIIB | News: Biogen (BIIB) Stock Sees Modest Fair Value Lift After Litifilimab Driven Analyst Revisions (Yahoo) https://finnhub.io/api/news?id=307bcc876947798a173257e0bad1d6f6b813dcac786d15a81d0fb6bd8ae30d58
+- [ ] 2026-12-07 | BIIB | News: Cell and Gene Therapy Market Forecast to Grow from $15.99 Billion (2025) to $43.95 Billion by 2030, Profiling Novartis, Gilead Sciences, Biogen, Alnylam & 22 Other Key Players (Yahoo) https://finnhub.io/api/news?id=c0e9e9d63607e69739ad83bd3e5f76016e8f37c00292b3226d895c1fbd4b6392
+- [ ] 2026-12-07 | VRTX | News: Brokers Suggest Investing in Vertex (VRTX): Read This Before Placing a Bet (Yahoo) https://finnhub.io/api/news?id=5e8500950fe055cefc3ef8dea4c38be866ccb36930f1664e52c64f4db31c8250
+- [ ] 2026-12-07 | DNLI | News: Denali Reports Phase 1/2 Zafinofusp Alfa Study Met Primary Endpoint In Sanfilippo Syndrome Type A, Achieving >90% Reduction In CSF Heparan Sulfate Levels (Benzinga) https://finnhub.io/api/news?id=7f7956ca3d9c6b171654fa50d651082e184d88b6d211856657cd853972dec80e
+- [ ] 2026-12-07 | DNLI | 8-K filed 2026-12-07 (items 7.01,9.01): https://www.sec.gov/Archives/edgar/data/1714899/000171489926000123/dnli-20261207.htm
+- [ ] 2026-12-07 | SABS | Date/window passed for `sabs-prise-hatg-investigator-led-ph3-first` (PRISE-hATG investigator-led Ph3 first patient dosed (Q4)). Record outcome or move it.
+- [ ] 2026-12-07 | BIIB | Date/window passed for `biib-zorevunersen-long-term-dravet-data-at` (Zorevunersen long-term Dravet data at AES 2026). Record outcome or move it.
