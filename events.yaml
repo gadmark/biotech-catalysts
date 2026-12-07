@@ -112,10 +112,11 @@
   ticker: SABS
   type: catalyst
   title: PRISE-hATG investigator-led Ph3 first patient dosed (Q4)
-  due_by: 2026-12
-  status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
-  updated: '2026-11-27'
+  status: confirmed
+  source: https://www.sec.gov/Archives/edgar/data/1833214/000119312526483076/sabs-20261201.htm
+  updated: '2026-12-07'
+  date: '2026-12-01'
+  notes: First patient dosed Dec 1, 2026 at University of Florida in investigator-led Ph3 PRISE-hATG; up to 108 participants, seven planned sites; no PRISE readout date given.
 - id: wve-post-incretin-maintenance-trial-start-600
   ticker: WVE
   type: catalyst
@@ -1391,9 +1392,9 @@
   title: Zorevunersen long-term data at AES 2026 (poster Dec 7)
   date: '2026-12-07'
   status: confirmed
-  notes: Company-announced 2026-11-23. AES Annual Meeting Dec 4-8, Denver. Poster 3.295 (Dec 7, 12:00-1:45 PM MST) with 4-year OLE data; industry symposium Dec 6.
-  source: https://investor.stoketherapeutics.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-announce-presentations-long-term
-  updated: '2026-11-27'
+  notes: Company-announced 2026-11-23. AES Annual Meeting Dec 4-8, Denver. Poster 3.295 (Dec 7, 12:00-1:45 PM MST) with 4-year OLE data; industry symposium Dec 6. Dec 4, 2026 release reported sustained seizure reductions and Vineland-3 gains in Phase 1/2a and OLE data.
+  source: https://investors.biogen.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-present-long-term-clinical-data-0
+  updated: '2026-12-07'
 - id: stok-stk-002-osprey-ph1-third-cohort
   ticker: STOK
   type: catalyst
@@ -1607,9 +1608,9 @@
   title: Zorevunersen long-term Dravet data at AES 2026
   date: '2026-12-06'
   status: confirmed
-  notes: Stoke and Biogen joint presentations at AES Annual Meeting, Denver, Dec 4-8, 2026; symposium Dec 6, posters Dec 7
-  source: https://investors.biogen.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-announce-presentations-long-term
-  updated: '2026-11-30'
+  notes: 'Presented: Phase 1/2a and 4-year open-label extension data at AES (Denver, Dec 4-8). Company reports durable seizure reductions and Vineland-3 cognition and behavior gains; Dec 7 poster session still scheduled.'
+  source: https://investors.biogen.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-present-long-term-clinical-data-0
+  updated: '2026-12-07'
 - id: vrtx-suzetrigine-dpn-phase-3-enrollment-complete
   ticker: VRTX
   type: catalyst
@@ -1619,3 +1620,48 @@
   notes: Company on track to complete enrollment in both Phase 3 DPN studies by year-end 2026, with data guided for mid-2027 (Q3 2026 release, 2026-11-02).
   source: https://investors.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results
   updated: '2026-11-30'
+- id: amlx-amx0318-pbh-ind-filing-2027
+  ticker: AMLX
+  type: catalyst
+  title: AMX0318 (PBH) IND filing (2027)
+  due_by: 2027-12
+  status: guided
+  notes: IND-enabling studies underway for long-acting GLP-1 receptor antagonist AMX0318; IND filing targeted for 2027 per Q3 2026 results (2026-11-05)
+  source: https://www.sec.gov/Archives/edgar/data/0001658551/000119312526448525/amlx-ex99_1.htm
+  updated: '2026-12-07'
+- id: jspr-kp502-ind-cta-timing-update-2h
+  ticker: JSPR
+  type: catalyst
+  title: KP502 IND/CTA timing update (2H 2027)
+  due_by: 2027-12
+  status: guided
+  notes: Company expects to update anticipated IND/CTA timing for KP502 in 2H 2027; no initial indication selected; IND-enabling studies being prepared.
+  source: https://www.sec.gov/Archives/edgar/data/1788028/000121390026126216/ea031440601ex99-1.htm
+  updated: '2026-12-07'
+- id: jspr-special-stockholder-meeting-reconvenes-dec-10
+  ticker: JSPR
+  type: catalyst
+  title: Special stockholder meeting reconvenes (Dec 10)
+  date: '2026-12-10'
+  status: confirmed
+  notes: Meeting adjourned twice (Nov 13, Dec 1) for lack of quorum; reconvenes 10:00 a.m. PT virtually.
+  source: https://www.sec.gov/Archives/edgar/data/1788028/000121390026125536/ea0314177-8k_jasper.htm
+  updated: '2026-12-07'
+- id: prqr-ntcp-pediatric-biliary-atresia-iit-initiation
+  ticker: PRQR
+  type: catalyst
+  title: NTCP pediatric biliary atresia IIT initiation (China, H1 2027)
+  due_by: 2027-06
+  status: guided
+  notes: Q3 2026 release guides initiation and initial data for the China pediatric biliary atresia IIT to H1 2027; initial data is already tracked in the H1 2027 catalyst
+  source: https://www.globenewswire.com/news-release/2026/11/12/3401427/0/en/proqr-announces-third-quarter-2026-operating-and-financial-results.html
+  updated: '2026-12-07'
+- id: vrtx-vx-993-dpn-phase-2-enrollment
+  ticker: VRTX
+  type: catalyst
+  title: VX-993 DPN Phase 2 enrollment complete (YE 2026)
+  due_by: 2026-12
+  status: guided
+  notes: Company on track to complete enrollment in the Phase 2 DPN study by year-end 2026, with results guided for mid-2027 (Q3 2026 release, 2026-11-02).
+  source: https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm
+  updated: '2026-12-07'
