@@ -83,3 +83,12 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [ ] 2026-12-07 | DNLI | 8-K filed 2026-12-07 (items 7.01,9.01): https://www.sec.gov/Archives/edgar/data/1714899/000171489926000123/dnli-20261207.htm
 - [ ] 2026-12-07 | SABS | Date/window passed for `sabs-prise-hatg-investigator-led-ph3-first` (PRISE-hATG investigator-led Ph3 first patient dosed (Q4)). Record outcome or move it.
 - [ ] 2026-12-07 | BIIB | Date/window passed for `biib-zorevunersen-long-term-dravet-data-at` (Zorevunersen long-term Dravet data at AES 2026). Record outcome or move it.
+- [ ] 2026-12-08 | DNLI | News: Denali Therapeutics to file for approval of rare disease drug on Phase I/II data (Yahoo) https://finnhub.io/api/news?id=abccc388472f850a14422874a25b42786eb62b134596a7c34b1de82f3695dfaf
+- [ ] 2026-12-08 | DNLI | News: Denali Therapeutics Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA) (Yahoo) https://finnhub.io/api/news?id=136d2db1c2eae2af4c7eeeb87df45da3f365002706f8a2eeb1c885137d155d9c
+- [ ] 2026-12-08 | DNLI | News: Denali Therapeutics Plans 2027 FDA Filing for Rare Genetic Disease Drug (Benzinga) https://finnhub.io/api/news?id=fb9c9c7042adbec1a9119eb6ea1076f16f0f2e3e358c190f718d12b6163ef2e9
+- [ ] 2026-12-08 | ALEC | News: Alector, Inc. (ALEC) Soars to 52-Week High, Time to Cash Out? (Yahoo) https://finnhub.io/api/news?id=1277ee494ec6d75d2fe07acc1a24c3eeb888e16d4afeec308833b67575436498
+- [ ] 2026-12-08 | JSPR | News: Jasper Therapeutics Targets BLA Submission For Briquilimab In SCID By End Of 2027, Subject To FDA Feedback From Planned Pre-BLA Meeting In Q1 2027 (Benzinga) https://finnhub.io/api/news?id=63006756fe65999e56aca9675bb42feac3b2822b114a911a3f84a29069a199c1
+- [ ] 2026-12-08 | JSPR | 8-K filed 2026-12-08 (items 8.01,9.01): https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea0314736-8k_jasper.htm
+- [ ] 2026-12-08 | JSPR | Guidance in 8-K 2026-12-08: "plans to provide an update on its detailed business and clinical plans in 2027 Interim 13-week Phase 2 proof-of-concept data of vensobafusp alfa (KP104) in IgAN patients expected in early January 2027;"
+- [ ] 2026-12-08 | JSPR | Guidance in 8-K 2026-12-08: "expects first FSGS patient to be dosed in early 2027 REDWOOD CITY, Calif., December 8, 2026 (GLOBE NEWSWIRE) – Jasper Therapeutics, Inc."
+- [ ] 2026-12-08 | STOK | Date/window passed for `stok-zorevunersen-long-term-data-at-aes` (Zorevunersen long-term data at AES 2026 (poster Dec 7)). Record outcome or move it.
