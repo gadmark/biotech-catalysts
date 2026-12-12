@@ -126,3 +126,10 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [ ] 2026-12-11 | PRQR | Guidance in 6-K 2026-12-10: "the anticipated first-in-human study of AX-0422 targeting IDUA for Hurler syndrome, with a CTA filing expected in early 2027 and anticipated initial clinical data readout in the first half of 2027;"
 - [ ] 2026-12-11 | PRQR | Guidance in 6-K 2026-12-10: "the anticipated investigator-initiated study in China of AX-2911 targeting PNPLA3 for MASH in the first half 2027;"
 - [ ] 2026-12-11 | JSPR | Date/window passed for `jspr-special-stockholder-meeting-reconvenes-dec-10` (Special stockholder meeting reconvenes (Dec 10)). Record outcome or move it.
+- [ ] 2026-12-12 | PRQR | News: ProQR Therapeutics Accelerates Cholestatic Disease Program (Benzinga) https://finnhub.io/api/news?id=e2b475435ce2f9ef2466adaf70a0b193f04f1f92732a8c35f01ba1bd0810e23a
+- [ ] 2026-12-12 | MTVA | News: MetaVia Announces $5 Million Private Placement Priced At-The-Market Under Nasdaq Rules (Yahoo) https://finnhub.io/api/news?id=8577da758252f302c147dc5e1da334379198dd904a186cda798a9c5f271172f8
+- [ ] 2026-12-12 | JSPR | 8-K filed 2026-12-11 (items 8.01): https://www.sec.gov/Archives/edgar/data/1788028/000121390026128961/ea031531201-8k_jasper.htm
+- [ ] 2026-12-12 | JSPR | 8-K filed 2026-12-11 (items 8.01): https://www.sec.gov/Archives/edgar/data/1788028/000121390026128495/ea0315123-8k_jasper.htm
+- [ ] 2026-12-12 | MTVA | 8-K filed 2026-12-11 (items 1.01,3.02,7.01,9.01): https://www.sec.gov/Archives/edgar/data/1638287/000110465926136435/tm2631694d1_8k.htm
+- [ ] 2026-12-12 | MTVA | Guidance in 8-K 2026-12-11: "A Phase 2, 48-week, non-biopsy study of DA-1726 in MetALD and ALD is targeted to begin in the second half of 2027."
+- [ ] 2026-12-12 | MTVA | Guidance in 8-K 2026-12-11: "MetaVia is advancing vanoglipel in combination with resmetirom as a once-daily oral combination therapy for MASH, with a Phase 2a proof-of-concept study targeted to begin in the first half of 2027."
