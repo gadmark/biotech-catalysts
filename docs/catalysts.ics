@@ -76,36 +76,58 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:biib-zorevunersen-long-term-dravet-data-at@gadmark.github.io
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:BIIB: Zorevunersen long-term Dravet data at AES 2026
-DESCRIPTION:Status: company-confirmed date\nPresented: Phase 1/2a and 4-yea
- r open-label extension data at AES (Denver\, Dec 4-8). Company reports dur
- able seizure reductions and Vineland-3 cognition and behavior gains\; Dec 
- 7 poster session still scheduled.\nSource: https://investors.biogen.com/ne
- ws-releases/news-release-details/stoke-therapeutics-and-biogen-present-lon
- g-term-clinical-data-0\nLast updated: 2026-12-07
+DESCRIPTION:Status: company-confirmed date\nPresented at AES Denver Dec 4-8
+ : 4-year open-label extension and Phase 1/2a data\; Dec 7 poster (Kelly Kn
+ upp\, MD) held. Companies report durable effects\, seizure-burden reductio
+ ns\, Vineland-3 cognition and behavior gains\, and general tolerability\; 
+ release issued Dec 4.\nSource: https://www.globenewswire.com/news-release/
+ 2026/11/23/3408284/0/en/stoke-therapeutics-and-biogen-announce-presentatio
+ ns-of-long-term-clinical-data-for-zorevunersen-an-investigational-medicine
+ -for-the-treatment-of-dravet-syndrome-at-the-2026-americ.html\nLast update
+ d: 2026-12-14
 CATEGORIES:catalyst,BIIB
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:stok-zorevunersen-long-term-data-at-aes@gadmark.github.io
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:STOK: Zorevunersen long-term data at AES 2026 (poster Dec 7)
-DESCRIPTION:Status: company-confirmed date\nCompany-announced 2026-11-23. A
- ES Annual Meeting Dec 4-8\, Denver. Poster 3.295 (Dec 7\, 12:00-1:45 PM MS
- T) with 4-year OLE data\; industry symposium Dec 6. Dec 4\, 2026 release r
- eported sustained seizure reductions and Vineland-3 gains in Phase 1/2a an
- d OLE data.\nSource: https://investors.biogen.com/news-releases/news-relea
- se-details/stoke-therapeutics-and-biogen-present-long-term-clinical-data-0
- \nLast updated: 2026-12-07
+DESCRIPTION:Status: company-confirmed date\nOutcome: Dec 4 release presente
+ d 4-year Phase 1/2a and OLE data showing durable seizure reductions and co
+ ntinued cognition and behavior gains\; zorevunersen generally well tolerat
+ ed (AES Dec 4-8\, poster Dec 7).\nSource: https://investors.biogen.com/new
+ s-releases/news-release-details/stoke-therapeutics-and-biogen-present-long
+ -term-clinical-data-0\nLast updated: 2026-12-14
 CATEGORIES:catalyst,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prqr-ax-0810-9-mg-kg-12@gadmark.github.io
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:PRQR: AX-0810 9 mg/kg + 12-wk data\; AX-0811 preclinical data (Dec 
+ 2026)
+DESCRIPTION:Status: company-confirmed date\nHappened 2026-12-09: full AX-08
+ 10 Phase 1 results (33 healthy volunteers\, three cohorts) showed target e
+ ngagement on three biomarkers with no serious adverse events\; AX-0811 pre
+ clinical proof of concept in two cholestatic models also presented\nSource
+ : https://www.globenewswire.com/news-release/2026/12/09/3418769/33039/en/p
+ roqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-pr
+ eclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease.html\nLast u
+ pdated: 2026-12-14
+CATEGORIES:catalyst,PRQR
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -164,20 +186,6 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:ANNX: ARCHER II (vonaprument\, GA) Month-15 topline\, DMC assessmen
  t (Q4) [due by Dec 2026]
-DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
-CATEGORIES:catalyst,ANNX
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-UID:annx-tanruprubart-gbs-us-bla-submission-q4@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:ANNX: Tanruprubart (GBS) US BLA submission (Q4) [due by Dec 2026]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
   2026-11-10)\nLast updated: 2026-11-27
@@ -253,21 +261,6 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-UID:iva-nativ3-ph3-topline-lanifibranor-in-mash@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:IVA: NATiV3 Ph3 topline\, lanifibranor in MASH (Q4) [due by Dec 202
- 6]
-DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
-CATEGORIES:catalyst,IVA
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 UID:jspr-vensobafusp-alfa-kp-104-ph2-renal@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -315,25 +308,6 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  s-releases/news-release-details/metavia-reports-third-quarter-2026-financi
  al-results-and\nLast updated: 2026-11-27
 CATEGORIES:catalyst,MTVA
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-UID:prqr-ax-0810-9-mg-kg-12@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:PRQR: AX-0810 9 mg/kg + 12-wk data\; AX-0811 preclinical data (Dec 
- 2026) [due by Dec 2026]
-DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nAX-0811 healthy-volunteer data moved from YE 2026 to early J
- an 2027 per Q3 2026 release (2026-11-12)\; AX-0810 9 mg/kg and 12-wk data 
- and AX-0811 preclinical data still guided to Dec 2026\nSource: https://www
- .globenewswire.com/news-release/2026/11/12/3401427/33039/en/proqr-announce
- s-third-quarter-2026-operating-and-financial-results.html\nLast updated: 2
- 026-11-27
-CATEGORIES:catalyst,PRQR
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -488,6 +462,24 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:annx-tanruprubart-gbs-eu-chmp-final-opinion@gadmark.github.io
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:ANNX: Tanruprubart (GBS) EU CHMP final opinion (Jan 2027) [due by J
+ an 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nOral explanation to CHMP completed as part of the MAA review
+ \; final opinion expected January 2027 per company.\nSource: https://www.g
+ lobenewswire.com/news-release/2026/12/10/3419694/0/en/annexon-announces-po
+ sitive-regulatory-developments-with-european-chmp-and-u-s-fda-for-tanrupru
+ bart-in-guillain-barr%C3%A9-syndrome.html\nLast updated: 2026-12-14
+CATEGORIES:catalyst,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:pepg-pgn-edodm1-dm1-freedom-ole-interim@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -506,18 +498,39 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:prqr-ax-0811-first-healthy-volunteer-target@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:PRQR: AX-0811 first healthy-volunteer target engagement data (early
   2027) [due by Jan 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nMoved from YE 2026 to early Jan 2027 per Q3 2026 release (20
- 26-11-12)\; Cohorts 1 and 2 fully enrolled\nSource: https://www.globenewsw
- ire.com/news-release/2026/11/12/3401427/33039/en/proqr-announces-third-qua
- rter-2026-operating-and-financial-results.html\nLast updated: 2026-11-27
+ 26-11-12)\; early January 2027 timing reaffirmed in 2026-12-09 release and
+  2026-12-10 webcast 6-K\; Cohorts 1 and 2 fully enrolled\nSource: https://
+ www.globenewswire.com/news-release/2026/12/09/3418769/33039/en/proqr-annou
+ nces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-
+ proof-of-concept-for-ax-0811-in-cholestatic-disease.html\nLast updated: 20
+ 26-12-14
 CATEGORIES:catalyst,PRQR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dnli-zafinofusp-alfa-mps-iiia-detailed-phase@gadmark.github.io
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:DNLI: Zafinofusp alfa (MPS IIIA) detailed Phase 1/2 data at WORLDSy
+ mposium\, 2027 [due by Feb 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany says detailed Phase 1/2 results will be presented at
+  WORLDSymposium 2027 (held Jan 31 to Feb 4\, San Diego)\, per the 2026-12-
+ 07 topline release. Presentation date within the congress not yet specifie
+ d.\nSource: https://www.sec.gov/Archives/edgar/data/1714899/00017148992600
+ 0123/ex9912026pressrelease12726.htm\nLast updated: 2026-12-14
+CATEGORIES:catalyst,DNLI
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -567,6 +580,25 @@ SUMMARY:ANNX: ARCHER II sub-study results if Month-15 endpoint is met (Q1)
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
   2026-11-10)\nLast updated: 2026-11-27
+CATEGORIES:catalyst,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:annx-tanruprubart-gbs-us-bla-submission-q4@gadmark.github.io
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:ANNX: Tanruprubart (GBS) US BLA submission (Q1 2027) [due by Mar 20
+ 27]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nMoved from Q4 2026 to Q1 2027 per company release (2026-12-1
+ 0) after a productive FDA meeting\; the Q3 2026 release (2026-11-09) still
+  had Q4 2026.\nSource: https://www.globenewswire.com/news-release/2026/12/
+ 10/3419694/0/en/annexon-announces-positive-regulatory-developments-with-eu
+ ropean-chmp-and-u-s-fda-for-tanruprubart-in-guillain-barr%C3%A9-syndrome.h
+ tml\nLast updated: 2026-12-14
 CATEGORIES:catalyst,ANNX
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -636,6 +668,25 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  nancial-results-and-provides-corporate-update.html\nLast updated: 2026-11-
  27
 CATEGORIES:catalyst,IBIO
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:iva-nativ3-ph3-topline-lanifibranor-in-mash@gadmark.github.io
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:IVA: NATiV3 Ph3 topline\, lanifibranor in MASH (timing update Q1 20
+ 27) [due by Mar 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nMoved from Q4 2026 per 2026-12-08 release: liver histology r
+ eads cannot be reliably interpreted\, so topline not reported in Q4 2026. 
+ Company will consult FDA on a biopsy re-read and give a topline timing upd
+ ate in Q1 2027. No topline window guided yet.\nSource: https://www.sec.gov
+ /Archives/edgar/data/0001756594/000117184326007960/exh_991.htm\nLast updat
+ ed: 2026-12-14
+CATEGORIES:catalyst,IVA
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -768,6 +819,23 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:vrtx-atumelnant-adult-cah-phase-3-enrollment@gadmark.github.io
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:VRTX: Atumelnant adult CAH Phase 3 enrollment complete (Q1 2027) [d
+ ue by Mar 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany targets completing enrollment in the adult CAH Phase
+  3 study in Q1 2027 (Q3 2026 release\, 2026-11-02).\nSource: https://inves
+ tors.vrtx.com/news-releases/news-release-details/vertex-reports-third-quar
+ ter-2026-financial-results\nLast updated: 2026-12-14
+CATEGORIES:catalyst,VRTX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:vrtx-inaxaplin-amplitude-interim-analysis-amkd-early@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -805,16 +873,19 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:aciu-aci-19764-ph1b-hscrp-results-h1@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:ACIU: ACI-19764 Ph1b hsCRP results (H1 2027) [due by Jun 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nMoved from year-end 2026 (Phase 1b initial results\, 2026-08
- -20) to early 2027 / H1 2027 per Q3 2026 update (2026-11-04)\nSource: http
- s://ir.acimmune.com/news-releases/news-release-details/ac-immune-third-qua
- rter-2026-financial-and-corporate-update\nLast updated: 2026-11-27
+ -20) to early 2027 / H1 2027 per Q3 2026 update (2026-11-04). 2026-12-10: 
+ ACI-19764 (now KPL-630) exclusively licensed to Kiniksa for all indication
+ s\; AC Immune's post-deal disclosure of this readout is not stated in the 
+ sources reviewed\, so verify before relying on this date.\nSource: https:/
+ /ir.acimmune.com/news-releases/news-release-details/ac-immune-announces-ex
+ clusive-global-licensing-agreement-kiniksa\nLast updated: 2026-12-14
 CATEGORIES:catalyst,ACIU
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -923,14 +994,17 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:iva-nda-submission-if-nativ3-positive-h1@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:IVA: NDA submission if NATiV3 positive (H1) [due by Jun 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
+ ay of window\nAt risk: prior H1 2027 submission timing assumed NATiV3 topl
+ ine in Q4 2026. Company has not re-guided submission timing\; topline timi
+ ng update due Q1 2027 per 2026-12-08 release.\nSource: https://www.sec.gov
+ /Archives/edgar/data/0001756594/000117184326007960/exh_991.htm\nLast updat
+ ed: 2026-12-14
 CATEGORIES:catalyst,IVA
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1015,6 +1089,23 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  /news-releases/news-release-details/madrigal-pharmaceuticals-reports-third
  -quarter-2026-financial\nLast updated: 2026-11-27
 CATEGORIES:catalyst,MDGL
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mtva-vanoglipel-resmetirom-combination-tox-study-late@gadmark.github.io
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:MTVA: Vanoglipel + resmetirom combination tox study (late 2026 to Q
+ 2 2027) [due by Jun 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCombination toxicology study listed as a next step in the Q3
+  2026 investor deck with a late 2026 to Q2 2027 window\; not in the Q3 202
+ 6 press release.\nSource: https://www.sec.gov/Archives/edgar/data/1638287/
+ 000110465926126540/mtva-ex99d2.htm\nLast updated: 2026-12-14
+CATEGORIES:catalyst,MTVA
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -1215,6 +1306,26 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:prqr-global-phase-2-biliary-atresia-start@gadmark.github.io
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:PRQR: Global Phase 2 biliary atresia start (mid-2027) [due by Aug 2
+ 027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany expects to initiate a global Phase 2 program in bili
+ ary atresia in mid-2027\, subject to regulatory interactions\; due_by set 
+ to end of an assumed May to August mid-2027 window\nSource: https://www.gl
+ obenewswire.com/news-release/2026/12/09/3418769/33039/en/proqr-announces-p
+ ositive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-
+ of-concept-for-ax-0811-in-cholestatic-disease.html\nLast updated: 2026-12-
+ 14
+CATEGORIES:catalyst,PRQR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:annx-archer-ii-completion-incl-month-24@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -1378,20 +1489,19 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:dnli-zafinofusp-alfa-mps-iiia-bla-plus@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:DNLI: Zafinofusp alfa (MPS IIIA) BLA\, plus data from 5 TransportVe
  hicle programs (2027) [due by Dec 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nQ3 2026 release (2026-11-03): BLA on track for 2027 and Tran
- sportVehicle data expected in 2027. DNL593 (PTV:PGRN) data was previously 
- guided to end-2026 per Q1 2026 release (2026-05-07) and now sits in 2027. 
- Sanfilippo Phase 1/2 data timing (Feb 2027) appears only in secondary tran
- script coverage and is not yet confirmed by a company release.\nSource: ht
- tps://www.sec.gov/Archives/edgar/data/0001714899/000171489926000107/ex991p
- ressreleaseq32026.htm\nLast updated: 2026-11-27
+ ay of window\nTopline Phase 1/2 results announced 2026-12-07: primary endp
+ oint met with a mean reduction of more than 90% in CSF heparan sulfate\, a
+ nd the BLA for accelerated approval remains planned for 2027. TransportVeh
+ icle data timing in 2027 is unchanged.\nSource: https://www.sec.gov/Archiv
+ es/edgar/data/1714899/000171489926000123/ex9912026pressrelease12726.htm\nL
+ ast updated: 2026-12-14
 CATEGORIES:catalyst,DNLI
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1541,6 +1651,22 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
   2026-11-10)\nLast updated: 2026-11-27
 CATEGORIES:catalyst,STOK
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vrtx-palsonify-european-launches-2h-2027@gadmark.github.io
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:VRTX: Palsonify European launches (2H 2027) [due by Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany expects to begin Palsonify (acromegaly) launches in 
+ European markets in 2H 2027 (Q3 2026 release\, 2026-11-02).\nSource: https
+ ://investors.vrtx.com/news-releases/news-release-details/vertex-reports-th
+ ird-quarter-2026-financial-results\nLast updated: 2026-12-14
+CATEGORIES:catalyst,VRTX
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
