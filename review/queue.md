@@ -133,3 +133,6 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [x] 2026-12-12 | MTVA | 8-K filed 2026-12-11 (items 1.01,3.02,7.01,9.01): https://www.sec.gov/Archives/edgar/data/1638287/000110465926136435/tm2631694d1_8k.htm
 - [x] 2026-12-12 | MTVA | Guidance in 8-K 2026-12-11: "A Phase 2, 48-week, non-biopsy study of DA-1726 in MetALD and ALD is targeted to begin in the second half of 2027."
 - [x] 2026-12-12 | MTVA | Guidance in 8-K 2026-12-11: "MetaVia is advancing vanoglipel in combination with resmetirom as a once-daily oral combination therapy for MASH, with a Phase 2a proof-of-concept study targeted to begin in the first half of 2027."
+- [ ] 2026-12-15 | BIIB | News: Early Gains Can't Hold; BJ's Restaurants, Biogen, BlackBerry In Focus (Yahoo) https://finnhub.io/api/news?id=bba970f2572881abcad5533cc23d3387b87c37b8de4787e69ba9b60ace746525
+- [ ] 2026-12-15 | VRTX | News: Vertex to Present at the J.P. Morgan 2027 Healthcare Conference on January 11 (Yahoo) https://finnhub.io/api/news?id=fd9a40053b51bab261c2a82734f4fb8746b35770229ffd654c91b142d75f2428
+- [ ] 2026-12-15 | PRQR | Date/window passed for `prqr-ax-0810-9-mg-kg-12` (AX-0810 9 mg/kg + 12-wk data; AX-0811 preclinical data (Dec 2026)). Record outcome or move it.
