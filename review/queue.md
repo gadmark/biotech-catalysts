@@ -144,3 +144,10 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [ ] 2026-12-16 | ANNX | Guidance in 8-K 2026-12-15: "Annexon expects to report topline efficacy and safety data for the Month 24 primary analyses of the overall study and two substudies in the third quarter of 2027."
 - [ ] 2026-12-16 | ANNX | Guidance in 8-K 2026-12-15: "Topline Month 24 data for the overall study and both substudies are expected in the third quarter of 2027."
 - [ ] 2026-12-16 | PRQR | 6-K filed 2026-12-15: https://www.sec.gov/Archives/edgar/data/1612940/000110465926137174/tm2631889d1_6k.htm
+- [ ] 2026-12-16 | BIIB | News: Biogen Marks a Decade of Innovation in Spinal Muscular Atrophy: From Pioneering SPINRAZA® (nusinersen) to Shaping the Next Era of Care (Yahoo) https://finnhub.io/api/news?id=e01204753484344303d1ec4a348e12ec8dec6031a5e8a1f94313b31e3c6e5c06
+- [ ] 2026-12-16 | ANNX | News: Why Is Annexon Stock Sinking Wednesday? (Benzinga) https://finnhub.io/api/news?id=2d47d2c7b82a2f360e09d0fe949f91e2aa00a8ba842278d98364524f8075ff68
+- [ ] 2026-12-16 | JSPR | 8-K filed 2026-12-16 (items 8.01,9.01): https://www.sec.gov/Archives/edgar/data/1788028/000121390026129910/ea0315660-8k_jasper.htm
+- [ ] 2026-12-16 | MTVA | 8-K filed 2026-12-16 (items 7.01,9.01): https://www.sec.gov/Archives/edgar/data/1638287/000110465926137643/mtva-20261216x8k.htm
+- [ ] 2026-12-16 | MTVA | Guidance in 8-K 2026-12-16: "MetaVia is planning a Phase 2, 48-week, non-biopsy study of DA-1726 in MetALD and ALD, targeted to begin in the second half of 2027."
+- [ ] 2026-12-16 | MTVA | Guidance in 8-K 2026-12-16: "A Phase 2, 48-week, non-biopsy study of DA-1726 in MetALD and ALD, is targeted to begin in the second half of 2027."
+- [ ] 2026-12-16 | MTVA | Guidance in 8-K 2026-12-16: "MetaVia is advancing vanoglipel in combination with resmetirom as an oral once-daily therapy for MASH, with a Phase 2a proof-of-concept study targeted to begin in the first half of 2027."
