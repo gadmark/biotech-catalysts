@@ -136,3 +136,11 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [ ] 2026-12-15 | BIIB | News: Early Gains Can't Hold; BJ's Restaurants, Biogen, BlackBerry In Focus (Yahoo) https://finnhub.io/api/news?id=bba970f2572881abcad5533cc23d3387b87c37b8de4787e69ba9b60ace746525
 - [ ] 2026-12-15 | VRTX | News: Vertex to Present at the J.P. Morgan 2027 Healthcare Conference on January 11 (Yahoo) https://finnhub.io/api/news?id=fd9a40053b51bab261c2a82734f4fb8746b35770229ffd654c91b142d75f2428
 - [ ] 2026-12-15 | PRQR | Date/window passed for `prqr-ax-0810-9-mg-kg-12` (AX-0810 9 mg/kg + 12-wk data; AX-0811 preclinical data (Dec 2026)). Record outcome or move it.
+- [ ] 2026-12-16 | ANNX | News: Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to Month 24 Primary Endpoint (Yahoo) https://finnhub.io/api/news?id=1d2a4f00c95505ce5ac9100fdf9dd4491a94c9e99a3b6079a2b8aef16b0289d6
+- [ ] 2026-12-16 | ANNX | 8-K filed 2026-12-15 (items 7.01,8.01,9.01): https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981d8k.htm
+- [ ] 2026-12-16 | ANNX | Guidance in 8-K 2026-12-15: "The planned BLA package, including data from the International Guillain-Barré Syndrome Outcome Study, a large, prospective, observational study of GBS, is anticipated to be submitted in the first quarter of 2027."
+- [ ] 2026-12-16 | ANNX | Guidance in 8-K 2026-12-15: "The Company expects to report topline efficacy and safety data for the Month 24 primary analyses of the overall study and two substudies in the third quarter of 2027."
+- [ ] 2026-12-16 | ANNX | Guidance in 8-K 2026-12-15: "the timing of and results from the Phase 3 ARCHER II trial, including expected Month 24 primary endpoint analyses expected in the third quarter of 2027;"
+- [ ] 2026-12-16 | ANNX | Guidance in 8-K 2026-12-15: "Annexon expects to report topline efficacy and safety data for the Month 24 primary analyses of the overall study and two substudies in the third quarter of 2027."
+- [ ] 2026-12-16 | ANNX | Guidance in 8-K 2026-12-15: "Topline Month 24 data for the overall study and both substudies are expected in the third quarter of 2027."
+- [ ] 2026-12-16 | PRQR | 6-K filed 2026-12-15: https://www.sec.gov/Archives/edgar/data/1612940/000110465926137174/tm2631889d1_6k.htm
