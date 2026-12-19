@@ -172,3 +172,5 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [ ] 2026-12-18 | MTVA | Guidance in 8-K 2026-12-17: "A Phase 2, 48-week, non-biopsy study of DA-1726 in MetALD and ALD is targeted to begin in the second half of 2027."
 - [ ] 2026-12-18 | MTVA | Guidance in 8-K 2026-12-17: "MetaVia is advancing vanoglipel in combination with resmetirom as a once-daily oral combination therapy for MASH, with a Phase 2a proof-of-concept study targeted to begin in the first half of 2027."
 - [ ] 2026-12-18 | VRTX | 8-K filed 2026-12-17 (items 5.02,9.01): https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/vrtx-20261215.htm
+- [ ] 2026-12-19 | VRTX | News: Prediction: Vertex Pharmaceuticals Stock Will Be Worth This Much in 1 Year (Hint: The FDA Delay Doesn't Change Much) (Yahoo) https://finnhub.io/api/news?id=58a12b7e89d78a0b62acaa38d20307263100c6b0b397b712fa0589f086d6f22a
+- [ ] 2026-12-19 | MTVA | S-3 filed 2026-12-18: https://www.sec.gov/Archives/edgar/data/1638287/000110465926139102/tm2631788-1_s3.htm
