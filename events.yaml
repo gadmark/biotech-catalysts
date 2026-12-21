@@ -28,10 +28,11 @@
   ticker: ANNX
   type: catalyst
   title: ARCHER II (vonaprument, GA) Month-15 topline, DMC assessment (Q4)
-  due_by: 2026-12
-  status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
-  updated: '2026-11-27'
+  status: confirmed
+  source: https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981d8k.htm
+  updated: '2026-12-21'
+  date: '2026-12-15'
+  notes: Missed Month-15 efficacy threshold per DMC; cleared futility and safety review; DMC recommended continuing fully masked to Month 24 (8-K 2026-12-15).
 - id: annx-tanruprubart-gbs-us-bla-submission-q4
   ticker: ANNX
   type: catalyst
@@ -70,12 +71,12 @@
 - id: jspr-vensobafusp-alfa-kp-104-ph2-renal
   ticker: JSPR
   type: catalyst
-  title: Vensobafusp alfa (KP-104) Ph2 renal basket interim data (Q4); new KP-104 indication announced by year-end
-  due_by: 2026-12
+  title: Vensobafusp alfa (KP-104) IgAN Ph2 interim data (early Jan 2027)
+  due_by: 2027-01
   status: guided
-  source: https://www.sec.gov/Archives/edgar/data/1788028/000121390026120141/ea031213401ex99-1.htm
-  updated: '2026-11-27'
-  notes: 'Q3 2026 release (2026-11-16): IgAN Stage 1 interim data still guided for Q4 2026; FSGS expansion cohort opening announced in the same release.'
+  source: https://www.globenewswire.com/news-release/2026/12/08/3417155/0/en/jasper-therapeutics-announces-positive-topline-results-from-study-evaluating-briquilimab-as-a-transplant-conditioning-agent-in-patients-with-severe-combined-immunodeficiencies-when.html
+  updated: '2026-12-21'
+  notes: Moved from year-end 2026 to early January 2027 per Dec 8, 2026 release (13-week proteinuria data). Removed the 'new KP-104 indication by year-end' clause, which the Dec 8 release does not repeat.
 - id: klra-kai-4729-tri-agonist-ph1-bridging
   ticker: KLRA
   type: catalyst
@@ -99,8 +100,8 @@
   title: AX-0810 9 mg/kg + 12-wk data; AX-0811 preclinical data (Dec 2026)
   status: confirmed
   source: https://www.globenewswire.com/news-release/2026/12/09/3418769/33039/en/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease.html
-  updated: '2026-12-14'
-  notes: 'Happened 2026-12-09: full AX-0810 Phase 1 results (33 healthy volunteers, three cohorts) showed target engagement on three biomarkers with no serious adverse events; AX-0811 preclinical proof of concept in two cholestatic models also presented'
+  updated: '2026-12-21'
+  notes: 'Happened 2026-12-09: full AX-0810 Phase 1 (33 healthy volunteers, 3/6/9 mg/kg) showed target engagement on all three biomarkers, strongest at 6 mg/kg and attenuated by Week 12; no serious adverse events; one 9 mg/kg participant stopped for a moderate injection site reaction. AX-0811 preclinical proof of concept in two cholestatic models also presented.'
   date: '2026-12-09'
 - id: pyc-pkd-ph1a-single-ascending-dose-data
   ticker: PYC
@@ -367,11 +368,12 @@
 - id: annx-archer-ii-sub-study-results-if
   ticker: ANNX
   type: catalyst
-  title: ARCHER II sub-study results if Month-15 endpoint is met (Q1)
-  due_by: 2027-03
+  title: ARCHER II sub-study results, Month 24 (Q3)
+  due_by: 2027-09
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
-  updated: '2026-11-27'
+  source: https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981d8k.htm
+  updated: '2026-12-21'
+  notes: Moved from Q1 2027 because the trigger (Month-15 endpoint met) failed on 2026-12-15; company now guides topline data for the Month-24 analyses of both substudies in Q3 2027 (8-K 2026-12-15).
 - id: dyn-z-basivarsen-dm1-achieve-registrational-cohort
   ticker: DYN
   type: catalyst
@@ -386,8 +388,9 @@
   title: Briquilimab SCID pre-BLA meeting outcome and next steps (Q1)
   due_by: 2027-03
   status: guided
-  source: https://www.sec.gov/Archives/edgar/data/1788028/000121390026109479/ea0308420-s3_jasper.htm
-  updated: '2026-11-27'
+  source: https://www.globenewswire.com/news-release/2026/12/08/3417155/0/en/jasper-therapeutics-announces-positive-topline-results-from-study-evaluating-briquilimab-as-a-transplant-conditioning-agent-in-patients-with-severe-combined-immunodeficiencies-when.html
+  updated: '2026-12-21'
+  notes: 'SCID topline met primary endpoint (reported Dec 8, 2026: 45.5% IgRT-independent vs 3.4% external controls). Company plans to request a pre-BLA FDA meeting in 1Q27.'
 - id: maze-ph2-horizon-data-all-mze829-cohorts
   ticker: MAZE
   type: catalyst
@@ -672,9 +675,9 @@
   title: MAESTRO-CSPH Ph3 trial initiation (H1)
   due_by: 2027-06
   status: guided
-  source: https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-reports-third-quarter-2026-financial
-  updated: '2026-11-27'
-  notes: H1 2027 initiation reaffirmed on 2026-11-03 (Q3 2026 results), conditional on FDA discussions.
+  source: https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm
+  updated: '2026-12-21'
+  notes: 'First disclosed 2026-11-03 (Q3 2026 results): initiation expected H1 2027, subject to regulatory discussions. Target window, not a specific start date.'
 - id: pepg-freedom2-12-5-mg-kg-cohort
   ticker: PEPG
   type: catalyst
@@ -1182,9 +1185,9 @@
   title: MAESTRO-NASH OUTCOMES data, F4c (late 2027)
   due_by: 2027-12
   status: guided
-  source: https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-reports-third-quarter-2026-financial
-  updated: '2026-11-27'
-  notes: Late 2027 data timing reaffirmed on 2026-11-03 (Q3 2026 results); events still accruing, so readout could move later.
+  source: https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm
+  updated: '2026-12-21'
+  notes: Narrowed from broader 2027 timing to late 2027 on 2026-11-03 (Q3 2026 results). Event-driven, so readout could still move later; company will not stop the trial without enough events.
 - id: mtva-ph2-metald-ald-study-start-2h
   ticker: MTVA
   type: catalyst
@@ -1205,11 +1208,12 @@
 - id: sabs-safeguard-registrational-ph2b-topline-sab-142
   ticker: SABS
   type: catalyst
-  title: SAFEGUARD registrational Ph2b topline, SAB-142 in Stage 3 T1D (2H 2027)
-  due_by: 2027-12
+  title: SAFEGUARD registrational Ph2b topline, SAB-142 in Stage 3 T1D (late Q4 2027/early Q1 2028)
+  due_by: 2028-03
   status: guided
-  source: Seeded from T. Suwatthee catalyst calendar (compiled 2026-11-10)
-  updated: '2026-11-27'
+  source: https://www.globenewswire.com/news-release/2026/12/17/3423369/0/en/sab-bio-completes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-diagnosed-stage-3-type-1-diabetes.html
+  updated: '2026-12-21'
+  notes: Moved from 2H 2027 to late Q4 2027/early Q1 2028 per Dec 17, 2026 release; last patient last visit expected Q4 2027.
 - id: stok-rolling-nda-completion-2h-2027
   ticker: STOK
   type: catalyst
@@ -1224,9 +1228,9 @@
   title: ACI-19764 Ph1b hsCRP results (H1 2027)
   due_by: 2027-06
   status: guided
-  notes: 'Moved from year-end 2026 (Phase 1b initial results, 2026-08-20) to early 2027 / H1 2027 per Q3 2026 update (2026-11-04). 2026-12-10: ACI-19764 (now KPL-630) exclusively licensed to Kiniksa for all indications; AC Immune''s post-deal disclosure of this readout is not stated in the sources reviewed, so verify before relying on this date.'
+  notes: 'Moved from year-end 2026 (Phase 1b initial results, 2026-08-20) to early 2027 / H1 2027 per Q3 2026 update (2026-11-04). 2026-12-10: ACI-19764 (now KPL-630) exclusively licensed to Kiniksa for all indications; the licensing release gives no AC Immune timing for this readout, so the early-2027 guidance is likely superseded. Verify before relying on this date.'
   source: https://ir.acimmune.com/news-releases/news-release-details/ac-immune-announces-exclusive-global-licensing-agreement-kiniksa
-  updated: '2026-12-14'
+  updated: '2026-12-21'
 - id: alec-al164-first-in-human-study-tauopathies
   ticker: ALEC
   type: catalyst
@@ -1368,9 +1372,9 @@
   title: DA-1726 Ph1 Part 3A/3B full data (Q1 2027)
   due_by: 2027-03
   status: guided
-  notes: Company guides full Part 3A and 3B data in Q1 2027; the 3B interim data (68.1% liver fat reduction) was already reported in November 2026.
-  source: https://www.prnewswire.com/news-releases/metavia-announces-completion-of-last-patient-visit-in-extended-24-week-phase-1-part-3a-study-of-da-1726-302941712.html
-  updated: '2026-11-27'
+  notes: Full Part 3A and 3B data still guided for Q1 2027 (Q3 2026 release, 2026-11-13). The 16-week Part 3 readout guided for Q4 2026 arrived as interim data in Nov 2026. A Dec 16, 2026 8-K added a Day 109 liver-fat z-score difference of -1.29 vs placebo (p<0.001) from the Part 3B interim analysis; full data timing is unchanged.
+  source: https://www.sec.gov/Archives/edgar/data/1638287/000110465926137643/mtva-20261216x8k.htm
+  updated: '2026-12-21'
 - id: mtva-vanoglipel-resmetirom-ph2a-mash-start-1h
   ticker: MTVA
   type: catalyst
@@ -1494,9 +1498,9 @@
   title: Vensobafusp alfa (KP-104) FSGS cohort first patient dosed (Q1 2027)
   due_by: 2027-03
   status: guided
-  notes: Expansion cohort in FSGS opened per Q3 2026 release (2026-11-16); first patient dosing expected in Q1 2027.
-  source: https://www.sec.gov/Archives/edgar/data/0001788028/000121390026120141/ea031213401ex99-1.htm
-  updated: '2026-11-27'
+  notes: 'Expansion cohort in FSGS opened per Q3 2026 release (2026-11-16). Reaffirmed Dec 8, 2026: first FSGS patient expected to be dosed in early 2027.'
+  source: https://www.globenewswire.com/news-release/2026/12/08/3417155/0/en/jasper-therapeutics-announces-positive-topline-results-from-study-evaluating-briquilimab-as-a-transplant-conditioning-agent-in-patients-with-severe-combined-immunodeficiencies-when.html
+  updated: '2026-12-21'
 - id: jspr-kp-701-development-candidate-selection-discovery
   ticker: JSPR
   type: catalyst
@@ -1572,12 +1576,12 @@
 - id: vrtx-vx-670-dm1-phase-2-interim
   ticker: VRTX
   type: catalyst
-  title: VX-670 DM1 Phase 2 interim data (by YE 2026)
+  title: VX-670 DM1 Phase 1/2 interim data (by YE 2026)
   due_by: 2026-12
   status: guided
-  notes: Company expects interim results from the GALILEO Phase 1/2 study by year-end 2026 (Q3 2026 release, 2026-11-02).
-  source: https://investors.vrtx.com/static-files/96eaf409-9dfc-4ccd-9964-63e3f07cb5a5
-  updated: '2026-11-27'
+  notes: Multiple ascending dose enrollment and dosing in the GALILEO Phase 1/2 study completed; company remains on track for interim results by year-end 2026 (Q3 2026 release, 2026-11-02).
+  source: https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results
+  updated: '2026-12-21'
 - id: wve-wve-007-phase-2a-six-month
   ticker: WVE
   type: catalyst
@@ -1647,9 +1651,9 @@
   title: Special stockholder meeting reconvenes (Dec 10)
   date: '2026-12-10'
   status: confirmed
-  notes: Meeting adjourned twice (Nov 13, Dec 1) for lack of quorum; reconvenes 10:00 a.m. PT virtually.
-  source: https://www.sec.gov/Archives/edgar/data/1788028/000121390026125536/ea0314177-8k_jasper.htm
-  updated: '2026-12-07'
+  notes: Reconvened Dec 10 and adjourned without conducting business because Nasdaq conditional listing approval had not been received; further adjourned to Dec 11, then to Dec 29, 2026.
+  source: https://www.sec.gov/Archives/edgar/data/1788028/000121390026128495/ea0315123-8k_jasper.htm
+  updated: '2026-12-21'
 - id: prqr-ntcp-pediatric-biliary-atresia-iit-initiation
   ticker: PRQR
   type: catalyst
@@ -1722,3 +1726,66 @@
   notes: Company expects to begin Palsonify (acromegaly) launches in European markets in 2H 2027 (Q3 2026 release, 2026-11-02).
   source: https://investors.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results
   updated: '2026-12-14'
+- id: jspr-special-stockholder-meeting-reconvenes-dec-29
+  ticker: JSPR
+  type: catalyst
+  title: Special stockholder meeting reconvenes (Dec 29)
+  date: '2026-12-29'
+  status: confirmed
+  notes: Votes on Kira merger-related proposals and PIPE preferred conversion; Nasdaq conditional approval received Dec 16; Form S-3 effective Dec 15; record date Sept 28, 2026.
+  source: https://www.sec.gov/Archives/edgar/data/1788028/000121390026129910/ea0315660-8k_jasper.htm
+  updated: '2026-12-21'
+- id: jspr-briquilimab-scid-bla-submission-by-year
+  ticker: JSPR
+  type: catalyst
+  title: Briquilimab SCID BLA submission (by year-end 2027)
+  due_by: 2027-12
+  status: guided
+  notes: Company targets BLA submission by year-end 2027, potentially 4Q27, subject to FDA feedback from the planned Q1 2027 pre-BLA meeting.
+  source: https://www.globenewswire.com/news-release/2026/12/08/3417155/0/en/jasper-therapeutics-announces-positive-topline-results-from-study-evaluating-briquilimab-as-a-transplant-conditioning-agent-in-patients-with-severe-combined-immunodeficiencies-when.html
+  updated: '2026-12-21'
+- id: mdgl-ervogastat-plus-resmetirom-ph2-start-2027
+  ticker: MDGL
+  type: catalyst
+  title: Ervogastat plus resmetirom Ph2 start (2027)
+  due_by: 2027-12
+  status: guided
+  notes: Phase 2 DGAT2 combination trial guided to start in 2027 following regulatory discussions; follows the ongoing drug-drug interaction study (per Q3 2026 call, 2026-11-03).
+  source: https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm
+  updated: '2026-12-21'
+- id: mdgl-mgl-2086-oral-glp-1-plus
+  ticker: MDGL
+  type: catalyst
+  title: MGL-2086 oral GLP-1 plus resmetirom Ph2 start (2027)
+  due_by: 2027-12
+  status: guided
+  notes: Phase 2 oral GLP-1 combination trial guided to start in 2027, after the ongoing Phase 1 SAD/MAD study completes (per Q3 2026 call, 2026-11-03).
+  source: https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm
+  updated: '2026-12-21'
+- id: mdgl-mgl-0795-pnpla3-sirna-plus-resmetirom
+  ticker: MDGL
+  type: catalyst
+  title: MGL-0795 PNPLA3 siRNA plus resmetirom Ph2 start (2027)
+  due_by: 2027-12
+  status: guided
+  notes: Phase 2 PNPLA3 siRNA combination trial guided to start in 2027 following regulatory discussions and data from a preceding trial (per Q3 2026 call, 2026-11-03).
+  source: https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm
+  updated: '2026-12-21'
+- id: prqr-global-phase-2-biliary-atresia-first
+  ticker: PRQR
+  type: catalyst
+  title: Global Phase 2 biliary atresia first interim analysis (by mid-2028)
+  due_by: 2028-08
+  status: guided
+  notes: Company expects first interim analysis data from the potentially registration-enabling Phase 2 program by mid-2028, subject to regulatory interactions; window end set to August 2028 to match the mid-2027 Phase 2 start convention
+  source: https://www.proqr.com/press-releases/proqr-announces-third-quarter-2026-operating-and-financial-results
+  updated: '2026-12-21'
+- id: sabs-safeguard-last-patient-last-visit-sab
+  ticker: SABS
+  type: catalyst
+  title: SAFEGUARD last patient last visit, SAB-142 Stage 3 T1D (Q4 2027)
+  due_by: 2027-12
+  status: guided
+  notes: Company guided last patient last visit to Q4 2027 in the Dec 17, 2026 release; topline to follow in late Q4 2027/early Q1 2028.
+  source: https://www.globenewswire.com/news-release/2026/12/17/3423369/0/en/sab-bio-completes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-diagnosed-stage-3-type-1-diabetes.html
+  updated: '2026-12-21'

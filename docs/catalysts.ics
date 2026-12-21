@@ -113,35 +113,70 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:prqr-ax-0810-9-mg-kg-12@gadmark.github.io
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:PRQR: AX-0810 9 mg/kg + 12-wk data\; AX-0811 preclinical data (Dec 
  2026)
 DESCRIPTION:Status: company-confirmed date\nHappened 2026-12-09: full AX-08
- 10 Phase 1 results (33 healthy volunteers\, three cohorts) showed target e
- ngagement on three biomarkers with no serious adverse events\; AX-0811 pre
- clinical proof of concept in two cholestatic models also presented\nSource
- : https://www.globenewswire.com/news-release/2026/12/09/3418769/33039/en/p
- roqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-pr
- eclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease.html\nLast u
- pdated: 2026-12-14
+ 10 Phase 1 (33 healthy volunteers\, 3/6/9 mg/kg) showed target engagement 
+ on all three biomarkers\, strongest at 6 mg/kg and attenuated by Week 12\;
+  no serious adverse events\; one 9 mg/kg participant stopped for a moderat
+ e injection site reaction. AX-0811 preclinical proof of concept in two cho
+ lestatic models also presented.\nSource: https://www.globenewswire.com/new
+ s-release/2026/12/09/3418769/33039/en/proqr-announces-positive-full-phase-
+ 1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0
+ 811-in-cholestatic-disease.html\nLast updated: 2026-12-21
 CATEGORIES:catalyst,PRQR
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:jspr-special-stockholder-meeting-reconvenes-dec-10@gadmark.github.io
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:JSPR: Special stockholder meeting reconvenes (Dec 10)
-DESCRIPTION:Status: company-confirmed date\nMeeting adjourned twice (Nov 13
- \, Dec 1) for lack of quorum\; reconvenes 10:00 a.m. PT virtually.\nSource
- : https://www.sec.gov/Archives/edgar/data/1788028/000121390026125536/ea031
- 4177-8k_jasper.htm\nLast updated: 2026-12-07
+DESCRIPTION:Status: company-confirmed date\nReconvened Dec 10 and adjourned
+  without conducting business because Nasdaq conditional listing approval h
+ ad not been received\; further adjourned to Dec 11\, then to Dec 29\, 2026
+ .\nSource: https://www.sec.gov/Archives/edgar/data/1788028/000121390026128
+ 495/ea0315123-8k_jasper.htm\nLast updated: 2026-12-21
+CATEGORIES:catalyst,JSPR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:annx-archer-ii-vonaprument-ga-month-15@gadmark.github.io
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:ANNX: ARCHER II (vonaprument\, GA) Month-15 topline\, DMC assessmen
+ t (Q4)
+DESCRIPTION:Status: company-confirmed date\nMissed Month-15 efficacy thresh
+ old per DMC\; cleared futility and safety review\; DMC recommended continu
+ ing fully masked to Month 24 (8-K 2026-12-15).\nSource: https://www.sec.go
+ v/Archives/edgar/data/1528115/000119312526497468/d151981d8k.htm\nLast upda
+ ted: 2026-12-21
+CATEGORIES:catalyst,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jspr-special-stockholder-meeting-reconvenes-dec-29@gadmark.github.io
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:JSPR: Special stockholder meeting reconvenes (Dec 29)
+DESCRIPTION:Status: company-confirmed date\nVotes on Kira merger-related pr
+ oposals and PIPE preferred conversion\; Nasdaq conditional approval receiv
+ ed Dec 16\; Form S-3 effective Dec 15\; record date Sept 28\, 2026.\nSourc
+ e: https://www.sec.gov/Archives/edgar/data/1788028/000121390026129910/ea03
+ 15660-8k_jasper.htm\nLast updated: 2026-12-21
 CATEGORIES:catalyst,JSPR
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -175,21 +210,6 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  Source: https://www.sec.gov/Archives/edgar/data/1658551/000119312526448525
  /amlx-ex99_1.htm\nLast updated: 2026-11-27
 CATEGORIES:catalyst,AMLX
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-UID:annx-archer-ii-vonaprument-ga-month-15@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:ANNX: ARCHER II (vonaprument\, GA) Month-15 topline\, DMC assessmen
- t (Q4) [due by Dec 2026]
-DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
-CATEGORIES:catalyst,ANNX
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -257,23 +277,6 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  leases/detail/268/ibio-reports-q1-fiscal-year-2027-financial-results-and-p
  rovides-corporate-update\nLast updated: 2026-11-27
 CATEGORIES:catalyst,IBIO
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-UID:jspr-vensobafusp-alfa-kp-104-ph2-renal@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:JSPR: Vensobafusp alfa (KP-104) Ph2 renal basket interim data (Q4)\
- ; new KP-104 indication announced by year-end [due by Dec 2026]
-DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nQ3 2026 release (2026-11-16): IgAN Stage 1 interim data stil
- l guided for Q4 2026\; FSGS expansion cohort opening announced in the same
-  release.\nSource: https://www.sec.gov/Archives/edgar/data/1788028/0001213
- 90026120141/ea031213401ex99-1.htm\nLast updated: 2026-11-27
-CATEGORIES:catalyst,JSPR
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -381,17 +384,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:vrtx-vx-670-dm1-phase-2-interim@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:VRTX: VX-670 DM1 Phase 2 interim data (by YE 2026) [due by Dec 2026
- ]
+SUMMARY:VRTX: VX-670 DM1 Phase 1/2 interim data (by YE 2026) [due by Dec 20
+ 26]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nCompany expects interim results from the GALILEO Phase 1/2 s
- tudy by year-end 2026 (Q3 2026 release\, 2026-11-02).\nSource: https://inv
- estors.vrtx.com/static-files/96eaf409-9dfc-4ccd-9964-63e3f07cb5a5\nLast up
- dated: 2026-11-27
+ ay of window\nMultiple ascending dose enrollment and dosing in the GALILEO
+  Phase 1/2 study completed\; company remains on track for interim results 
+ by year-end 2026 (Q3 2026 release\, 2026-11-02).\nSource: https://news.vrt
+ x.com/news-releases/news-release-details/vertex-reports-third-quarter-2026
+ -financial-results\nLast updated: 2026-12-21
 CATEGORIES:catalyst,VRTX
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -476,6 +480,26 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  sitive-regulatory-developments-with-european-chmp-and-u-s-fda-for-tanrupru
  bart-in-guillain-barr%C3%A9-syndrome.html\nLast updated: 2026-12-14
 CATEGORIES:catalyst,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jspr-vensobafusp-alfa-kp-104-ph2-renal@gadmark.github.io
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:JSPR: Vensobafusp alfa (KP-104) IgAN Ph2 interim data (early Jan 20
+ 27) [due by Jan 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nMoved from year-end 2026 to early January 2027 per Dec 8\, 2
+ 026 release (13-week proteinuria data). Removed the 'new KP-104 indication
+  by year-end' clause\, which the Dec 8 release does not repeat.\nSource: h
+ ttps://www.globenewswire.com/news-release/2026/12/08/3417155/0/en/jasper-t
+ herapeutics-announces-positive-topline-results-from-study-evaluating-briqu
+ ilimab-as-a-transplant-conditioning-agent-in-patients-with-severe-combined
+ -immunodeficiencies-when.html\nLast updated: 2026-12-21
+CATEGORIES:catalyst,JSPR
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -566,21 +590,6 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  elease-details/ac-immune-third-quarter-2026-financial-and-corporate-update
  \nLast updated: 2026-11-27
 CATEGORIES:catalyst,ACIU
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-UID:annx-archer-ii-sub-study-results-if@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:ANNX: ARCHER II sub-study results if Month-15 endpoint is met (Q1) 
- [due by Mar 2027]
-DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
-CATEGORIES:catalyst,ANNX
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -692,15 +701,20 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:jspr-briquilimab-scid-pre-bla-meeting-outcome@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:JSPR: Briquilimab SCID pre-BLA meeting outcome and next steps (Q1) 
  [due by Mar 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: https://www.sec.gov/Archives/edgar/data/1788028/0001
- 21390026109479/ea0308420-s3_jasper.htm\nLast updated: 2026-11-27
+ ay of window\nSCID topline met primary endpoint (reported Dec 8\, 2026: 45
+ .5% IgRT-independent vs 3.4% external controls). Company plans to request 
+ a pre-BLA FDA meeting in 1Q27.\nSource: https://www.globenewswire.com/news
+ -release/2026/12/08/3417155/0/en/jasper-therapeutics-announces-positive-to
+ pline-results-from-study-evaluating-briquilimab-as-a-transplant-conditioni
+ ng-agent-in-patients-with-severe-combined-immunodeficiencies-when.html\nLa
+ st updated: 2026-12-21
 CATEGORIES:catalyst,JSPR
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -722,17 +736,20 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:jspr-vensobafusp-alfa-kp-104-fsgs-cohort@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:JSPR: Vensobafusp alfa (KP-104) FSGS cohort first patient dosed (Q1
   2027) [due by Mar 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nExpansion cohort in FSGS opened per Q3 2026 release (2026-11
- -16)\; first patient dosing expected in Q1 2027.\nSource: https://www.sec.
- gov/Archives/edgar/data/0001788028/000121390026120141/ea031213401ex99-1.ht
- m\nLast updated: 2026-11-27
+ -16). Reaffirmed Dec 8\, 2026: first FSGS patient expected to be dosed in 
+ early 2027.\nSource: https://www.globenewswire.com/news-release/2026/12/08
+ /3417155/0/en/jasper-therapeutics-announces-positive-topline-results-from-
+ study-evaluating-briquilimab-as-a-transplant-conditioning-agent-in-patient
+ s-with-severe-combined-immunodeficiencies-when.html\nLast updated: 2026-12
+ -21
 CATEGORIES:catalyst,JSPR
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -774,17 +791,19 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:mtva-da-1726-ph1-part-3a-3b@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:MTVA: DA-1726 Ph1 Part 3A/3B full data (Q1 2027) [due by Mar 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nCompany guides full Part 3A and 3B data in Q1 2027\; the 3B 
- interim data (68.1% liver fat reduction) was already reported in November 
- 2026.\nSource: https://www.prnewswire.com/news-releases/metavia-announces-
- completion-of-last-patient-visit-in-extended-24-week-phase-1-part-3a-study
- -of-da-1726-302941712.html\nLast updated: 2026-11-27
+ ay of window\nFull Part 3A and 3B data still guided for Q1 2027 (Q3 2026 r
+ elease\, 2026-11-13). The 16-week Part 3 readout guided for Q4 2026 arrive
+ d as interim data in Nov 2026. A Dec 16\, 2026 8-K added a Day 109 liver-f
+ at z-score difference of -1.29 vs placebo (p<0.001) from the Part 3B inter
+ im analysis\; full data timing is unchanged.\nSource: https://www.sec.gov/
+ Archives/edgar/data/1638287/000110465926137643/mtva-20261216x8k.htm\nLast 
+ updated: 2026-12-21
 CATEGORIES:catalyst,MTVA
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -873,8 +892,8 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:aciu-aci-19764-ph1b-hscrp-results-h1@gadmark.github.io
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:ACIU: ACI-19764 Ph1b hsCRP results (H1 2027) [due by Jun 2027]
@@ -882,10 +901,11 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  ay of window\nMoved from year-end 2026 (Phase 1b initial results\, 2026-08
  -20) to early 2027 / H1 2027 per Q3 2026 update (2026-11-04). 2026-12-10: 
  ACI-19764 (now KPL-630) exclusively licensed to Kiniksa for all indication
- s\; AC Immune's post-deal disclosure of this readout is not stated in the 
- sources reviewed\, so verify before relying on this date.\nSource: https:/
- /ir.acimmune.com/news-releases/news-release-details/ac-immune-announces-ex
- clusive-global-licensing-agreement-kiniksa\nLast updated: 2026-12-14
+ s\; the licensing release gives no AC Immune timing for this readout\, so 
+ the early-2027 guidance is likely superseded. Verify before relying on thi
+ s date.\nSource: https://ir.acimmune.com/news-releases/news-release-detail
+ s/ac-immune-announces-exclusive-global-licensing-agreement-kiniksa\nLast u
+ pdated: 2026-12-21
 CATEGORIES:catalyst,ACIU
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1078,16 +1098,17 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:mdgl-maestro-csph-ph3-trial-initiation-h1@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:MDGL: MAESTRO-CSPH Ph3 trial initiation (H1) [due by Jun 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nH1 2027 initiation reaffirmed on 2026-11-03 (Q3 2026 results
- )\, conditional on FDA discussions.\nSource: https://ir.madrigalpharma.com
- /news-releases/news-release-details/madrigal-pharmaceuticals-reports-third
- -quarter-2026-financial\nLast updated: 2026-11-27
+ ay of window\nFirst disclosed 2026-11-03 (Q3 2026 results): initiation exp
+ ected H1 2027\, subject to regulatory discussions. Target window\, not a s
+ pecific start date.\nSource: https://www.sec.gov/Archives/edgar/data/00011
+ 57601/000162828026069093/exhibit991-93026earningspr.htm\nLast updated: 202
+ 6-12-21
 CATEGORIES:catalyst,MDGL
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1341,6 +1362,23 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:annx-archer-ii-sub-study-results-if@gadmark.github.io
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:ANNX: ARCHER II sub-study results\, Month 24 (Q3) [due by Sep 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nMoved from Q1 2027 because the trigger (Month-15 endpoint me
+ t) failed on 2026-12-15\; company now guides topline data for the Month-24
+  analyses of both substudies in Q3 2027 (8-K 2026-12-15).\nSource: https:/
+ /www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981d8k.htm
+ \nLast updated: 2026-12-21
+CATEGORIES:catalyst,ANNX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:biib-zorevunersen-ph3-dravet-emperor-readout-guided@gadmark.github.io
 DTSTAMP:20261130T000000Z
 LAST-MODIFIED:20261130T000000Z
@@ -1525,6 +1563,25 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:jspr-briquilimab-scid-bla-submission-by-year@gadmark.github.io
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:JSPR: Briquilimab SCID BLA submission (by year-end 2027) [due by De
+ c 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany targets BLA submission by year-end 2027\, potentiall
+ y 4Q27\, subject to FDA feedback from the planned Q1 2027 pre-BLA meeting.
+ \nSource: https://www.globenewswire.com/news-release/2026/12/08/3417155/0/
+ en/jasper-therapeutics-announces-positive-topline-results-from-study-evalu
+ ating-briquilimab-as-a-transplant-conditioning-agent-in-patients-with-seve
+ re-combined-immunodeficiencies-when.html\nLast updated: 2026-12-21
+CATEGORIES:catalyst,JSPR
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:jspr-kp502-ind-cta-timing-update-2h@gadmark.github.io
 DTSTAMP:20261207T000000Z
 LAST-MODIFIED:20261207T000000Z
@@ -1558,18 +1615,71 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:mdgl-ervogastat-plus-resmetirom-ph2-start-2027@gadmark.github.io
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:MDGL: Ervogastat plus resmetirom Ph2 start (2027) [due by Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nPhase 2 DGAT2 combination trial guided to start in 2027 foll
+ owing regulatory discussions\; follows the ongoing drug-drug interaction s
+ tudy (per Q3 2026 call\, 2026-11-03).\nSource: https://www.sec.gov/Archive
+ s/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm\
+ nLast updated: 2026-12-21
+CATEGORIES:catalyst,MDGL
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:mdgl-maestro-nash-outcomes-data-f4c-late@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:MDGL: MAESTRO-NASH OUTCOMES data\, F4c (late 2027) [due by Dec 2027
  ]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nLate 2027 data timing reaffirmed on 2026-11-03 (Q3 2026 resu
- lts)\; events still accruing\, so readout could move later.\nSource: https
- ://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharm
- aceuticals-reports-third-quarter-2026-financial\nLast updated: 2026-11-27
+ ay of window\nNarrowed from broader 2027 timing to late 2027 on 2026-11-03
+  (Q3 2026 results). Event-driven\, so readout could still move later\; com
+ pany will not stop the trial without enough events.\nSource: https://www.s
+ ec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026e
+ arningspr.htm\nLast updated: 2026-12-21
+CATEGORIES:catalyst,MDGL
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mdgl-mgl-0795-pnpla3-sirna-plus-resmetirom@gadmark.github.io
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:MDGL: MGL-0795 PNPLA3 siRNA plus resmetirom Ph2 start (2027) [due b
+ y Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nPhase 2 PNPLA3 siRNA combination trial guided to start in 20
+ 27 following regulatory discussions and data from a preceding trial (per Q
+ 3 2026 call\, 2026-11-03).\nSource: https://www.sec.gov/Archives/edgar/dat
+ a/0001157601/000162828026069093/exhibit991-93026earningspr.htm\nLast updat
+ ed: 2026-12-21
+CATEGORIES:catalyst,MDGL
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mdgl-mgl-2086-oral-glp-1-plus@gadmark.github.io
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:MDGL: MGL-2086 oral GLP-1 plus resmetirom Ph2 start (2027) [due by 
+ Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nPhase 2 oral GLP-1 combination trial guided to start in 2027
+ \, after the ongoing Phase 1 SAD/MAD study completes (per Q3 2026 call\, 2
+ 026-11-03).\nSource: https://www.sec.gov/Archives/edgar/data/0001157601/00
+ 0162828026069093/exhibit991-93026earningspr.htm\nLast updated: 2026-12-21
 CATEGORIES:catalyst,MDGL
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1626,16 +1736,19 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-UID:sabs-safeguard-registrational-ph2b-topline-sab-142@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+UID:sabs-safeguard-last-patient-last-visit-sab@gadmark.github.io
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
-SUMMARY:SABS: SAFEGUARD registrational Ph2b topline\, SAB-142 in Stage 3 T1
- D (2H 2027) [due by Dec 2027]
+SUMMARY:SABS: SAFEGUARD last patient last visit\, SAB-142 Stage 3 T1D (Q4 2
+ 027) [due by Dec 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
+ ay of window\nCompany guided last patient last visit to Q4 2027 in the Dec
+  17\, 2026 release\; topline to follow in late Q4 2027/early Q1 2028.\nSou
+ rce: https://www.globenewswire.com/news-release/2026/12/17/3423369/0/en/sa
+ b-bio-completes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-
+ diagnosed-stage-3-type-1-diabetes.html\nLast updated: 2026-12-21
 CATEGORIES:catalyst,SABS
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1707,6 +1820,24 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:sabs-safeguard-registrational-ph2b-topline-sab-142@gadmark.github.io
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20280331
+DTEND;VALUE=DATE:20280401
+SUMMARY:SABS: SAFEGUARD registrational Ph2b topline\, SAB-142 in Stage 3 T1
+ D (late Q4 2027/early Q1 2028) [due by Mar 2028]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nMoved from 2H 2027 to late Q4 2027/early Q1 2028 per Dec 17\
+ , 2026 release\; last patient last visit expected Q4 2027.\nSource: https:
+ //www.globenewswire.com/news-release/2026/12/17/3423369/0/en/sab-bio-compl
+ etes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-diagnosed-s
+ tage-3-type-1-diabetes.html\nLast updated: 2026-12-21
+CATEGORIES:catalyst,SABS
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:alec-al062-first-in-human-study-q2@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -1770,6 +1901,25 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1
  .htm\nLast updated: 2026-11-27
 CATEGORIES:catalyst,KLRA
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prqr-global-phase-2-biliary-atresia-first@gadmark.github.io
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20280831
+DTEND;VALUE=DATE:20280901
+SUMMARY:PRQR: Global Phase 2 biliary atresia first interim analysis (by mid
+ -2028) [due by Aug 2028]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany expects first interim analysis data from the potenti
+ ally registration-enabling Phase 2 program by mid-2028\, subject to regula
+ tory interactions\; window end set to August 2028 to match the mid-2027 Ph
+ ase 2 start convention\nSource: https://www.proqr.com/press-releases/proqr
+ -announces-third-quarter-2026-operating-and-financial-results\nLast update
+ d: 2026-12-21
+CATEGORIES:catalyst,PRQR
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
