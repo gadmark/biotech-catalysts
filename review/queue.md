@@ -176,3 +176,8 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [x] 2026-12-19 | MTVA | S-3 filed 2026-12-18: https://www.sec.gov/Archives/edgar/data/1638287/000110465926139102/tm2631788-1_s3.htm
 - [ ] 2026-12-21 | ACIU | 6-K filed 2026-12-21: https://www.sec.gov/Archives/edgar/data/1651625/000165162526000029/aciu-20261221x6k.htm
 - [ ] 2026-12-21 | ANNX | Date/window passed for `annx-archer-ii-vonaprument-ga-month-15` (ARCHER II (vonaprument, GA) Month-15 topline, DMC assessment (Q4)). Record outcome or move it.
+- [ ] 2026-12-22 | VRTX | News: 38.6% Splicing Correction Puts Vertex Back in DM1 Conversation (Yahoo) https://finnhub.io/api/news?id=2a78ba3ab95885b71c11e138360ed184540195f9bf0bcb644607718ebadccb7a
+- [ ] 2026-12-22 | VRTX | News: Vertex Pharmaceuticals Reports Early Signs of Efficacy for VX-670 at Highest Dose (Yahoo) https://finnhub.io/api/news?id=5c6771155b4f45a784877ed4ae78c916d048c3384f99705ccc39e29df07394ec
+- [ ] 2026-12-22 | VRTX | News: Vertex Provides Update on Phase 1/2 GALILEO Study of VX-670 in Myotonic Dystrophy Type 1 (Yahoo) https://finnhub.io/api/news?id=88978d33f7755f51ab29ff378cfd8c30177e62ce5701999de149e4bc5a47be78
+- [ ] 2026-12-22 | MDGL | News: Madrigal Announces Publication of Positive Two-Year Rezdiffra Data in Patients with Well-Compensated MASH Cirrhosis in Hepatology (Yahoo) https://finnhub.io/api/news?id=1d18560f2c51157947fbe6e323df53bd1a0d7be63d5fe67fa1d9926ba01ba107
+- [ ] 2026-12-22 | PEPG | News: Cell Penetrating Peptide-PMO Conjugate Market Forecast to Grow from $18.77 Million (2026) to $34.01 Million by 2032, Profiling Sarepta Therapeutics, PepGen, Avidity Biosciences & Other Key Players (Yahoo) https://finnhub.io/api/news?id=3ccbfafcd3f99a084ebad8b24fcad17325bece83c7fc2e6786ccc772bbe24a3e
