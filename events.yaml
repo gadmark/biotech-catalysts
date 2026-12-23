@@ -1789,3 +1789,11 @@
   notes: Company guided last patient last visit to Q4 2027 in the Dec 17, 2026 release; topline to follow in late Q4 2027/early Q1 2028.
   source: https://www.globenewswire.com/news-release/2026/12/17/3423369/0/en/sab-bio-completes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-diagnosed-stage-3-type-1-diabetes.html
   updated: '2026-12-21'
+- id: pyc-qar-dec27-earnings
+  ticker: PYC
+  type: earnings
+  title: Quarterly activity report (Dec qtr)
+  date: '2028-01-27'
+  status: estimated
+  source: Projected +52 weeks from pyc-qar-dec26-earnings (2027-01-28)
+  updated: '2026-12-23'
