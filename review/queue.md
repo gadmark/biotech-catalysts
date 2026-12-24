@@ -184,3 +184,6 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [ ] 2026-12-23 | VRTX | News: Is Vertex Pharmaceuticals (VRTX) Undervalued On Fresh VX 670 Trial Data? (Yahoo) https://finnhub.io/api/news?id=63580bb5d1a6cf678d1dba690775d5ceb2cda421092e5bc243fd9d73f7608848
 - [ ] 2026-12-23 | VRTX | News: Vertex’s muscular dystrophy drug receives mixed reception on Wall Street (Yahoo) https://finnhub.io/api/news?id=25bdd394a9831dcea30dd59b0590530c5706ec530ec69ac847cf11137f615991
 - [ ] 2026-12-23 | VRTX | News: VRTX Reports Mixed Data From Myotonic Dystrophy Type 1 Study of VX-670 (Yahoo) https://finnhub.io/api/news?id=7dedc4a1c75628192d961882c8a6785671898ab72602882727db15691d4e2610
+- [ ] 2026-12-24 | BIIB | News: What Is Biogen (BIIB) Signaling With Its 10 Year SMA Push? (Yahoo) https://finnhub.io/api/news?id=902abc45f9d7c7ee2192640357a8f22da66dd64b18dbf3c90d6a44ea09a1d2fa
+- [ ] 2026-12-24 | VRTX | News: Does DM1 Trial Data Change The Bull Case For Vertex Pharmaceuticals (VRTX)? (Yahoo) https://finnhub.io/api/news?id=d216ff7313f4ffa9e4c6a392fc857433e5a10a025d7f6716be8d1b0eb68963f2
+- [ ] 2026-12-24 | ANNX | News: Annexon (ANNX) Stock Sees Fair Value Falls After ARCHER II Analyst Revisions (Yahoo) https://finnhub.io/api/news?id=7665b996a64bd4bae7086535ebab6f334de47f84156ef178398d0f406e74c13d
