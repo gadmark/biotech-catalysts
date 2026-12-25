@@ -187,3 +187,5 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [ ] 2026-12-24 | BIIB | News: What Is Biogen (BIIB) Signaling With Its 10 Year SMA Push? (Yahoo) https://finnhub.io/api/news?id=902abc45f9d7c7ee2192640357a8f22da66dd64b18dbf3c90d6a44ea09a1d2fa
 - [ ] 2026-12-24 | VRTX | News: Does DM1 Trial Data Change The Bull Case For Vertex Pharmaceuticals (VRTX)? (Yahoo) https://finnhub.io/api/news?id=d216ff7313f4ffa9e4c6a392fc857433e5a10a025d7f6716be8d1b0eb68963f2
 - [ ] 2026-12-24 | ANNX | News: Annexon (ANNX) Stock Sees Fair Value Falls After ARCHER II Analyst Revisions (Yahoo) https://finnhub.io/api/news?id=7665b996a64bd4bae7086535ebab6f334de47f84156ef178398d0f406e74c13d
+- [ ] 2026-12-25 | DNLI | News: Viking, Xencor, Denali Among William Blair's Top Biotech Picks for 2027 (Benzinga) https://finnhub.io/api/news?id=f9e5f16a8c8105fcc6a062fe5ea563045619f9f1540953f23baf38d52c5b2314
+- [ ] 2026-12-25 | GPCR | News: VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug Deal Cools Takeover Talk (Yahoo) https://finnhub.io/api/news?id=68722bbadcab1d75d1142923a0b07f3d9e61d94bf12684c4b38beb1b9fb59797
