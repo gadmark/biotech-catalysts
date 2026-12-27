@@ -1797,3 +1797,11 @@
   status: estimated
   source: Projected +52 weeks from pyc-qar-dec26-earnings (2027-01-28)
   updated: '2026-12-23'
+- id: vrtx-q4-2027-earnings
+  ticker: VRTX
+  type: earnings
+  title: Q4/FY 2027 earnings
+  date: '2028-01-31'
+  status: estimated
+  source: Projected +52 weeks from vrtx-q4-2026-earnings (2027-02-01)
+  updated: '2026-12-27'
