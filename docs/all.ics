@@ -76,20 +76,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:biib-zorevunersen-long-term-dravet-data-at@gadmark.github.io
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTAMP:20261228T000000Z
+LAST-MODIFIED:20261228T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 SUMMARY:BIIB: Zorevunersen long-term Dravet data at AES 2026
-DESCRIPTION:Status: company-confirmed date\nPresented at AES Denver Dec 4-8
- : 4-year open-label extension and Phase 1/2a data\; Dec 7 poster (Kelly Kn
- upp\, MD) held. Companies report durable effects\, seizure-burden reductio
- ns\, Vineland-3 cognition and behavior gains\, and general tolerability\; 
- release issued Dec 4.\nSource: https://www.globenewswire.com/news-release/
- 2026/11/23/3408284/0/en/stoke-therapeutics-and-biogen-announce-presentatio
- ns-of-long-term-clinical-data-for-zorevunersen-an-investigational-medicine
- -for-the-treatment-of-dravet-syndrome-at-the-2026-americ.html\nLast update
- d: 2026-12-14
+DESCRIPTION:Status: company-confirmed date\nPresented at AES Denver (Dec 4-
+ 8): 4-year open-label extension and Phase 1/2a data. Dec 4 release reporte
+ d durable seizure-burden reductions\, Vineland-3 cognition and behavior ga
+ ins\, and general tolerability. A Dec 7 poster was scheduled\; its deliver
+ y was not confirmed in sources.\nSource: https://www.globenewswire.com/new
+ s-release/2026/12/04/3415711/0/en/stoke-therapeutics-and-\nLast updated: 2
+ 026-12-28
 CATEGORIES:catalyst,BIIB
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -419,20 +417,72 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:wve-post-incretin-maintenance-trial-start-600@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261228T000000Z
+LAST-MODIFIED:20261228T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:WVE: WVE-007 post-incretin maintenance trial start and 600 mg data\
- ; Q4 2026 [due by Dec 2026]
+SUMMARY:WVE: WVE-007 post-incretin maintenance trial start\; Q4 2026 [due b
+ y Dec 2026]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nQ4 2026 start last guided 2026-10-27 (WVE-007 600 mg SAD dat
- a and WVE-006 600 mg monthly data also guided to Q4 2026). On 2026-11-13 t
- he company said it plans to fold the maintenance study into the ongoing ti
- rzepatide combination trial (started 2026-09-23)\; no separate start date 
- was restated in the release excerpts reviewed.\nSource: https://ir.wavelif
- esciences.com/news-releases/news-release-details/wave-life-sciences-report
- s-third-quarter-2026-financial-results\nLast updated: 2026-11-27
+ ay of window\nQ4 2026 start last guided 2026-10-27. On 2026-11-13 the comp
+ any said it plans to fold the maintenance study into the ongoing tirzepati
+ de combination trial (started 2026-09-23)\; no separate start date restate
+ d. 600 mg SAD data split into its own event.\nSource: https://ir.wavelifes
+ ciences.com/news-releases/news-release-details/wave-life-sciences-highligh
+ ts-wve-007-inhbe-sirna-progress\nLast updated: 2026-12-28
+CATEGORIES:catalyst,WVE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:wve-wve-006-600-mg-monthly-multidose@gadmark.github.io
+DTSTAMP:20261228T000000Z
+LAST-MODIFIED:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:WVE: WVE-006 600 mg monthly multidose data\; Q4 2026 [due by Dec 20
+ 26]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany expects 600 mg monthly multidose cohort data from th
+ e RestorAATion-2 trial in Q4 2026\; the company said these data will infor
+ m the dose and regimen for the planned registrational trial (reiterated 20
+ 26-10-27).\nSource: https://ir.wavelifesciences.com/news-releases/news-rel
+ ease-details/wave-life-sciences-reports-third-quarter-2026-financial-resul
+ ts\nLast updated: 2026-12-28
+CATEGORIES:catalyst,WVE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:wve-wve-007-phase-1-600-mg@gadmark.github.io
+DTSTAMP:20261228T000000Z
+LAST-MODIFIED:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:WVE: WVE-007 Phase 1 600 mg SAD data\; Q4 2026 [due by Dec 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany expects to share data from the Phase 1 600 mg single
+  ascending dose cohort of INLIGHT in Q4 2026 (stated 2026-10-27).\nSource:
+  https://ir.wavelifesciences.com/news-releases/news-release-details/wave-l
+ ife-sciences-reports-third-quarter-2026-financial-results\nLast updated: 2
+ 026-12-28
+CATEGORIES:catalyst,WVE
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:wve-wve-008-clinical-trial-application-filing@gadmark.github.io
+DTSTAMP:20261228T000000Z
+LAST-MODIFIED:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:WVE: WVE-008 clinical trial application filing\; Q4 2026 [due by De
+ c 2026]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nClinical trial application filing for WVE-008 is on track fo
+ r Q4 2026 (stated 2026-10-27).\nSource: https://www.sec.gov/Archives/edgar
+ /data/0001631574/000119312526432690/d120442dex991.htm\nLast updated: 2026-
+ 12-28
 CATEGORIES:catalyst,WVE
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -462,6 +512,22 @@ SUMMARY:DYN: z-rostudirsen (exon 51 DMD) PDUFA date\, Priority Review\, acc
 DESCRIPTION:Status: company-confirmed date\nSource: Seeded from T. Suwatthe
  e catalyst calendar (compiled 2026-11-10)\nLast updated: 2026-11-27
 CATEGORIES:catalyst,DYN
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:prta-prx019-license-termination-effective-bms@gadmark.github.io
+DTSTAMP:20261228T000000Z
+LAST-MODIFIED:20261228T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:PRTA: PRX019 license termination effective (BMS)
+DESCRIPTION:Status: company-confirmed date\nBMS decided on 2026-10-28 not t
+ o advance PRX019 in the clinic\; license terminates on this date and no fu
+ rther milestones or royalties are owed.\nSource: https://www.sec.gov/Archi
+ ves/edgar/data/0001559053/000155905326000026/prta-20261028.htm\nLast updat
+ ed: 2026-12-28
+CATEGORIES:catalyst,PRTA
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
@@ -1900,15 +1966,17 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:prta-bms-986446-anti-tau-ph2-primary@gadmark.github.io
-DTSTAMP:20261127T000000Z
-LAST-MODIFIED:20261127T000000Z
+DTSTAMP:20261228T000000Z
+LAST-MODIFIED:20261228T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
-SUMMARY:PRTA: BMS-986446 (anti-tau) Ph2 primary completion (1H 2027) [due b
- y Jun 2027]
+SUMMARY:PRTA: Moponetug (BMS-986446) Ph2 primary completion (1H 2027) [due 
+ by Jun 2027]
 DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
- ay of window\nSource: Seeded from T. Suwatthee catalyst calendar (compiled
-  2026-11-10)\nLast updated: 2026-11-27
+ ay of window\nRenamed: moponetug is the current name for BMS-986446. BMS c
+ ontinues the Phase 2 TargetTau-1 trial after the PRX019 termination notice
+  (2026-10-28). Window unchanged.\nSource: https://www.prothena.com/clinica
+ l-trials/moponetug-study/\nLast updated: 2026-12-28
 CATEGORIES:catalyst,PRTA
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -3171,6 +3239,23 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:vrtx-vx-670-dm1-program-update-2h@gadmark.github.io
+DTSTAMP:20261228T000000Z
+LAST-MODIFIED:20261228T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:VRTX: VX-670 DM1 program update (2H 2027) [due by Dec 2027]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCompany expects to provide its next VX-670 update in the sec
+ ond half of 2027 after transitioning OLE participants to 12 mg/kg (Dec 21\
+ , 2026 release).\nSource: https://investors.vrtx.com/news-releases/news-re
+ lease-details/vertex-provides-update-phase-12-galileo-study-vx-670-myotoni
+ c\nLast updated: 2026-12-28
+CATEGORIES:catalyst,VRTX
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:wve-wve-007-phase-2a-six-month@gadmark.github.io
 DTSTAMP:20261127T000000Z
 LAST-MODIFIED:20261127T000000Z
@@ -3282,6 +3367,23 @@ DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
  /news-releases/news-release-details/alector-reports-third-quarter-2026-fin
  ancial-results-and\nLast updated: 2026-11-27
 CATEGORIES:catalyst,ALEC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dnli-compass-phase-2-3-data-1h@gadmark.github.io
+DTSTAMP:20261228T000000Z
+LAST-MODIFIED:20261228T000000Z
+DTSTART;VALUE=DATE:20280630
+DTEND;VALUE=DATE:20280701
+SUMMARY:DNLI: COMPASS Phase 2/3 data\, 1H 2028 [due by Jun 2028]
+DESCRIPTION:Status: company-guided window\, no exact date\; shown on last d
+ ay of window\nCohort B enrollment completed (65 participants across Cohort
+ s A and B) per Q3 2026 release (2026-11-03)\; data guided to 1H 2028. Earl
+ ier CFO comments on the call put study completion around end-2027.\nSource
+ : https://www.sec.gov/Archives/edgar/data/0001714899/000171489926000107/ex
+ 991pressreleaseq32026.htm\nLast updated: 2026-12-28
+CATEGORIES:catalyst,DNLI
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
