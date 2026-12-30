@@ -160,3 +160,5 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [x] 2026-12-25 | DNLI | News: Viking, Xencor, Denali Among William Blair's Top Biotech Picks for 2027 (Benzinga) https://finnhub.io/api/news?id=f9e5f16a8c8105fcc6a062fe5ea563045619f9f1540953f23baf38d52c5b2314
 - [x] 2026-12-25 | GPCR | News: VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug Deal Cools Takeover Talk (Yahoo) https://finnhub.io/api/news?id=68722bbadcab1d75d1142923a0b07f3d9e61d94bf12684c4b38beb1b9fb59797
 - [ ] 2026-12-28 | ALEC | News: Alector (NASDAQ:ALEC) Surfaces as High-Growth Candidate With Improving Fundamentals (ChartMill) https://finnhub.io/api/news?id=ad8cd43a5c715b147aa043a8c415ac37cb4edbef2d26de1127b1f0e51061795d
+- [ ] 2026-12-30 | JSPR | 8-K filed 2026-12-30 (items 5.07,8.01): https://www.sec.gov/Archives/edgar/data/1788028/000121390026133826/ea0316909-8k_jasper.htm
+- [ ] 2026-12-30 | JSPR | Date/window passed for `jspr-special-stockholder-meeting-reconvenes-dec-29` (Special stockholder meeting reconvenes (Dec 29)). Record outcome or move it.
