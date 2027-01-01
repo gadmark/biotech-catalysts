@@ -162,3 +162,23 @@ Items flagged by the daily check for the weekly pass. See CLAUDE.md.
 - [ ] 2026-12-28 | ALEC | News: Alector (NASDAQ:ALEC) Surfaces as High-Growth Candidate With Improving Fundamentals (ChartMill) https://finnhub.io/api/news?id=ad8cd43a5c715b147aa043a8c415ac37cb4edbef2d26de1127b1f0e51061795d
 - [ ] 2026-12-30 | JSPR | 8-K filed 2026-12-30 (items 5.07,8.01): https://www.sec.gov/Archives/edgar/data/1788028/000121390026133826/ea0316909-8k_jasper.htm
 - [ ] 2026-12-30 | JSPR | Date/window passed for `jspr-special-stockholder-meeting-reconvenes-dec-29` (Special stockholder meeting reconvenes (Dec 29)). Record outcome or move it.
+- [ ] 2027-01-01 | MDGL | News: Why Madrigal Pharmaceuticals (MDGL) Is Getting Attention Today (Yahoo) https://finnhub.io/api/news?id=febb6606ed4b2ca48008ec3e61a74950b25cf9238b1b8defa7f0035ae7935b52
+- [ ] 2027-01-01 | MDGL | News: Madrigal Pharmaceuticals (MDGL) Publishes Positive Two Year Rezdiffra Cirrhosis Results (Yahoo) https://finnhub.io/api/news?id=576b85763cd13101b97bb023e0c1e8f3ec488e88cec6ccea0fa7719ad89feb46
+- [ ] 2027-01-01 | ACIU | Date/window passed for `aciu-aci-7104-antibody-characterization-data-h2` (ACI-7104 antibody characterization data (H2 2026)). Record outcome or move it.
+- [ ] 2027-01-01 | AMLX | Date/window passed for `amlx-avexitide-pbh-nda-submission-by-year` (Avexitide (PBH) NDA submission (by year-end)). Record outcome or move it.
+- [ ] 2027-01-01 | BIIB | Date/window passed for `biib-litifilimab-ph3-sle-readout-guided-year` (Litifilimab Ph3 SLE TOPAZ-1/2 readout (guided 1H Dec 2026)). Record outcome or move it.
+- [ ] 2027-01-01 | GPCR | Date/window passed for `gpcr-aleniglipron-body-comp-t2dm-and-switch` (Aleniglipron body-comp, T2DM and SWITCH trial data (Q4)). Record outcome or move it.
+- [ ] 2027-01-01 | KLRA | Date/window passed for `klra-kai-4729-tri-agonist-ph1-bridging` (KAI-4729 (tri-agonist) Ph1 bridging trial start (by year-end)). Record outcome or move it.
+- [ ] 2027-01-01 | PYC | Date/window passed for `pyc-pkd-ph1a-single-ascending-dose-data` (PKD Ph1a single-ascending-dose data presented (H2 2026)). Record outcome or move it.
+- [ ] 2027-01-01 | WVE | Date/window passed for `wve-post-incretin-maintenance-trial-start-600` (WVE-007 post-incretin maintenance trial start; Q4 2026). Record outcome or move it.
+- [ ] 2027-01-01 | STOK | Date/window passed for `stok-stk-002-osprey-ph1-third-cohort` (STK-002 OSPREY Ph1 third cohort dosing complete (YE 2026)). Record outcome or move it.
+- [ ] 2027-01-01 | GPCR | Date/window passed for `gpcr-accg-2671-follow-on-accg-3535` (ACCG-2671 follow-on: ACCG-3535 Phase 1 initiation (Q4 2026)). Record outcome or move it.
+- [ ] 2027-01-01 | IBIO | Date/window passed for `ibio-ibio-610-ind-equivalent-filing-by` (IBIO-610 IND-equivalent filing, by year-end 2026). Record outcome or move it.
+- [ ] 2027-01-01 | MTVA | Date/window passed for `mtva-vanoglipel-resmetirom-fda-end-of-phase` (Vanoglipel + resmetirom FDA End-of-Phase 2 meeting (by YE 2026)). Record outcome or move it.
+- [ ] 2027-01-01 | SABS | Date/window passed for `sabs-safeguard-ph2b-sab-142-stage-3` (SAFEGUARD Ph2b SAB-142 Stage 3 T1D enrollment completion (Q4 2026)). Record outcome or move it.
+- [ ] 2027-01-01 | VRTX | Date/window passed for `vrtx-vx-670-dm1-phase-2-interim` (VX-670 DM1 Phase 1/2 interim data (by YE 2026)). Record outcome or move it.
+- [ ] 2027-01-01 | VRTX | Date/window passed for `vrtx-suzetrigine-dpn-phase-3-enrollment-complete` (Suzetrigine DPN Phase 3 enrollment complete (YE 2026)). Record outcome or move it.
+- [ ] 2027-01-01 | VRTX | Date/window passed for `vrtx-vx-993-dpn-phase-2-enrollment` (VX-993 DPN Phase 2 enrollment complete (YE 2026)). Record outcome or move it.
+- [ ] 2027-01-01 | WVE | Date/window passed for `wve-wve-007-phase-1-600-mg` (WVE-007 Phase 1 600 mg SAD data; Q4 2026). Record outcome or move it.
+- [ ] 2027-01-01 | WVE | Date/window passed for `wve-wve-006-600-mg-monthly-multidose` (WVE-006 600 mg monthly multidose data; Q4 2026). Record outcome or move it.
+- [ ] 2027-01-01 | WVE | Date/window passed for `wve-wve-008-clinical-trial-application-filing` (WVE-008 clinical trial application filing; Q4 2026). Record outcome or move it.
